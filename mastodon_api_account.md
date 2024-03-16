@@ -1,5 +1,5 @@
 
-Modify the account data returned for `/api/account/{user_id}` type requests.
+Modify the account data returned for `/api/account/{user_id}` requests.
 
 
 Example:
@@ -18,13 +18,13 @@ add_filter( 'mastodon_api_account', function( $user_data, $user_id ) {
 
 ## Parameters
 
-- *`Entity\Account|null`* `$account` The account data.
-- *`int`* `$user_id` The user ID.
-- *`\WP_REST_Request`* `$request` The request object.
+- *`Enable_Mastodon_Apps\Entity\Account|null`* `$account` The account data.
+- *`int`* `$user_id` The requested user ID.
+- *`WP_REST_Request`* `$request` The request object.
 
 ## Returns
 
-`Entity\Account|null` The account data.
+`Enable_Mastodon_Apps\Entity\Account|null` The modified account data.
 
 ## Files
 

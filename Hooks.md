@@ -1,7 +1,7 @@
 
 ## class-mastodon-api.php
 
-- [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` type requests.
+- [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` requests.
 - [`mastodon_api_account_followers`](mastodon_api_account_followers)
 - [`mastodon_api_account_statuses_args`](mastodon_api_account_statuses_args)
 - [`mastodon_api_account_visibility`](mastodon_api_account_visibility)
