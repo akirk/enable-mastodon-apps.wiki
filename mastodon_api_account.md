@@ -6,23 +6,29 @@ Example:
 ```php
 add_filter( 'mastodon_api_account', function( $user_data, $user_id ) {
     $user = get_user_by( 'ID', $user_id );
-    $account = new Account_Entity();
+
+    $account                 = new Account_Entity();
     $account->id             = strval( $user->ID );
     $account->username       = $user->user_login;
     $account->display_name   = $user->display_name;
+
     return $account;
 } );
 ```
 
 ## Parameters
 
-- Entity\Account|null `$account` The account data.
-- int `$user_id` The user ID.
-- \WP_REST_Request `$request` The request object.
+- *`Entity\Account|null`* `$account` The account data.
+- *`int`* `$user_id` The user ID.
+- *`\WP_REST_Request`* `$request` The request object.
+
+## Returns
+
+`Entity\Account|null` The account data.
 
 ## Files
 
-- [includes/class-mastodon-api.php:2349](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2349)
+- [includes/class-mastodon-api.php:2351](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2351)
 
 
 [Hooks](Hooks)
