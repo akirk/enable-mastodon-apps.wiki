@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_status", Enable_Mastodon_Apps\array|null $account, int $post_id, array $data )`
+```php
+apply_filters( "mastodon_api_status", Enable_Mastodon_Apps\array|null $account, int $post_id, array $data )
+```
 
 Modify the status data.
 

@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_notification_dismissed_tag" )`
+```php
+apply_filters( "mastodon_api_notification_dismissed_tag" )
+```
 
 ## Files
 

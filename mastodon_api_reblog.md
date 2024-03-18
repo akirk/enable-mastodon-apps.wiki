@@ -1,4 +1,6 @@
-`do_action( "mastodon_api_reblog" )`
+```php
+do_action( "mastodon_api_reblog" )
+```
 
 ## Files
 

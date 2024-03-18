@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_webfinger" )`
+```php
+apply_filters( "mastodon_api_webfinger" )
+```
 
 ## Files
 

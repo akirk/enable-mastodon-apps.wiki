@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_search" )`
+```php
+apply_filters( "mastodon_api_search" )
+```
 
 ## Files
 

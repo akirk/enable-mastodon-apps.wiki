@@ -1,4 +1,6 @@
-`do_action( "mastodon_api_register_rest_routes" )`
+```php
+do_action( "mastodon_api_register_rest_routes" )
+```
 
 ## Files
 

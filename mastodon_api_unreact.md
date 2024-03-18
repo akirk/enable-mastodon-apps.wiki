@@ -1,4 +1,6 @@
-`do_action( "mastodon_api_unreact" )`
+```php
+do_action( "mastodon_api_unreact" )
+```
 
 2764 = heart
 

@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_instance_translation_languages", array $translation_languages )`
+```php
+apply_filters( "mastodon_api_instance_translation_languages", array $translation_languages )
+```
 
 Modify the translation languages returned for `/api/instance/translation_languages` requests.
 

@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_relationship", array $relationship, string $user_id, WP_REST_Request $request )`
+```php
+apply_filters( "mastodon_api_relationship", array $relationship, string $user_id, WP_REST_Request $request )
+```
 
 Modify the account relationship.
 

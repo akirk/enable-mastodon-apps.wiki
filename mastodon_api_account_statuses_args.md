@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_account_statuses_args" )`
+```php
+apply_filters( "mastodon_api_account_statuses_args" )
+```
 
 ## Files
 

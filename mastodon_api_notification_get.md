@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_notification_get" )`
+```php
+apply_filters( "mastodon_api_notification_get" )
+```
 
 ## Files
 

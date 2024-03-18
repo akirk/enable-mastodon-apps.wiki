@@ -1,4 +1,6 @@
-`do_action( "mastodon_api_unreblog" )`
+```php
+do_action( "mastodon_api_unreblog" )
+```
 
 ## Files
 

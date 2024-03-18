@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_new_app_post_formats" )`
+```php
+apply_filters( "mastodon_api_new_app_post_formats" )
+```
 
 ## Files
 

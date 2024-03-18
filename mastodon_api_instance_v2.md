@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_instance_v2", Enable_Mastodon_Apps\null $instance_data )`
+```php
+apply_filters( "mastodon_api_instance_v2", Enable_Mastodon_Apps\null $instance_data )
+```
 
 Modify the instance data returned for `/api/instance` requests.
 

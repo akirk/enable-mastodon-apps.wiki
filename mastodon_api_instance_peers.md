@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_instance_peers", array $peers )`
+```php
+apply_filters( "mastodon_api_instance_peers", array $peers )
+```
 
 Modify the instance peers returned for `/api/instance/peers` requests.
 

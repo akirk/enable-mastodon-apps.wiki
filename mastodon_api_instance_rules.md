@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_instance_rules", array $rules )`
+```php
+apply_filters( "mastodon_api_instance_rules", array $rules )
+```
 
 Modify the instance rules returned for `/api/instance/rules` requests.
 

@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_statuses", Enable_Mastodon_Apps\array|null $statuses, array $args, Enable_Mastodon_Apps\int|null $min_id, Enable_Mastodon_Apps\int|null $max_id )`
+```php
+apply_filters( "mastodon_api_statuses", Enable_Mastodon_Apps\array|null $statuses, array $args, Enable_Mastodon_Apps\int|null $min_id, Enable_Mastodon_Apps\int|null $max_id )
+```
 
 Filter the account statuses.
 

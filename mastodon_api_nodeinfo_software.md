@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_nodeinfo_software" )`
+```php
+apply_filters( "mastodon_api_nodeinfo_software" )
+```
 
 ## Files
 

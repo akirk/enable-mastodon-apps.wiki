@@ -1,4 +1,6 @@
-`do_action( "mastodon_api_account_unfollow", string $user_id, WP_REST_Request $request )`
+```php
+do_action( "mastodon_api_account_unfollow", string $user_id, WP_REST_Request $request )
+```
 
 Unfollow the given account.
 

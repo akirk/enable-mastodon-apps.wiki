@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_account_visibility" )`
+```php
+apply_filters( "mastodon_api_account_visibility" )
+```
 
 ## Files
 

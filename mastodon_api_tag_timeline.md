@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_tag_timeline", Enable_Mastodon_Apps\Entity\Status[] $statuses, WP_REST_Request $request )`
+```php
+apply_filters( "mastodon_api_tag_timeline", Enable_Mastodon_Apps\Entity\Status[] $statuses, WP_REST_Request $request )
+```
 
 Modify the timelines data returned for `/api/timelines/(tag)/` requests.
 

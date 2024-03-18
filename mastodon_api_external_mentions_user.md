@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_external_mentions_user" )`
+```php
+apply_filters( "mastodon_api_external_mentions_user" )
+```
 
 ## Files
 

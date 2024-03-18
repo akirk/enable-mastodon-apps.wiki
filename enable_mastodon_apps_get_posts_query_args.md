@@ -1,4 +1,6 @@
-`apply_filters( "enable_mastodon_apps_get_posts_query_args" )`
+```php
+apply_filters( "enable_mastodon_apps_get_posts_query_args" )
+```
 
 ## Files
 

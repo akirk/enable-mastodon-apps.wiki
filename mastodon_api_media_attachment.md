@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_media_attachment", array $media_attachment, int $attachment_id )`
+```php
+apply_filters( "mastodon_api_media_attachment", array $media_attachment, int $attachment_id )
+```
 
 Filters the media attachment returned by the API.
 

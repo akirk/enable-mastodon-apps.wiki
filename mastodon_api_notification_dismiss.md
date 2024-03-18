@@ -1,4 +1,6 @@
-`do_action( "mastodon_api_notification_dismiss" )`
+```php
+do_action( "mastodon_api_notification_dismiss" )
+```
 
 ## Files
 

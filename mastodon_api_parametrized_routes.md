@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_parametrized_routes" )`
+```php
+apply_filters( "mastodon_api_parametrized_routes" )
+```
 
 ## Files
 

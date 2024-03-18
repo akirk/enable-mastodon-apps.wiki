@@ -1,4 +1,6 @@
-`apply_filters( "mastodon_api_instance_extended_description", Enable_Mastodon_Apps\null $extended_description )`
+```php
+apply_filters( "mastodon_api_instance_extended_description", Enable_Mastodon_Apps\null $extended_description )
+```
 
 Modify the instance extended_description returned for `/api/instance/extended_description` requests.
 
