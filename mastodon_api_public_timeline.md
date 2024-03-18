@@ -9,7 +9,7 @@ Example:
 ## Parameters
 
 - *`Enable_Mastodon_Apps\Entity\Status[]`* `$statuses` The statuses data.
-- *`Enable_Mastodon_Apps\WP_REST_Request`* `$request`  The request object.
+- *`Enable_Mastodon_Apps\WP_REST_Request`* `$request` The request object.
 
 ## Returns
 

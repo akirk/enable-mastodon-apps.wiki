@@ -3,7 +3,7 @@ Unfollow the given account.
 
 ## Parameters
 
-- *`string`* ``         $user_id The user ID.
+- *`string`* `$user_id` The user ID.
 - *`Enable_Mastodon_Apps\WP_REST_Request`* `$request` The request object.
 
 ## Files

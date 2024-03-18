@@ -5,7 +5,7 @@ Can also be used to update whether to show reblogs or enable notifications.
 
 ## Parameters
 
-- *`string`* ``         $user_id The user ID.
+- *`string`* `$user_id` The user ID.
 - *`Enable_Mastodon_Apps\WP_REST_Request`* `$request` The request object.
 
 ## Files

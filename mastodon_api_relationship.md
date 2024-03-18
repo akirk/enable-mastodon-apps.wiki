@@ -16,9 +16,9 @@ apply_filters( 'mastodon_api_relationship', function ( $relationship, $user_id, 
 
 ## Parameters
 
-- *`array`* ``          $relationship The account relationship.
-- *`string`* ``         $user_id      The user ID.
-- *`Enable_Mastodon_Apps\WP_REST_Request`* `$request`      The request object.
+- *`array`* `$relationship` The account relationship.
+- *`string`* `$user_id` The user ID.
+- *`Enable_Mastodon_Apps\WP_REST_Request`* `$request` The request object.
 
 ## Returns
 

@@ -4,7 +4,7 @@ Filters the media attachment returned by the API.
 ## Parameters
 
 - *`array`* `$media_attachment` The media attachment.
-- *`int`* ``  $attachment_id    The attachment ID.
+- *`int`* `$attachment_id` The attachment ID.
 
 ## Returns
 

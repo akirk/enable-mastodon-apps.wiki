@@ -15,9 +15,9 @@ apply_filters( 'mastodon_api_account_followers', function ( $followers, $user_id
 
 ## Parameters
 
-- *`array`* ``          $followers The account followers.
-- *`string`* ``         $user_id   The user ID.
-- *`Enable_Mastodon_Apps\WP_REST_Request`* `$request`   The request object.
+- *`array`* `$followers` The account followers.
+- *`string`* `$user_id` The user ID.
+- *`Enable_Mastodon_Apps\WP_REST_Request`* `$request` The request object.
 
 ## Returns
 

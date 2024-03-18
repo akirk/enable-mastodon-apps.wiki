@@ -4,8 +4,8 @@ Modify account relationship.
 ## Parameters
 
 - *`Enable_Mastodon_Apps\Relationship_Entity`* `$relationship` The account relationship.
-- *`string`* ``             $user_id      The user ID.
-- *`WP_REST_Request`* ``   $request      The request object.
+- *`string`* `$user_id` The user ID.
+- *`WP_REST_Request`* `$request` The request object.
 
 ## Returns
 
