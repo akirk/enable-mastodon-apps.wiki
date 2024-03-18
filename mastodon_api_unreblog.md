@@ -1,6 +1,6 @@
 ## Files
 
-- [includes/class-mastodon-api.php:1846](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1846)
+- [includes/class-mastodon-api.php:1699](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1699)
 
 
 [Hooks](Hooks)

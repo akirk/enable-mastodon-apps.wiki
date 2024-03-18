@@ -1,8 +1,8 @@
 ## Files
 
-- [includes/class-mastodon-api.php:2191](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2191)
-- [includes/class-mastodon-api.php:2203](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2203)
-- [includes/class-mastodon-api.php:2254](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2254)
+- [includes/handler/class-notification.php:45](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L45)
+- [includes/handler/class-notification.php:62](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L62)
+- [includes/handler/class-notification.php:131](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L131)
 
 
 [Hooks](Hooks)

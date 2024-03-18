@@ -1,9 +1,21 @@
+
+Filter the query arguments for the timeline.
+
+## Parameters
+
+- *`array`* ``          $args    The query arguments.
+- *`Enable_Mastodon_Apps\WP_REST_Request`* `$request` The request object.
+
+## Returns
+
+`array` The modified query arguments.
+
 ## Files
 
-- [includes/class-mastodon-api.php:1590](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1590)
-- [includes/class-mastodon-api.php:1598](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1598)
-- [includes/class-mastodon-api.php:1654](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1654)
-- [includes/class-mastodon-api.php:1696](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1696)
+- [includes/handler/class-timeline.php:56](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-timeline.php#L56)
+- [includes/handler/class-timeline.php:81](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-timeline.php#L81)
+- [includes/handler/class-timeline.php:111](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-timeline.php#L111)
+- [includes/handler/class-search.php:78](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-search.php#L78)
 
 
 [Hooks](Hooks)
