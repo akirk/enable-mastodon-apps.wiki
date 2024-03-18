@@ -1,4 +1,4 @@
-`apply_filters( "mastodon_api_account_relationships", array $relationships, array $user_ids, Enable_Mastodon_Apps\WP_REST_Request $request )`
+`apply_filters( "mastodon_api_account_relationships", array $relationships, array $user_ids, WP_REST_Request $request )`
 
 Modify the account relationships.
 
@@ -15,7 +15,7 @@ apply_filters( 'mastodon_api_account_relationships', function ( $relationships, 
 
 - *`array`* `$relationships` The account relationships.
 - *`array`* `$user_ids` The user IDs.
-- *`Enable_Mastodon_Apps\WP_REST_Request`* `$request` The request object.
+- *`WP_REST_Request`* `$request` The request object.
 
 ## Returns
 

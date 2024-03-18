@@ -1,4 +1,4 @@
-`apply_filters( "mastodon_api_account_followers", array $followers, string $user_id, Enable_Mastodon_Apps\WP_REST_Request $request )`
+`apply_filters( "mastodon_api_account_followers", array $followers, string $user_id, WP_REST_Request $request )`
 
 Modify the account followers.
 
@@ -18,7 +18,7 @@ apply_filters( 'mastodon_api_account_followers', function ( $followers, $user_id
 
 - *`array`* `$followers` The account followers.
 - *`string`* `$user_id` The user ID.
-- *`Enable_Mastodon_Apps\WP_REST_Request`* `$request` The request object.
+- *`WP_REST_Request`* `$request` The request object.
 
 ## Returns
 
