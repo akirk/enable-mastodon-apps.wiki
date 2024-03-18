@@ -1,3 +1,4 @@
+`apply_filters( "mastodon_api_account", Enable_Mastodon_Apps\Entity\Account|null $account, int $user_id, Enable_Mastodon_Apps\WP_REST_Request $request )`
 
 Modify the account data returned for `/api/account/{user_id}` requests.
 

@@ -1,3 +1,4 @@
+`apply_filters( "mastodon_entity_relationship", Enable_Mastodon_Apps\Relationship_Entity $relationship, string $user_id, WP_REST_Request $request )`
 
 Modify account relationship.
 

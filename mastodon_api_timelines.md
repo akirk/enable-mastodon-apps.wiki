@@ -1,3 +1,4 @@
+`apply_filters( "mastodon_api_timelines", Enable_Mastodon_Apps\Entity\Status[] $statuses, Enable_Mastodon_Apps\WP_REST_Request $request )`
 
 Modify the timelines data returned for `/api/timelines/(home)` requests.
 

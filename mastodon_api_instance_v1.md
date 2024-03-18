@@ -1,3 +1,4 @@
+`apply_filters( "mastodon_api_instance_v1", array $ret )`
 
 Modify the instance data returned for `/api/instance` requests.
 

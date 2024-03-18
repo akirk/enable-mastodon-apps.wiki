@@ -1,3 +1,4 @@
+`do_action( "mastodon_api_account_follow", string $user_id, Enable_Mastodon_Apps\WP_REST_Request $request )`
 
 Follow the given account.
 

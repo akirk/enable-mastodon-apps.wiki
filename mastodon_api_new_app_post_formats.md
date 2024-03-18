@@ -1,3 +1,5 @@
+`apply_filters( "mastodon_api_new_app_post_formats" )`
+
 ## Files
 
 - [includes/class-mastodon-app.php:580](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L580)

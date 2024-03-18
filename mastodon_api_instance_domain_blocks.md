@@ -1,3 +1,4 @@
+`apply_filters( "mastodon_api_instance_domain_blocks", array $domain_blocks )`
 
 Modify the instance domain_blocks returned for `/api/instance/domain_blocks` requests.
 

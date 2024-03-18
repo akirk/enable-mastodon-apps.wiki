@@ -1,3 +1,4 @@
+`apply_filters( "mastodon_api_timelines_args", array $args, Enable_Mastodon_Apps\WP_REST_Request $request )`
 
 Filter the query arguments for the timeline.
 

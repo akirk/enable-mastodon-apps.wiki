@@ -1,3 +1,4 @@
+`apply_filters( "mastodon_api_public_timeline", Enable_Mastodon_Apps\Entity\Status[] $statuses, Enable_Mastodon_Apps\WP_REST_Request $request )`
 
 Modify the public timelines data returned for `/api/timelines/(public)` requests.
 
