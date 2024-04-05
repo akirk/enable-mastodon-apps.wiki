@@ -3,7 +3,7 @@ add_filter(
     'mastodon_api_timelines_args',
     function (
         array ,
-        Enable_Mastodon_Apps\WP_REST_Request $request
+        WP_REST_Request $request
     ) {
         // Your code here
         return $request;
@@ -18,7 +18,7 @@ Filter the query arguments for the timeline.
 ## Parameters
 
 - *`array`* ``          $args    The query arguments.
-- *`Enable_Mastodon_Apps\WP_REST_Request`* `$request` The request object.
+- *`WP_REST_Request`* `$request` The request object.
 
 ## Returns
 

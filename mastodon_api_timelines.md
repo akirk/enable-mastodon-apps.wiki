@@ -3,7 +3,7 @@ add_filter(
     'mastodon_api_timelines',
     function (
         Enable_Mastodon_Apps\Entity\Status[] $statuses,
-        Enable_Mastodon_Apps\WP_REST_Request $request
+        WP_REST_Request $request
     ) {
         // Your code here
         return $statuses;
@@ -23,7 +23,7 @@ Example:
 ## Parameters
 
 - *`Enable_Mastodon_Apps\Entity\Status[]`* `$statuses` The statuses data.
-- *`Enable_Mastodon_Apps\WP_REST_Request`* `$request`  The request object.
+- *`WP_REST_Request`* `$request`  The request object.
 
 ## Returns
 

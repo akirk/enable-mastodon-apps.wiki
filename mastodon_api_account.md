@@ -4,8 +4,8 @@ add_filter(
     function (
         Enable_Mastodon_Apps\Entity\Account|null $account,
         int $user_id,
-        Enable_Mastodon_Apps\WP_REST_Request $request,
-        Enable_Mastodon_Apps\WP_Post|null $post
+        WP_REST_Request|null $request,
+        WP_Post|null $post
     ) {
         // Your code here
         return $account;
@@ -36,8 +36,8 @@ add_filter( 'mastodon_api_account', function( $user_data, $user_id ) {
 
 - *`Enable_Mastodon_Apps\Entity\Account|null`* `$account` The account data.
 - *`int`* `$user_id` The requested user ID.
-- *`Enable_Mastodon_Apps\WP_REST_Request`* `$request` The request object.
-- *`Enable_Mastodon_Apps\WP_Post|null`* `$post` The post object.
+- *`WP_REST_Request|null`* `$request` The request object.
+- *`WP_Post|null`* `$post` The post object.
 
 ## Returns
 

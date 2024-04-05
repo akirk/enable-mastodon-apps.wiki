@@ -4,7 +4,7 @@ add_filter(
     function (
         array ,
         array ,
-        Enable_Mastodon_Apps\WP_REST_Request $request
+        WP_REST_Request $request
     ) {
         // Your code here
         return $request;
@@ -29,7 +29,7 @@ apply_filters( 'mastodon_api_account_relationships', function ( $relationships, 
 
 - *`array`* ``          $relationships The account relationships.
 - *`array`* ``          $user_ids      The user IDs.
-- *`Enable_Mastodon_Apps\WP_REST_Request`* `$request`       The request object.
+- *`WP_REST_Request`* `$request`       The request object.
 
 ## Returns
 
