@@ -21,26 +21,16 @@ add_filter( 'mastodon_api_account', function( $user_data, $user_id ) {
 ```php
 add_filter(
     'mastodon_api_account',
-    function (
-        Enable_Mastodon_Apps\Entity\Account $account = null,
-        int $user_id,
-        WP_REST_Request $request = null,
-        WP_Post $post = null
-    ) {
+    function ( $post ) {
         // Your code here
-        return $account;
-    },
-    10,
-    4
+        return $post;
+    }
 );
 ```
 
 ## Parameters
 
-- *`Enable_Mastodon_Apps\Entity\Account|null`* `$account` The account data.
-- *`int`* `$user_id` The requested user ID.
-- *`WP_REST_Request|null`* `$request` The request object.
-- *`WP_Post|null`* `$post` The post object.
+- `$post`
 
 ## Returns
 

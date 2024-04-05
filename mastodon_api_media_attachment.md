@@ -6,22 +6,16 @@ Filters the media attachment returned by the API.
 ```php
 add_filter(
     'mastodon_api_media_attachment',
-    function (
-        array $media_attachment,
-        int 
-    ) {
+    function ( $media_id ) {
         // Your code here
-        return $media_attachment;
-    },
-    10,
-    2
+        return $media_id;
+    }
 );
 ```
 
 ## Parameters
 
-- *`array`* `$media_attachment` The media attachment.
-- *`int`* ``  $attachment_id    The attachment ID.
+- `$media_id`
 
 ## Returns
 
