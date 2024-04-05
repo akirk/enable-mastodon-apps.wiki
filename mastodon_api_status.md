@@ -2,7 +2,7 @@
 add_filter(
     'mastodon_api_status',
     function (
-        array|null $account,
+        array $account = null,
         int $post_id,
         array $data
     ) {

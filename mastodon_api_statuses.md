@@ -2,10 +2,10 @@
 add_filter(
     'mastodon_api_statuses',
     function (
-        array|null $statuses,
+        array $statuses = null,
         array $args,
-        int|null $min_id,
-        int|null $max_id
+        int $min_id = null,
+        int $max_id = null
     ) {
         // Your code here
         return $statuses;

@@ -2,10 +2,10 @@
 add_filter(
     'mastodon_api_account',
     function (
-        Enable_Mastodon_Apps\Entity\Account|null $account,
+        Enable_Mastodon_Apps\Entity\Account $account = null,
         int $user_id,
-        WP_REST_Request|null $request,
-        WP_Post|null $post
+        WP_REST_Request $request = null,
+        WP_Post $post = null
     ) {
         // Your code here
         return $account;
