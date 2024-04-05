@@ -1,5 +1,17 @@
 ```php
-apply_filters( "mastodon_entity_relationship", Enable_Mastodon_Apps\Relationship_Entity $relationship, string $user_id, WP_REST_Request $request )
+add_filter(
+    'mastodon_entity_relationship',
+    function (
+        Enable_Mastodon_Apps\Relationship_Entity $relationship,
+        string ,
+        WP_REST_Request 
+    ) {
+        // Your code here
+        return $relationship;
+    },
+    10,
+    3
+);
 ```
 
 Modify account relationship.
@@ -7,8 +19,8 @@ Modify account relationship.
 ## Parameters
 
 - *`Enable_Mastodon_Apps\Relationship_Entity`* `$relationship` The account relationship.
-- *`string`* `$user_id` The user ID.
-- *`WP_REST_Request`* `$request` The request object.
+- *`string`* ``             $user_id      The user ID.
+- *`WP_REST_Request`* ``   $request      The request object.
 
 ## Returns
 

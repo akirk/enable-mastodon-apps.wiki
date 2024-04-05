@@ -1,5 +1,11 @@
 ```php
-apply_filters( "mastodon_api_instance_translation_languages", array $translation_languages )
+add_filter(
+    'mastodon_api_instance_translation_languages',
+    function ( array $translation_languages ) {
+        // Your code here
+        return $translation_languages;
+    }
+);
 ```
 
 Modify the translation languages returned for `/api/instance/translation_languages` requests.
@@ -24,7 +30,7 @@ add_filter( 'mastodon_api_instance_translation_languages', function( $translatio
 
 ## Files
 
-- [includes/class-mastodon-api.php:3011](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3011)
+- [includes/class-mastodon-api.php:2921](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2921)
 
 
 [Hooks](Hooks)

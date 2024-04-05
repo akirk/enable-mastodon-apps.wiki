@@ -1,5 +1,18 @@
 ```php
-apply_filters( "mastodon_api_statuses", Enable_Mastodon_Apps\array|null $statuses, array $args, Enable_Mastodon_Apps\int|null $min_id, Enable_Mastodon_Apps\int|null $max_id )
+add_filter(
+    'mastodon_api_statuses',
+    function (
+        Enable_Mastodon_Apps\array|null $statuses,
+        array $args,
+        Enable_Mastodon_Apps\int|null $min_id,
+        Enable_Mastodon_Apps\int|null $max_id
+    ) {
+        // Your code here
+        return $statuses;
+    },
+    10,
+    4
+);
 ```
 
 Filter the account statuses.
@@ -13,7 +26,7 @@ Filter the account statuses.
 
 ## Files
 
-- [includes/class-mastodon-api.php:1928](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1928)
+- [includes/class-mastodon-api.php:2486](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2486)
 
 
 [Hooks](Hooks)

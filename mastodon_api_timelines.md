@@ -1,5 +1,16 @@
 ```php
-apply_filters( "mastodon_api_timelines", Enable_Mastodon_Apps\Entity\Status[] $statuses, WP_REST_Request $request )
+add_filter(
+    'mastodon_api_timelines',
+    function (
+        Enable_Mastodon_Apps\Entity\Status[] $statuses,
+        Enable_Mastodon_Apps\WP_REST_Request $request
+    ) {
+        // Your code here
+        return $statuses;
+    },
+    10,
+    2
+);
 ```
 
 Modify the timelines data returned for `/api/timelines/(home)` requests.
@@ -12,7 +23,7 @@ Example:
 ## Parameters
 
 - *`Enable_Mastodon_Apps\Entity\Status[]`* `$statuses` The statuses data.
-- *`WP_REST_Request`* `$request` The request object.
+- *`Enable_Mastodon_Apps\WP_REST_Request`* `$request`  The request object.
 
 ## Returns
 
@@ -20,7 +31,7 @@ Example:
 
 ## Files
 
-- [includes/class-mastodon-api.php:1465](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1465)
+- [includes/class-mastodon-api.php:1907](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1907)
 
 
 [Hooks](Hooks)

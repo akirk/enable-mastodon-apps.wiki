@@ -1,5 +1,16 @@
 ```php
-apply_filters( "mastodon_api_media_attachment", array $media_attachment, int $attachment_id )
+add_filter(
+    'mastodon_api_media_attachment',
+    function (
+        array $media_attachment,
+        int 
+    ) {
+        // Your code here
+        return $media_attachment;
+    },
+    10,
+    2
+);
 ```
 
 Filters the media attachment returned by the API.
@@ -7,7 +18,7 @@ Filters the media attachment returned by the API.
 ## Parameters
 
 - *`array`* `$media_attachment` The media attachment.
-- *`int`* `$attachment_id` The attachment ID.
+- *`int`* ``  $attachment_id    The attachment ID.
 
 ## Returns
 
@@ -15,7 +26,8 @@ Filters the media attachment returned by the API.
 
 ## Files
 
-- [includes/class-mastodon-api.php:1375](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1375)
+- [includes/handler/class-status.php:142](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L142)
+- [includes/class-mastodon-api.php:1817](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1817)
 
 
 [Hooks](Hooks)

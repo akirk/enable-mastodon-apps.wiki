@@ -1,10 +1,6 @@
-```php
-do_action( "mastodon_api_notification_dismiss" )
-```
-
 ## Files
 
-- [includes/class-mastodon-api.php:2137](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2137)
+- [includes/class-mastodon-api.php:2428](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2428)
 
 
 [Hooks](Hooks)

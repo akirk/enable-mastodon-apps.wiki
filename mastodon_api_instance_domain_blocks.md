@@ -1,5 +1,11 @@
 ```php
-apply_filters( "mastodon_api_instance_domain_blocks", array $domain_blocks )
+add_filter(
+    'mastodon_api_instance_domain_blocks',
+    function ( array $domain_blocks ) {
+        // Your code here
+        return $domain_blocks;
+    }
+);
 ```
 
 Modify the instance domain_blocks returned for `/api/instance/domain_blocks` requests.
@@ -24,7 +30,7 @@ add_filter( 'mastodon_api_instance_domain_blocks', function( $domain_blocks ) {
 
 ## Files
 
-- [includes/class-mastodon-api.php:2959](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2959)
+- [includes/class-mastodon-api.php:2869](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2869)
 
 
 [Hooks](Hooks)

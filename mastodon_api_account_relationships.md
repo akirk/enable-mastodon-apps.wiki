@@ -1,5 +1,17 @@
 ```php
-apply_filters( "mastodon_api_account_relationships", array $relationships, array $user_ids, WP_REST_Request $request )
+add_filter(
+    'mastodon_api_account_relationships',
+    function (
+        array ,
+        array ,
+        Enable_Mastodon_Apps\WP_REST_Request $request
+    ) {
+        // Your code here
+        return $request;
+    },
+    10,
+    3
+);
 ```
 
 Modify the account relationships.
@@ -15,9 +27,9 @@ apply_filters( 'mastodon_api_account_relationships', function ( $relationships, 
 
 ## Parameters
 
-- *`array`* `$relationships` The account relationships.
-- *`array`* `$user_ids` The user IDs.
-- *`WP_REST_Request`* `$request` The request object.
+- *`array`* ``          $relationships The account relationships.
+- *`array`* ``          $user_ids      The user IDs.
+- *`Enable_Mastodon_Apps\WP_REST_Request`* `$request`       The request object.
 
 ## Returns
 
@@ -25,7 +37,7 @@ apply_filters( 'mastodon_api_account_relationships', function ( $relationships, 
 
 ## Files
 
-- [includes/class-mastodon-api.php:2061](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2061)
+- [includes/class-mastodon-api.php:2360](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2360)
 
 
 [Hooks](Hooks)

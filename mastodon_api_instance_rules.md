@@ -1,5 +1,11 @@
 ```php
-apply_filters( "mastodon_api_instance_rules", array $rules )
+add_filter(
+    'mastodon_api_instance_rules',
+    function ( array $rules ) {
+        // Your code here
+        return $rules;
+    }
+);
 ```
 
 Modify the instance rules returned for `/api/instance/rules` requests.
@@ -24,7 +30,7 @@ add_filter( 'mastodon_api_instance_rules', function( $rules ) {
 
 ## Files
 
-- [includes/class-mastodon-api.php:2932](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2932)
+- [includes/class-mastodon-api.php:2842](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2842)
 
 
 [Hooks](Hooks)

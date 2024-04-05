@@ -1,5 +1,11 @@
 ```php
-apply_filters( "mastodon_api_instance_extended_description", Enable_Mastodon_Apps\null $extended_description )
+add_filter(
+    'mastodon_api_instance_extended_description',
+    function ( Enable_Mastodon_Apps\null $extended_description ) {
+        // Your code here
+        return $extended_description;
+    }
+);
 ```
 
 Modify the instance extended_description returned for `/api/instance/extended_description` requests.
@@ -22,7 +28,7 @@ add_filter( 'mastodon_api_instance_extended_description', function( $description
 
 ## Files
 
-- [includes/class-mastodon-api.php:2984](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2984)
+- [includes/class-mastodon-api.php:2894](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2894)
 
 
 [Hooks](Hooks)

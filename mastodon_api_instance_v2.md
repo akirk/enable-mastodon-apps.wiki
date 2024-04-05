@@ -1,5 +1,11 @@
 ```php
-apply_filters( "mastodon_api_instance_v2", Enable_Mastodon_Apps\null $instance_data )
+add_filter(
+    'mastodon_api_instance_v2',
+    function ( Enable_Mastodon_Apps\null $instance_data ) {
+        // Your code here
+        return $instance_data;
+    }
+);
 ```
 
 Modify the instance data returned for `/api/instance` requests.
@@ -22,7 +28,7 @@ add_filter( 'mastodon_api_instance_v2', function( $instance_data ) {
 
 ## Files
 
-- [includes/class-mastodon-api.php:2875](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2875)
+- [includes/class-mastodon-api.php:2785](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2785)
 
 
 [Hooks](Hooks)

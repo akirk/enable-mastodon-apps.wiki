@@ -1,5 +1,11 @@
 ```php
-apply_filters( "mastodon_api_instance_peers", array $peers )
+add_filter(
+    'mastodon_api_instance_peers',
+    function ( array $peers ) {
+        // Your code here
+        return $peers;
+    }
+);
 ```
 
 Modify the instance peers returned for `/api/instance/peers` requests.
@@ -24,7 +30,7 @@ add_filter( 'mastodon_api_instance_peers', function( $peers ) {
 
 ## Files
 
-- [includes/class-mastodon-api.php:2905](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2905)
+- [includes/class-mastodon-api.php:2815](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2815)
 
 
 [Hooks](Hooks)
