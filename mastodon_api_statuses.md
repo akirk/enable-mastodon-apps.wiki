@@ -2,10 +2,10 @@
 add_filter(
     'mastodon_api_statuses',
     function (
-        Enable_Mastodon_Apps\array|null $statuses,
+        array|null $statuses,
         array $args,
-        Enable_Mastodon_Apps\int|null $min_id,
-        Enable_Mastodon_Apps\int|null $max_id
+        int|null $min_id,
+        int|null $max_id
     ) {
         // Your code here
         return $statuses;
@@ -19,10 +19,10 @@ Filter the account statuses.
 
 ## Parameters
 
-- *`Enable_Mastodon_Apps\array|null`* `$statuses` Current statuses.
+- *`array|null`* `$statuses` Current statuses.
 - *`array`* `$args` Current statuses arguments.
-- *`Enable_Mastodon_Apps\int|null`* `$min_id` Optional minimum status ID.
-- *`Enable_Mastodon_Apps\int|null`* `$max_id` Optional maximum status ID.
+- *`int|null`* `$min_id` Optional minimum status ID.
+- *`int|null`* `$max_id` Optional maximum status ID.
 
 ## Files
 

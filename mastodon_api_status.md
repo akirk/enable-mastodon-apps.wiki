@@ -2,7 +2,7 @@
 add_filter(
     'mastodon_api_status',
     function (
-        Enable_Mastodon_Apps\array|null $account,
+        array|null $account,
         int $post_id,
         array $data
     ) {
@@ -18,7 +18,7 @@ Modify the status data.
 
 ## Parameters
 
-- *`Enable_Mastodon_Apps\array|null`* `$account` The status data.
+- *`array|null`* `$account` The status data.
 - *`int`* `$post_id` The object ID to get the status from.
 - *`array`* `$data` Additional status data.
 
