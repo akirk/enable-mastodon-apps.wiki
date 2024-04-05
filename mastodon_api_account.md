@@ -29,7 +29,7 @@ add_filter( 'mastodon_api_account', function( $user_data, $user_id ) {
     $account->display_name   = $user->display_name;
 
     return $account;
-} );
+}, 10, 2 );
 ```
 
 ## Parameters
