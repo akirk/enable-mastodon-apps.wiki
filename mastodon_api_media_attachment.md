@@ -1,3 +1,8 @@
+
+Filters the media attachment returned by the API.
+
+### Generic Example
+
 ```php
 add_filter(
     'mastodon_api_media_attachment',
@@ -12,8 +17,6 @@ add_filter(
     2
 );
 ```
-
-Filters the media attachment returned by the API.
 
 ## Parameters
 

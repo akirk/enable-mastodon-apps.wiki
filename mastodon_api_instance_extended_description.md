@@ -1,12 +1,3 @@
-```php
-add_filter(
-    'mastodon_api_instance_extended_description',
-    function ( Enable_Mastodon_Apps\null $extended_description ) {
-        // Your code here
-        return $extended_description;
-    }
-);
-```
 
 Modify the instance extended_description returned for `/api/instance/extended_description` requests.
 
@@ -16,6 +7,18 @@ Example:
 add_filter( 'mastodon_api_instance_extended_description', function( $description ) {
     return new Entity\Extended_Description();
 } );
+```
+
+### Generic Example
+
+```php
+add_filter(
+    'mastodon_api_instance_extended_description',
+    function ( Enable_Mastodon_Apps\null $extended_description ) {
+        // Your code here
+        return $extended_description;
+    }
+);
 ```
 
 ## Parameters

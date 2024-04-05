@@ -1,12 +1,3 @@
-```php
-add_filter(
-    'mastodon_api_instance_translation_languages',
-    function ( array $translation_languages ) {
-        // Your code here
-        return $translation_languages;
-    }
-);
-```
 
 Modify the translation languages returned for `/api/instance/translation_languages` requests.
 
@@ -18,6 +9,18 @@ add_filter( 'mastodon_api_instance_translation_languages', function( $translatio
 
     return $translation_languages;
 } );
+```
+
+### Generic Example
+
+```php
+add_filter(
+    'mastodon_api_instance_translation_languages',
+    function ( array $translation_languages ) {
+        // Your code here
+        return $translation_languages;
+    }
+);
 ```
 
 ## Parameters

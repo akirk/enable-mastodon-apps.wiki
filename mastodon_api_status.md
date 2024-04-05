@@ -1,3 +1,8 @@
+
+Modify the status data.
+
+### Generic Example
+
 ```php
 add_filter(
     'mastodon_api_status',
@@ -13,8 +18,6 @@ add_filter(
     3
 );
 ```
-
-Modify the status data.
 
 ## Parameters
 

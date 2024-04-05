@@ -1,3 +1,20 @@
+
+Modify the account followers.
+
+
+Example:
+```php
+apply_filters( 'mastodon_api_account_followers', function ( $followers, $user_id, $request ) {
+   $account     = new Entity\Account();
+   $account->id = $user_id
+
+   $followers[] = $account;
+
+   return $followers;
+} );
+
+### Generic Example
+
 ```php
 add_filter(
     'mastodon_api_account_followers',
@@ -13,20 +30,6 @@ add_filter(
     3
 );
 ```
-
-Modify the account followers.
-
-
-Example:
-```php
-apply_filters( 'mastodon_api_account_followers', function ( $followers, $user_id, $request ) {
-   $account     = new Entity\Account();
-   $account->id = $user_id
-
-   $followers[] = $account;
-
-   return $followers;
-} );
 
 ## Parameters
 

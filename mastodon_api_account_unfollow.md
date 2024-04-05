@@ -1,3 +1,8 @@
+
+Unfollow the given account.
+
+### Generic Example
+
 ```php
 add_action(
     'mastodon_api_account_unfollow',
@@ -11,8 +16,6 @@ add_action(
     2
 );
 ```
-
-Unfollow the given account.
 
 ## Parameters
 

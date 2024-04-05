@@ -1,12 +1,3 @@
-```php
-add_filter(
-    'mastodon_api_instance_peers',
-    function ( array $peers ) {
-        // Your code here
-        return $peers;
-    }
-);
-```
 
 Modify the instance peers returned for `/api/instance/peers` requests.
 
@@ -18,6 +9,18 @@ add_filter( 'mastodon_api_instance_peers', function( $peers ) {
 
     return $peers;
 } );
+```
+
+### Generic Example
+
+```php
+add_filter(
+    'mastodon_api_instance_peers',
+    function ( array $peers ) {
+        // Your code here
+        return $peers;
+    }
+);
 ```
 
 ## Parameters

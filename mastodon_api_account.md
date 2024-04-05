@@ -1,19 +1,3 @@
-```php
-add_filter(
-    'mastodon_api_account',
-    function (
-        Enable_Mastodon_Apps\Entity\Account $account = null,
-        int $user_id,
-        WP_REST_Request $request = null,
-        WP_Post $post = null
-    ) {
-        // Your code here
-        return $account;
-    },
-    10,
-    4
-);
-```
 
 Modify the account data returned for `/api/account/{user_id}` requests.
 
@@ -30,6 +14,25 @@ add_filter( 'mastodon_api_account', function( $user_data, $user_id ) {
 
     return $account;
 }, 10, 2 );
+```
+
+### Generic Example
+
+```php
+add_filter(
+    'mastodon_api_account',
+    function (
+        Enable_Mastodon_Apps\Entity\Account $account = null,
+        int $user_id,
+        WP_REST_Request $request = null,
+        WP_Post $post = null
+    ) {
+        // Your code here
+        return $account;
+    },
+    10,
+    4
+);
 ```
 
 ## Parameters

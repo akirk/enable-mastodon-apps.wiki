@@ -1,18 +1,3 @@
-```php
-add_filter(
-    'mastodon_api_relationship',
-    function (
-        array ,
-        string ,
-        WP_REST_Request $request
-    ) {
-        // Your code here
-        return $request;
-    },
-    10,
-    3
-);
-```
 
 Modify the account relationship.
 
@@ -27,6 +12,24 @@ apply_filters( 'mastodon_api_relationship', function ( $relationship, $user_id, 
 
      return $relationship;
 } );
+```
+
+### Generic Example
+
+```php
+add_filter(
+    'mastodon_api_relationship',
+    function (
+        array ,
+        string ,
+        WP_REST_Request $request
+    ) {
+        // Your code here
+        return $request;
+    },
+    10,
+    3
+);
 ```
 
 ## Parameters

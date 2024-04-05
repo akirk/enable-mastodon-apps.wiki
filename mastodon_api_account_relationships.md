@@ -1,3 +1,17 @@
+
+Modify the account relationships.
+
+
+Example:
+```php
+apply_filters( 'mastodon_api_account_relationships', function ( $relationships, $user_ids, $request ) {
+   $relationships[0]->following = true;
+
+   return $relationships;
+} );
+
+### Generic Example
+
 ```php
 add_filter(
     'mastodon_api_account_relationships',
@@ -13,17 +27,6 @@ add_filter(
     3
 );
 ```
-
-Modify the account relationships.
-
-
-Example:
-```php
-apply_filters( 'mastodon_api_account_relationships', function ( $relationships, $user_ids, $request ) {
-   $relationships[0]->following = true;
-
-   return $relationships;
-} );
 
 ## Parameters
 

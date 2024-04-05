@@ -1,12 +1,3 @@
-```php
-add_filter(
-    'mastodon_api_instance_v2',
-    function ( Enable_Mastodon_Apps\null $instance_data ) {
-        // Your code here
-        return $instance_data;
-    }
-);
-```
 
 Modify the instance data returned for `/api/instance` requests.
 
@@ -16,6 +7,18 @@ Example:
 add_filter( 'mastodon_api_instance_v2', function( $instance_data ) {
     return new Entity\Instance();
 } );
+```
+
+### Generic Example
+
+```php
+add_filter(
+    'mastodon_api_instance_v2',
+    function ( Enable_Mastodon_Apps\null $instance_data ) {
+        // Your code here
+        return $instance_data;
+    }
+);
 ```
 
 ## Parameters

@@ -1,3 +1,8 @@
+
+Modify account relationship.
+
+### Generic Example
+
 ```php
 add_filter(
     'mastodon_entity_relationship',
@@ -13,8 +18,6 @@ add_filter(
     3
 );
 ```
-
-Modify account relationship.
 
 ## Parameters
 

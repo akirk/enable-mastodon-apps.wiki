@@ -1,3 +1,13 @@
+
+Modify the timelines data returned for `/api/timelines/(home)` requests.
+
+
+Example:
+```php
+```
+
+### Generic Example
+
 ```php
 add_filter(
     'mastodon_api_timelines',
@@ -11,13 +21,6 @@ add_filter(
     10,
     2
 );
-```
-
-Modify the timelines data returned for `/api/timelines/(home)` requests.
-
-
-Example:
-```php
 ```
 
 ## Parameters

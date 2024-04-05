@@ -1,3 +1,8 @@
+
+Filter the query arguments for the timeline.
+
+### Generic Example
+
 ```php
 add_filter(
     'mastodon_api_timelines_args',
@@ -12,8 +17,6 @@ add_filter(
     2
 );
 ```
-
-Filter the query arguments for the timeline.
 
 ## Parameters
 

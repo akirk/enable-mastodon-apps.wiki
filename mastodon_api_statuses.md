@@ -1,3 +1,8 @@
+
+Filter the account statuses.
+
+### Generic Example
+
 ```php
 add_filter(
     'mastodon_api_statuses',
@@ -14,8 +19,6 @@ add_filter(
     4
 );
 ```
-
-Filter the account statuses.
 
 ## Parameters
 

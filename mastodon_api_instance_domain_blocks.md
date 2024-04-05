@@ -1,12 +1,3 @@
-```php
-add_filter(
-    'mastodon_api_instance_domain_blocks',
-    function ( array $domain_blocks ) {
-        // Your code here
-        return $domain_blocks;
-    }
-);
-```
 
 Modify the instance domain_blocks returned for `/api/instance/domain_blocks` requests.
 
@@ -18,6 +9,18 @@ add_filter( 'mastodon_api_instance_domain_blocks', function( $domain_blocks ) {
 
     return $domain_blocks;
 } );
+```
+
+### Generic Example
+
+```php
+add_filter(
+    'mastodon_api_instance_domain_blocks',
+    function ( array $domain_blocks ) {
+        // Your code here
+        return $domain_blocks;
+    }
+);
 ```
 
 ## Parameters

@@ -1,12 +1,3 @@
-```php
-add_filter(
-    'mastodon_api_instance_rules',
-    function ( array $rules ) {
-        // Your code here
-        return $rules;
-    }
-);
-```
 
 Modify the instance rules returned for `/api/instance/rules` requests.
 
@@ -18,6 +9,18 @@ add_filter( 'mastodon_api_instance_rules', function( $rules ) {
 
     return $rules;
 } );
+```
+
+### Generic Example
+
+```php
+add_filter(
+    'mastodon_api_instance_rules',
+    function ( array $rules ) {
+        // Your code here
+        return $rules;
+    }
+);
 ```
 
 ## Parameters

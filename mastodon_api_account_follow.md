@@ -1,3 +1,10 @@
+
+Follow the given account.
+
+Can also be used to update whether to show reblogs or enable notifications.
+
+### Generic Example
+
 ```php
 add_action(
     'mastodon_api_account_follow',
@@ -11,10 +18,6 @@ add_action(
     2
 );
 ```
-
-Follow the given account.
-
-Can also be used to update whether to show reblogs or enable notifications.
 
 ## Parameters
 
