@@ -18,7 +18,7 @@ add_filter(
 Modify the account data returned for `/api/account/{user_id}` requests.
 
 
-Example:
+### Example
 ```php
 add_filter( 'mastodon_api_account', function( $user_data, $user_id ) {
     $user = get_user_by( 'ID', $user_id );
