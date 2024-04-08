@@ -3,16 +3,16 @@
 ```php
 add_filter(
     'mastodon_api_new_post_format',
-    function ( $app_post_formats[0] ) {
+    function ( $app_post_formats ) {
         // Your code here
-        return $app_post_formats[0];
+        return $app_post_formats;
     }
 );
 ```
 
 ## Parameters
 
-- `$app_post_formats[0]`
+- `$app_post_formats`
 
 ## Files
 
