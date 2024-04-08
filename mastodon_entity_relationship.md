@@ -1,15 +1,15 @@
 
 Modify account relationship.
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'mastodon_entity_relationship',
     function (
         Enable_Mastodon_Apps\Relationship_Entity $relationship,
-        string ,
-        WP_REST_Request 
+        string $user_id,
+        WP_REST_Request $request
     ) {
         // Your code here
         return $relationship;
@@ -22,8 +22,8 @@ add_filter(
 ## Parameters
 
 - *`Enable_Mastodon_Apps\Relationship_Entity`* `$relationship` The account relationship.
-- *`string`* ``             $user_id      The user ID.
-- *`WP_REST_Request`* ``   $request      The request object.
+- *`string`* `$user_id` The user ID.
+- *`WP_REST_Request`* `$request` The request object.
 
 ## Returns
 
@@ -32,6 +32,10 @@ add_filter(
 ## Files
 
 - [includes/handler/class-relationship.php:64](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-relationship.php#L64)
+```php
+apply_filters( 'mastodon_entity_relationship', $relationship, $user_id, $request )
+```
+
 
 
 [Hooks](Hooks)

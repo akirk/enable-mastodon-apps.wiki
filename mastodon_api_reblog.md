@@ -1,4 +1,4 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_action(
@@ -15,7 +15,11 @@ add_action(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2126](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2126)
+- [includes/class-mastodon-api.php:2129](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2129)
+```php
+do_action( 'mastodon_api_reblog', $post )
+```
+
 
 
 [Hooks](Hooks)

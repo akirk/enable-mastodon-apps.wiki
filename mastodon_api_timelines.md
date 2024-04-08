@@ -2,11 +2,12 @@
 Modify the timelines data returned for `/api/timelines/(home)` requests.
 
 
-Example:
+### Example
+
 ```php
 ```
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
@@ -26,7 +27,7 @@ add_filter(
 ## Parameters
 
 - *`Enable_Mastodon_Apps\Entity\Status[]`* `$statuses` The statuses data.
-- *`WP_REST_Request`* `$request`  The request object.
+- *`WP_REST_Request`* `$request` The request object.
 
 ## Returns
 
@@ -34,7 +35,11 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:1907](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1907)
+- [includes/class-mastodon-api.php:1910](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1910)
+```php
+apply_filters( 'mastodon_api_timelines', null, $request )
+```
+
 
 
 [Hooks](Hooks)

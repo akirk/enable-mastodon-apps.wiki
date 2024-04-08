@@ -1,4 +1,4 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
@@ -16,7 +16,11 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2648](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2648)
+- [includes/class-mastodon-api.php:2651](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2651)
+```php
+apply_filters( 'mastodon_api_nodeinfo_software', $software )
+```
+
 
 
 [Hooks](Hooks)

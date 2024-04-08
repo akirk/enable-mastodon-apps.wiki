@@ -1,4 +1,4 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_action(
@@ -15,7 +15,11 @@ add_action(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2428](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2428)
+- [includes/class-mastodon-api.php:2431](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2431)
+```php
+do_action( 'mastodon_api_notification_dismiss', $request )
+```
+
 
 
 [Hooks](Hooks)

@@ -2,7 +2,8 @@
 Modify the instance peers returned for `/api/instance/peers` requests.
 
 
-Example:
+### Example
+
 ```php
 add_filter( 'mastodon_api_instance_peers', function( $peers ) {
     $peers[] = 'https://example.com';
@@ -11,7 +12,7 @@ add_filter( 'mastodon_api_instance_peers', function( $peers ) {
 } );
 ```
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
@@ -33,7 +34,11 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2815](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2815)
+- [includes/class-mastodon-api.php:2818](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2818)
+```php
+apply_filters( 'mastodon_api_instance_peers', $peers )
+```
+
 
 
 [Hooks](Hooks)

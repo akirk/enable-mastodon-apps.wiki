@@ -2,14 +2,15 @@
 Modify the instance data returned for `/api/instance` requests.
 
 
-Example:
+### Example
+
 ```php
 add_filter( 'mastodon_api_instance_v2', function( $instance_data ) {
     return new Entity\Instance();
 } );
 ```
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
@@ -31,7 +32,11 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2785](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2785)
+- [includes/class-mastodon-api.php:2788](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2788)
+```php
+apply_filters( 'mastodon_api_instance_v2', null )
+```
+
 
 
 [Hooks](Hooks)

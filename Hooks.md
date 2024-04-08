@@ -6,6 +6,7 @@
 
 ## class-mastodon-api.php
 
+- [`friends_http_timeout`](friends_http_timeout)
 - [`mastodon_api_account_follow`](mastodon_api_account_follow) Follow the given account.
 - [`mastodon_api_account_followers`](mastodon_api_account_followers) Modify the account followers.
 - [`mastodon_api_account_relationships`](mastodon_api_account_relationships) Modify the account relationships.
@@ -35,6 +36,7 @@
 - [`mastodon_api_relationship`](mastodon_api_relationship) Modify the account relationship.
 - [`mastodon_api_search`](mastodon_api_search)
 - [`mastodon_api_statuses`](mastodon_api_statuses) Filter the account statuses.
+- [`mastodon_api_submit_status_text`](mastodon_api_submit_status_text) Allow modifying the status text before it gets posted.
 - [`mastodon_api_tag_timeline`](mastodon_api_tag_timeline) Modify the timelines data returned for `/api/timelines/(tag)/` requests.
 - [`mastodon_api_timelines`](mastodon_api_timelines) Modify the timelines data returned for `/api/timelines/(home)` requests.
 - [`mastodon_api_unreact`](mastodon_api_unreact) 2764 = heart

@@ -1,22 +1,26 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'mastodon_api_new_post_format',
-    function ( $app_post_formats ) {
+    function ( $app_post_formats[0] ) {
         // Your code here
-        return $app_post_formats;
+        return $app_post_formats[0];
     }
 );
 ```
 
 ## Parameters
 
-- `$app_post_formats`
+- `$app_post_formats[0]`
 
 ## Files
 
-- [includes/class-mastodon-api.php:1717](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1717)
+- [includes/class-mastodon-api.php:1720](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1720)
+```php
+apply_filters( 'mastodon_api_new_post_format', $app_post_formats[0] )
+```
+
 
 
 [Hooks](Hooks)

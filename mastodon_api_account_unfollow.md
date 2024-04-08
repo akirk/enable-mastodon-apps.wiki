@@ -1,13 +1,13 @@
 
 Unfollow the given account.
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_action(
     'mastodon_api_account_unfollow',
     function (
-        string ,
+        string $user_id,
         WP_REST_Request $request
     ) {
         // Your code here
@@ -19,12 +19,16 @@ add_action(
 
 ## Parameters
 
-- *`string`* ``         $user_id The user ID.
+- *`string`* `$user_id` The user ID.
 - *`WP_REST_Request`* `$request` The request object.
 
 ## Files
 
-- [includes/class-mastodon-api.php:2317](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2317)
+- [includes/class-mastodon-api.php:2320](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2320)
+```php
+do_action( 'mastodon_api_account_unfollow', $user_id, $request )
+```
+
 
 
 [Hooks](Hooks)

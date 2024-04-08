@@ -2,7 +2,8 @@
 Modify the account followers.
 
 
-Example:
+### Example
+
 ```php
 apply_filters( 'mastodon_api_account_followers', function ( $followers, $user_id, $request ) {
    $account     = new Entity\Account();
@@ -13,18 +14,18 @@ apply_filters( 'mastodon_api_account_followers', function ( $followers, $user_id
    return $followers;
 } );
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'mastodon_api_account_followers',
     function (
-        array ,
-        string ,
+        array $followers,
+        string $user_id,
         WP_REST_Request $request
     ) {
         // Your code here
-        return $request;
+        return $followers;
     },
     10,
     3
@@ -33,9 +34,9 @@ add_filter(
 
 ## Parameters
 
-- *`array`* ``          $followers The account followers.
-- *`string`* ``         $user_id   The user ID.
-- *`WP_REST_Request`* `$request`   The request object.
+- *`array`* `$followers` The account followers.
+- *`string`* `$user_id` The user ID.
+- *`WP_REST_Request`* `$request` The request object.
 
 ## Returns
 
@@ -43,7 +44,11 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2264](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2264)
+- [includes/class-mastodon-api.php:2267](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2267)
+```php
+apply_filters( 'mastodon_api_account_followers', array(), $user_id, $request )
+```
+
 
 
 [Hooks](Hooks)

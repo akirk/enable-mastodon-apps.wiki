@@ -16,21 +16,31 @@ add_filter( 'mastodon_api_account', function( $user_data, $user_id ) {
 }, 10, 2 );
 ```
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'mastodon_api_account',
-    function ( $post ) {
+    function (
+        Enable_Mastodon_Apps\Entity\Account $account = null,
+        int $user_id,
+        WP_REST_Request $request = null,
+        WP_Post $post = null
+    ) {
         // Your code here
-        return $post;
-    }
+        return $account;
+    },
+    10,
+    4
 );
 ```
 
 ## Parameters
 
-- `$post`
+- *`Enable_Mastodon_Apps\Entity\Account|null`* `$account` The account data.
+- *`int`* `$user_id` The requested user ID.
+- *`WP_REST_Request|null`* `$request` The request object.
+- *`WP_Post|null`* `$post` The post object.
 
 ## Returns
 
@@ -39,11 +49,35 @@ add_filter(
 ## Files
 
 - [includes/handler/class-notification.php:136](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L136)
+```php
+apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
+```
+
 - [includes/handler/class-status.php:128](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L128)
+```php
+apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
+```
+
 - [includes/handler/class-search.php:57](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-search.php#L57)
+```php
+apply_filters( 'mastodon_api_account', null, $q, null, null )
+```
+
 - [includes/handler/class-search.php:75](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-search.php#L75)
-- [includes/class-mastodon-api.php:1963](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1963)
-- [includes/class-mastodon-api.php:2517](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2517)
+```php
+apply_filters( 'mastodon_api_account', null, $user->ID, null, null )
+```
+
+- [includes/class-mastodon-api.php:1966](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1966)
+```php
+apply_filters( 'mastodon_api_account', null, $acct, $request, null )
+```
+
+- [includes/class-mastodon-api.php:2520](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2520)
+```php
+apply_filters( 'mastodon_api_account', null, $user_id, $request, null )
+```
+
 
 
 [Hooks](Hooks)

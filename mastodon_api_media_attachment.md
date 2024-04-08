@@ -1,21 +1,27 @@
 
 Filters the media attachment returned by the API.
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'mastodon_api_media_attachment',
-    function ( $media_id ) {
+    function (
+        array $media_attachment,
+        int $attachment_id
+    ) {
         // Your code here
-        return $media_id;
-    }
+        return $media_attachment;
+    },
+    10,
+    2
 );
 ```
 
 ## Parameters
 
-- `$media_id`
+- *`array`* `$media_attachment` The media attachment.
+- *`int`* `$attachment_id` The attachment ID.
 
 ## Returns
 
@@ -24,7 +30,15 @@ add_filter(
 ## Files
 
 - [includes/handler/class-status.php:142](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L142)
-- [includes/class-mastodon-api.php:1817](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1817)
+```php
+apply_filters( 'mastodon_api_media_attachment', null, $media_id )
+```
+
+- [includes/class-mastodon-api.php:1820](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1820)
+```php
+apply_filters( 'mastodon_api_media_attachment', null, $attachment_id )
+```
+
 
 
 [Hooks](Hooks)

@@ -1,22 +1,32 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'mastodon_api_notification_get',
-    function ( $request ) {
+    function (
+        $ret,
+        $request
+    ) {
         // Your code here
-        return $request;
-    }
+        return $ret;
+    },
+    10,
+    2
 );
 ```
 
 ## Parameters
 
+- `$ret`
 - `$request`
 
 ## Files
 
-- [includes/class-mastodon-api.php:2441](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2441)
+- [includes/class-mastodon-api.php:2444](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2444)
+```php
+apply_filters( 'mastodon_api_notification_get', null, $request )
+```
+
 
 
 [Hooks](Hooks)

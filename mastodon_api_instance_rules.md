@@ -2,7 +2,8 @@
 Modify the instance rules returned for `/api/instance/rules` requests.
 
 
-Example:
+### Example
+
 ```php
 add_filter( 'mastodon_api_instance_rules', function( $rules ) {
     $rules[] = 'https://example.com';
@@ -11,7 +12,7 @@ add_filter( 'mastodon_api_instance_rules', function( $rules ) {
 } );
 ```
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
@@ -33,7 +34,11 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2842](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2842)
+- [includes/class-mastodon-api.php:2845](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2845)
+```php
+apply_filters( 'mastodon_api_instance_rules', array() )
+```
+
 
 
 [Hooks](Hooks)

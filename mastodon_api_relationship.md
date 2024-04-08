@@ -2,7 +2,8 @@
 Modify the account relationship.
 
 
-Example:
+### Example
+
 ```php
 apply_filters( 'mastodon_api_relationship', function ( $relationship, $user_id, $request ) {
      $user = get_user_by( 'ID', $user_id );
@@ -14,18 +15,18 @@ apply_filters( 'mastodon_api_relationship', function ( $relationship, $user_id, 
 } );
 ```
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
     'mastodon_api_relationship',
     function (
-        array ,
-        string ,
+        array $relationship,
+        string $user_id,
         WP_REST_Request $request
     ) {
         // Your code here
-        return $request;
+        return $relationship;
     },
     10,
     3
@@ -34,9 +35,9 @@ add_filter(
 
 ## Parameters
 
-- *`array`* ``          $relationship The account relationship.
-- *`string`* ``         $user_id      The user ID.
-- *`WP_REST_Request`* `$request`      The request object.
+- *`array`* `$relationship` The account relationship.
+- *`string`* `$user_id` The user ID.
+- *`WP_REST_Request`* `$request` The request object.
 
 ## Returns
 
@@ -44,7 +45,11 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2400](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2400)
+- [includes/class-mastodon-api.php:2403](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2403)
+```php
+apply_filters( 'mastodon_api_relationship', null, $user_id, $request )
+```
+
 
 
 [Hooks](Hooks)

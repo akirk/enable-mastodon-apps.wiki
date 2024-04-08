@@ -2,14 +2,15 @@
 Modify the instance extended_description returned for `/api/instance/extended_description` requests.
 
 
-Example:
+### Example
+
 ```php
 add_filter( 'mastodon_api_instance_extended_description', function( $description ) {
     return new Entity\Extended_Description();
 } );
 ```
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
@@ -31,7 +32,11 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2894](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2894)
+- [includes/class-mastodon-api.php:2897](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2897)
+```php
+apply_filters( 'mastodon_api_instance_extended_description', null )
+```
+
 
 
 [Hooks](Hooks)

@@ -1,4 +1,4 @@
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
@@ -23,6 +23,10 @@ add_filter(
 ## Files
 
 - [includes/handler/class-handler.php:58](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-handler.php#L58)
+```php
+apply_filters( 'mastodon_api_get_posts_query_args', $args, $request )
+```
+
 
 
 [Hooks](Hooks)

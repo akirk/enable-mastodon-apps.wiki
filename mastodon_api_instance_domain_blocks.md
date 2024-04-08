@@ -2,7 +2,8 @@
 Modify the instance domain_blocks returned for `/api/instance/domain_blocks` requests.
 
 
-Example:
+### Example
+
 ```php
 add_filter( 'mastodon_api_instance_domain_blocks', function( $domain_blocks ) {
     $domain_blocks[] = new Entity\Domain_Block();
@@ -11,7 +12,7 @@ add_filter( 'mastodon_api_instance_domain_blocks', function( $domain_blocks ) {
 } );
 ```
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
@@ -33,7 +34,11 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2869](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2869)
+- [includes/class-mastodon-api.php:2872](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2872)
+```php
+apply_filters( 'mastodon_api_instance_domain_blocks', array() )
+```
+
 
 
 [Hooks](Hooks)

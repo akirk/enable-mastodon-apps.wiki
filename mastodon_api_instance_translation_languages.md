@@ -2,7 +2,8 @@
 Modify the translation languages returned for `/api/instance/translation_languages` requests.
 
 
-Example:
+### Example
+
 ```php
 add_filter( 'mastodon_api_instance_translation_languages', function( $translation_languages ) {
     $translation_languages['en'] = array( 'de', 'es', 'fr', 'it', 'ja', 'nl', 'pl', 'pt', 'ru', 'zh' );
@@ -11,7 +12,7 @@ add_filter( 'mastodon_api_instance_translation_languages', function( $translatio
 } );
 ```
 
-### Generic Example
+### Auto-generated Example
 
 ```php
 add_filter(
@@ -33,7 +34,11 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2921](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2921)
+- [includes/class-mastodon-api.php:2924](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2924)
+```php
+apply_filters( 'mastodon_api_instance_translation_languages', array() )
+```
+
 
 
 [Hooks](Hooks)
