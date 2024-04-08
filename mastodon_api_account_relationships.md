@@ -11,24 +11,6 @@ apply_filters( 'mastodon_api_account_relationships', function ( $relationships, 
    return $relationships;
 } );
 
-### Auto-generated Example
-
-```php
-add_filter(
-    'mastodon_api_account_relationships',
-    function (
-        array $relationships,
-        array $user_ids,
-        WP_REST_Request $request
-    ) {
-        // Your code here
-        return $relationships;
-    },
-    10,
-    3
-);
-```
-
 ## Parameters
 
 - *`array`* `$relationships` The account relationships.

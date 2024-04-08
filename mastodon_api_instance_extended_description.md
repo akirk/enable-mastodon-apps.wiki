@@ -10,18 +10,6 @@ add_filter( 'mastodon_api_instance_extended_description', function( $description
 } );
 ```
 
-### Auto-generated Example
-
-```php
-add_filter(
-    'mastodon_api_instance_extended_description',
-    function ( Enable_Mastodon_Apps\null $extended_description ) {
-        // Your code here
-        return $extended_description;
-    }
-);
-```
-
 ## Parameters
 
 - *`Enable_Mastodon_Apps\null`* `$extended_description` The instance extended_description.

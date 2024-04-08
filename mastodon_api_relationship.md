@@ -15,24 +15,6 @@ apply_filters( 'mastodon_api_relationship', function ( $relationship, $user_id, 
 } );
 ```
 
-### Auto-generated Example
-
-```php
-add_filter(
-    'mastodon_api_relationship',
-    function (
-        array $relationship,
-        string $user_id,
-        WP_REST_Request $request
-    ) {
-        // Your code here
-        return $relationship;
-    },
-    10,
-    3
-);
-```
-
 ## Parameters
 
 - *`array`* `$relationship` The account relationship.

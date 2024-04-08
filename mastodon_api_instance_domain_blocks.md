@@ -12,18 +12,6 @@ add_filter( 'mastodon_api_instance_domain_blocks', function( $domain_blocks ) {
 } );
 ```
 
-### Auto-generated Example
-
-```php
-add_filter(
-    'mastodon_api_instance_domain_blocks',
-    function ( array $domain_blocks ) {
-        // Your code here
-        return $domain_blocks;
-    }
-);
-```
-
 ## Parameters
 
 - *`array`* `$domain_blocks` The instance domain_blocks.

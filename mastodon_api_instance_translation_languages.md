@@ -12,18 +12,6 @@ add_filter( 'mastodon_api_instance_translation_languages', function( $translatio
 } );
 ```
 
-### Auto-generated Example
-
-```php
-add_filter(
-    'mastodon_api_instance_translation_languages',
-    function ( array $translation_languages ) {
-        // Your code here
-        return $translation_languages;
-    }
-);
-```
-
 ## Parameters
 
 - *`array`* `$translation_languages` The instance translation_languages.

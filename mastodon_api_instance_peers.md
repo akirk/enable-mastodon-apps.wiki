@@ -12,18 +12,6 @@ add_filter( 'mastodon_api_instance_peers', function( $peers ) {
 } );
 ```
 
-### Auto-generated Example
-
-```php
-add_filter(
-    'mastodon_api_instance_peers',
-    function ( array $peers ) {
-        // Your code here
-        return $peers;
-    }
-);
-```
-
 ## Parameters
 
 - *`array`* `$peers` The instance peers.

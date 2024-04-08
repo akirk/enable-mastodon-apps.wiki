@@ -7,23 +7,6 @@ Modify the timelines data returned for `/api/timelines/(tag)/` requests.
 ```php
 ```
 
-### Auto-generated Example
-
-```php
-add_filter(
-    'mastodon_api_tag_timeline',
-    function (
-        Enable_Mastodon_Apps\Entity\Status[] $statuses,
-        WP_REST_Request $request
-    ) {
-        // Your code here
-        return $statuses;
-    },
-    10,
-    2
-);
-```
-
 ## Parameters
 
 - *`Enable_Mastodon_Apps\Entity\Status[]`* `$statuses` The statuses data.

@@ -12,18 +12,6 @@ add_filter( 'mastodon_api_instance_rules', function( $rules ) {
 } );
 ```
 
-### Auto-generated Example
-
-```php
-add_filter(
-    'mastodon_api_instance_rules',
-    function ( array $rules ) {
-        // Your code here
-        return $rules;
-    }
-);
-```
-
 ## Parameters
 
 - *`array`* `$rules` The instance rules.

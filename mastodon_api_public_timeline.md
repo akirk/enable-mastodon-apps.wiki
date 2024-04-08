@@ -7,23 +7,6 @@ Modify the public timelines data returned for `/api/timelines/(public)` requests
 ```php
 ```
 
-### Auto-generated Example
-
-```php
-add_filter(
-    'mastodon_api_public_timeline',
-    function (
-        Enable_Mastodon_Apps\Entity\Status[] $statuses,
-        WP_REST_Request $request
-    ) {
-        // Your code here
-        return $statuses;
-    },
-    10,
-    2
-);
-```
-
 ## Parameters
 
 - *`Enable_Mastodon_Apps\Entity\Status[]`* `$statuses` The statuses data.

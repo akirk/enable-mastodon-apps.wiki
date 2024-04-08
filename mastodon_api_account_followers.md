@@ -14,24 +14,6 @@ apply_filters( 'mastodon_api_account_followers', function ( $followers, $user_id
    return $followers;
 } );
 
-### Auto-generated Example
-
-```php
-add_filter(
-    'mastodon_api_account_followers',
-    function (
-        array $followers,
-        string $user_id,
-        WP_REST_Request $request
-    ) {
-        // Your code here
-        return $followers;
-    },
-    10,
-    3
-);
-```
-
 ## Parameters
 
 - *`array`* `$followers` The account followers.
