@@ -3,7 +3,7 @@ Follow the given account.
 
 Can also be used to update whether to show reblogs or enable notifications.
 
-### Auto-generated Example
+## Auto-generated Example
 
 ```php
 add_action(

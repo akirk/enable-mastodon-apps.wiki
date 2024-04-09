@@ -2,7 +2,7 @@
 Modify the public timelines data returned for `/api/timelines/(public)` requests.
 
 
-### Example
+## Example
 
 ```php
 ```

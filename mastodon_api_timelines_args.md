@@ -1,7 +1,7 @@
 
 Filter the query arguments for the timeline.
 
-### Auto-generated Example
+## Auto-generated Example
 
 ```php
 add_filter(

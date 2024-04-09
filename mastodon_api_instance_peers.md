@@ -2,7 +2,7 @@
 Modify the instance peers returned for `/api/instance/peers` requests.
 
 
-### Example
+## Example
 
 ```php
 add_filter( 'mastodon_api_instance_peers', function( $peers ) {

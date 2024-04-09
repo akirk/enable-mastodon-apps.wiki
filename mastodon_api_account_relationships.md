@@ -2,7 +2,7 @@
 Modify the account relationships.
 
 
-### Example
+## Example
 
 ```php
 apply_filters( 'mastodon_api_account_relationships', function ( $relationships, $user_ids, $request ) {

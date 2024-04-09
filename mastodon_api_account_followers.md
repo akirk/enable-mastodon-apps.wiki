@@ -2,7 +2,7 @@
 Modify the account followers.
 
 
-### Example
+## Example
 
 ```php
 apply_filters( 'mastodon_api_account_followers', function ( $followers, $user_id, $request ) {

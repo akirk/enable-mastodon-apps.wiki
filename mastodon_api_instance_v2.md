@@ -2,7 +2,7 @@
 Modify the instance data returned for `/api/instance` requests.
 
 
-### Example
+## Example
 
 ```php
 add_filter( 'mastodon_api_instance_v2', function( $instance_data ) {

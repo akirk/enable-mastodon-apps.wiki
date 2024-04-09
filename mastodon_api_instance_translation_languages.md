@@ -2,7 +2,7 @@
 Modify the translation languages returned for `/api/instance/translation_languages` requests.
 
 
-### Example
+## Example
 
 ```php
 add_filter( 'mastodon_api_instance_translation_languages', function( $translation_languages ) {

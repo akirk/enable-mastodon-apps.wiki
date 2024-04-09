@@ -16,7 +16,7 @@ add_filter( 'mastodon_api_account', function( $user_data, $user_id ) {
 }, 10, 2 );
 ```
 
-### Auto-generated Example
+## Auto-generated Example
 
 ```php
 add_filter(

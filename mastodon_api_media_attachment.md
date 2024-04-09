@@ -1,7 +1,7 @@
 
 Filters the media attachment returned by the API.
 
-### Auto-generated Example
+## Auto-generated Example
 
 ```php
 add_filter(

@@ -2,7 +2,7 @@
 Modify the instance rules returned for `/api/instance/rules` requests.
 
 
-### Example
+## Example
 
 ```php
 add_filter( 'mastodon_api_instance_rules', function( $rules ) {

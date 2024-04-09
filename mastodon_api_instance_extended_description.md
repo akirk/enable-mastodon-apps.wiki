@@ -2,7 +2,7 @@
 Modify the instance extended_description returned for `/api/instance/extended_description` requests.
 
 
-### Example
+## Example
 
 ```php
 add_filter( 'mastodon_api_instance_extended_description', function( $description ) {

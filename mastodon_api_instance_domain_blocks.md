@@ -2,7 +2,7 @@
 Modify the instance domain_blocks returned for `/api/instance/domain_blocks` requests.
 
 
-### Example
+## Example
 
 ```php
 add_filter( 'mastodon_api_instance_domain_blocks', function( $domain_blocks ) {
