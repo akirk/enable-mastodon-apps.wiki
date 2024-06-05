@@ -4,11 +4,11 @@
 add_filter(
     'mastodon_api_search',
     function (
-        $ret,
+        array $array,
         $request
     ) {
         // Your code here
-        return $ret;
+        return $array;
     },
     10,
     2
@@ -17,14 +17,14 @@ add_filter(
 
 ## Parameters
 
-- `$ret`
+- *`array`* `$array`
 - `$request`
 
 ## Files
 
-- [includes/class-mastodon-api.php:1957](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1957)
+- [includes/class-mastodon-api.php:1870](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1870)
 ```php
-apply_filters( 'mastodon_api_search', null, $request )
+apply_filters( 'mastodon_api_search', array(), $request )
 ```
 
 

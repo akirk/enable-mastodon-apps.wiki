@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-timeline.php:56](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-timeline.php#L56)
+- [includes/handler/class-timeline.php:52](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-timeline.php#L52)
 ```php
 apply_filters( 'mastodon_api_timelines_args', $args, $request )
 ```

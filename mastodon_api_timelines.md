@@ -18,7 +18,7 @@ Modify the timelines data returned for `/api/timelines/(home)` requests.
 
 ## Files
 
-- [includes/class-mastodon-api.php:1910](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1910)
+- [includes/class-mastodon-api.php:1823](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1823)
 ```php
 apply_filters( 'mastodon_api_timelines', null, $request )
 ```

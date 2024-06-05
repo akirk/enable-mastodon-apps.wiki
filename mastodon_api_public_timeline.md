@@ -18,7 +18,7 @@ Modify the public timelines data returned for `/api/timelines/(public)` requests
 
 ## Files
 
-- [includes/class-mastodon-api.php:1940](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1940)
+- [includes/class-mastodon-api.php:1853](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1853)
 ```php
 apply_filters( 'mastodon_api_public_timeline', null, $request )
 ```

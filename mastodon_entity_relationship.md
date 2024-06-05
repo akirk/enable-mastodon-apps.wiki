@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-relationship.php:64](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-relationship.php#L64)
+- [includes/handler/class-relationship.php:58](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-relationship.php#L58)
 ```php
 apply_filters( 'mastodon_entity_relationship', $relationship, $user_id, $request )
 ```

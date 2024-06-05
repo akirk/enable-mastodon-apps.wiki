@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-app.php:580](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L580)
+- [includes/class-mastodon-app.php:581](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L581)
 ```php
 apply_filters( 'mastodon_api_new_app_post_formats', $post_formats, $app_metadata )
 ```

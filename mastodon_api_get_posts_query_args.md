@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-handler.php:58](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-handler.php#L58)
+- [includes/handler/class-handler.php:50](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-handler.php#L50)
 ```php
 apply_filters( 'mastodon_api_get_posts_query_args', $args, $request )
 ```

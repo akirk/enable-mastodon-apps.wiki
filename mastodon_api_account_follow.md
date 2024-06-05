@@ -6,13 +6,14 @@ Can also be used to update whether to show reblogs or enable notifications.
 ## Auto-generated Example
 
 ```php
-add_action(
+add_filter(
     'mastodon_api_account_follow',
     function (
         string $user_id,
         WP_REST_Request $request
     ) {
         // Your code here
+        return $user_id;
     },
     10,
     2
@@ -26,9 +27,9 @@ add_action(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2300](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2300)
+- [includes/class-mastodon-api.php:2210](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2210)
 ```php
-do_action( 'mastodon_api_account_follow', $user_id, $request )
+apply_filters( 'mastodon_api_account_follow', $user_id, $request )
 ```
 
 
