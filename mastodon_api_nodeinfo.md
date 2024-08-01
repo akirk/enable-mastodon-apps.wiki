@@ -3,22 +3,28 @@
 ```php
 add_filter(
     'mastodon_api_nodeinfo',
-    function ( $ret ) {
+    function (
+        $ret,
+        $nodeinfo_version
+    ) {
         // Your code here
         return $ret;
-    }
+    },
+    10,
+    2
 );
 ```
 
 ## Parameters
 
 - `$ret`
+- `$nodeinfo_version`
 
 ## Files
 
-- [includes/class-mastodon-api.php:2619](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2619)
+- [includes/class-mastodon-api.php:2887](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2887)
 ```php
-apply_filters( 'mastodon_api_nodeinfo', $ret )
+apply_filters( 'mastodon_api_nodeinfo', $ret, $nodeinfo_version )
 ```
 
 

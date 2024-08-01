@@ -16,13 +16,14 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:194](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L194)
+- [includes/class-mastodon-api.php:195](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L195)
 ```php
 apply_filters(
 			'mastodon_api_generic_routes',
 			array(
 				'api/v1/accounts/relationships',
 				'api/v1/accounts/verify_credentials',
+				'api/v1/accounts/update_credentials',
 				'api/v1/accounts/familiar_followers',
 				'api/v1/accounts/search',
 				'api/v1/accounts/lookup',
@@ -34,7 +35,6 @@ apply_filters(
 				'api/v1/favourites',
 				'api/v1/filters',
 				'api/v1/follow_requests',
-				'api/v1/followed_tags',
 // ...
 ```
 

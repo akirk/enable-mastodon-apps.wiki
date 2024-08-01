@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2410](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2410)
+- [includes/class-mastodon-api.php:2666](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2666)
 ```php
 apply_filters( 'mastodon_api_statuses', null, $args, $request->get_param( 'min_id' ), $request->get_param( 'max_id' ) )
 ```

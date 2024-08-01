@@ -47,15 +47,18 @@
 - [`mastodon_api_timelines`](mastodon_api_timelines) Modify the timelines data returned for `/api/timelines/(home)` requests.
 - [`mastodon_api_unreact`](mastodon_api_unreact) 2764 = heart
 - [`mastodon_api_unreblog`](mastodon_api_unreblog)
+- [`mastodon_api_update_credentials`](mastodon_api_update_credentials) An action for clients to hook into for setting user profile data.
 
 ## class-mastodon-app.php
 
+- [`mastodon_api_create_post_type`](mastodon_api_create_post_type)
 - [`mastodon_api_new_app_post_formats`](mastodon_api_new_app_post_formats)
+- [`mastodon_api_view_post_types`](mastodon_api_view_post_types)
 
 ## class-notification.php
 
 - [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` requests.
-- [`mastodon_api_external_mentions_user`](mastodon_api_external_mentions_user)
+- [`mastodon_api_get_notifications_query_args`](mastodon_api_get_notifications_query_args) Get the WP_Query arguments for fetching notifications.
 - [`mastodon_api_notification_dismissed_tag`](mastodon_api_notification_dismissed_tag)
 
 ## class-relationship.php
