@@ -1,9 +1,9 @@
 
 An action for clients to hook into for setting user profile data.
 
-                     Keys: avatar(attachment_id)|header(attachment_id)|display_name(string)|note(string)|fields_attributes(hash)
-                     If your plugin acts on data and you don't want this plugin to runs it own update,
-                     remove the keys from the array.
+Keys: avatar(attachment_id)|header(attachment_id)|display_name(string)|note(string)|fields_attributes(hash)
+If your plugin acts on data and you don't want this plugin to runs it own update,
+remove the keys from the array.
 
 ## Auto-generated Example
 
