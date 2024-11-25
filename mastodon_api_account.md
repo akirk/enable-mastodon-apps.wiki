@@ -53,12 +53,12 @@ add_filter(
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```
 
-- [includes/handler/class-status.php:134](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L134)
+- [includes/handler/class-status.php:135](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L135)
 ```php
 apply_filters( 'mastodon_api_account', null, $comment->user_id, null, $comment )
 ```
 
-- [includes/handler/class-status.php:152](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L152)
+- [includes/handler/class-status.php:153](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L153)
 ```php
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```
@@ -73,17 +73,17 @@ apply_filters( 'mastodon_api_account', null, $q, null, null )
 apply_filters( 'mastodon_api_account', null, $user->ID, null, null )
 ```
 
-- [includes/class-comment-cpt.php:229](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-comment-cpt.php#L229)
+- [includes/class-comment-cpt.php:239](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-comment-cpt.php#L239)
 ```php
 apply_filters( 'mastodon_api_account', null, $comment->comment_author_url, $request, null )
 ```
 
-- [includes/class-mastodon-api.php:2146](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2146)
+- [includes/class-mastodon-api.php:2152](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2152)
 ```php
 \apply_filters( 'mastodon_api_account', null, $acct, $request, null )
 ```
 
-- [includes/class-mastodon-api.php:2701](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2701)
+- [includes/class-mastodon-api.php:2707](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2707)
 ```php
 \apply_filters( 'mastodon_api_account', null, $user_id, $request, null )
 ```

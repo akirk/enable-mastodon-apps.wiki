@@ -3,20 +3,20 @@
 ```php
 add_filter(
     'mastodon_api_parametrized_routes',
-    function ( array $array ) {
+    function ( array $string_list ) {
         // Your code here
-        return $array;
+        return $string_list;
     }
 );
 ```
 
 ## Parameters
 
-- *`array`* `$array`
+- *`array`* `$string_list`
 
 ## Files
 
-- [includes/class-mastodon-api.php:232](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L232)
+- [includes/class-mastodon-api.php:235](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L235)
 ```php
 apply_filters(
 			'mastodon_api_parametrized_routes',

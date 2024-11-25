@@ -67,9 +67,12 @@
 
 ## class-status.php
 
-- [`mastodon_api_comment_parent_post_id`](mastodon_api_comment_parent_post_id) Get the post id that is being responded to.
 - [`mastodon_api_media_attachment`](mastodon_api_media_attachment) Filters the media attachment returned by the API.
 
 ## class-timeline.php
 
 - [`mastodon_api_timelines_args`](mastodon_api_timelines_args) Filter the query arguments for the timeline.
+
+## test-activitypub.php
+
+- [`activitypub_send_comment`](activitypub_send_comment)
