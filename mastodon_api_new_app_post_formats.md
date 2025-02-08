@@ -1,28 +1,29 @@
-## Auto-generated Example
+
+Post formats to be enabled for new apps.
+
+
+
+## Example
 
 ```php
-add_filter(
-    'mastodon_api_new_app_post_formats',
-    function (
-        $post_formats,
-        $app_metadata
-    ) {
-        // Your code here
-        return $post_formats;
-    },
-    10,
-    2
-);
+add_filter( 'mastodon_api_new_app_post_formats', function( $post_formats ) {
+   // This will enable standard and aside post formats for new apps.
+   return array( 'standard', 'aside' );
+} );
 ```
 
 ## Parameters
 
-- `$post_formats`
+- *`array`* `$post_formats` The post formats.
 - `$app_metadata`
+
+## Returns
+
+`array` The post formats.
 
 ## Files
 
-- [includes/class-mastodon-app.php:661](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L661)
+- [includes/class-mastodon-app.php:676](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L676)
 ```php
 apply_filters( 'mastodon_api_new_app_post_formats', $post_formats, $app_metadata )
 ```

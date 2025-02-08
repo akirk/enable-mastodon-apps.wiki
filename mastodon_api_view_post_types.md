@@ -1,22 +1,33 @@
-## Auto-generated Example
+
+Standard post types that the app can view.
+
+
+
+## Example
 
 ```php
-add_filter(
-    'mastodon_api_view_post_types',
-    function ( $view_post_types ) {
-        // Your code here
-        return $view_post_types;
-    }
-);
+add_filter( 'mastodon_api_view_post_types', function( $view_post_types ) {
+  // This will allow the app to view pages.
+  return array_merge( $view_post_types, array( 'page' ) );
+} );
 ```
 
 ## Parameters
 
-- `$view_post_types`
+- *`array`* `$view_post_types` The post types.
+
+## Returns
+
+`array` The post types.
 
 ## Files
 
-- [includes/class-mastodon-app.php:670](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L670)
+- [includes/class-mastodon-app.php:700](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L700)
+```php
+apply_filters( 'mastodon_api_view_post_types', $view_post_types )
+```
+
+- [includes/oauth2/class-mastodon-app-storage.php:116](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/oauth2/class-mastodon-app-storage.php#L116)
 ```php
 apply_filters( 'mastodon_api_view_post_types', $view_post_types )
 ```

@@ -14,11 +14,16 @@ add_filter( 'mastodon_api_default_post_type', function( $post_type ) {
 
 ## Parameters
 
-- `\Enable_Mastodon_Apps\Mastodon_API::POST_CPT`
+- *`string`* `$post_type` The default post type.
 
 ## Files
 
-- [includes/class-mastodon-app.php:664](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L664)
+- [includes/class-mastodon-app.php:679](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L679)
+```php
+apply_filters( 'mastodon_api_default_post_type', \Enable_Mastodon_Apps\Mastodon_API::POST_CPT )
+```
+
+- [includes/oauth2/class-mastodon-app-storage.php:110](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/oauth2/class-mastodon-app-storage.php#L110)
 ```php
 apply_filters( 'mastodon_api_default_post_type', \Enable_Mastodon_Apps\Mastodon_API::POST_CPT )
 ```
