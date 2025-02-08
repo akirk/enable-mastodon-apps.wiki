@@ -72,7 +72,3 @@
 ## class-timeline.php
 
 - [`mastodon_api_timelines_args`](mastodon_api_timelines_args) Filter the query arguments for the timeline.
-
-## test-activitypub.php
-
-- [`activitypub_process_outbox`](activitypub_process_outbox)
