@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2174](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2174)
+- [includes/class-mastodon-api.php:2218](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2218)
 ```php
 apply_filters( 'mastodon_api_status_source', null, $source_id )
 ```

@@ -18,7 +18,7 @@ Modify the timelines data returned for `/api/timelines/(tag)/` requests.
 
 ## Files
 
-- [includes/class-mastodon-api.php:2100](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2100)
+- [includes/class-mastodon-api.php:2140](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2140)
 ```php
 \apply_filters( 'mastodon_api_tag_timeline', null, $request )
 ```

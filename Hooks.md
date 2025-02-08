@@ -51,7 +51,7 @@
 
 ## class-mastodon-app.php
 
-- [`mastodon_api_create_post_type`](mastodon_api_create_post_type)
+- [`mastodon_api_default_post_type`](mastodon_api_default_post_type) The default post type for posting from Mastodon apps when the configured to do so.
 - [`mastodon_api_new_app_post_formats`](mastodon_api_new_app_post_formats)
 - [`mastodon_api_view_post_types`](mastodon_api_view_post_types)
 
@@ -75,4 +75,4 @@
 
 ## test-activitypub.php
 
-- [`activitypub_send_comment`](activitypub_send_comment)
+- [`activitypub_process_outbox`](activitypub_process_outbox)

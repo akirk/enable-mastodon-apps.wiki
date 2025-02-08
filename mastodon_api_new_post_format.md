@@ -16,12 +16,12 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:1959](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1959)
+- [includes/class-mastodon-api.php:1999](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1999)
 ```php
 apply_filters( 'mastodon_api_new_post_format', $app_post_formats[0] )
 ```
 
-- [includes/class-mastodon-api.php:2344](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2344)
+- [includes/class-mastodon-api.php:2388](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2388)
 ```php
 apply_filters( 'mastodon_api_new_post_format', $app_post_formats[0] )
 ```

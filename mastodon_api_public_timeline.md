@@ -5,6 +5,10 @@ Modify the public timelines data returned for `/api/timelines/(public)` requests
 ## Example
 
 ```php
+add_filter( 'mastodon_api_public_timeline', function( $statuses, $request ) {
+   array_unshift( $statuses, new Entity\Status( array( 'content' => 'Hello World' ) ) );
+   return $statuses;
+} );
 ```
 
 ## Parameters
@@ -18,7 +22,7 @@ Modify the public timelines data returned for `/api/timelines/(public)` requests
 
 ## Files
 
-- [includes/class-mastodon-api.php:2115](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2115)
+- [includes/class-mastodon-api.php:2159](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2159)
 ```php
 \apply_filters( 'mastodon_api_public_timeline', null, $request )
 ```

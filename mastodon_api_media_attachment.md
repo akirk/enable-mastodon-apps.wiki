@@ -34,7 +34,7 @@ add_filter(
 apply_filters( 'mastodon_api_media_attachment', null, $media_id )
 ```
 
-- [includes/class-mastodon-api.php:1985](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1985)
+- [includes/class-mastodon-api.php:2025](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2025)
 ```php
 apply_filters( 'mastodon_api_media_attachment', null, $attachment_id )
 ```

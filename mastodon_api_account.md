@@ -78,12 +78,12 @@ apply_filters( 'mastodon_api_account', null, $user->ID, null, null )
 apply_filters( 'mastodon_api_account', null, $comment->comment_author_url, $request, null )
 ```
 
-- [includes/class-mastodon-api.php:2152](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2152)
+- [includes/class-mastodon-api.php:2196](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2196)
 ```php
 \apply_filters( 'mastodon_api_account', null, $acct, $request, null )
 ```
 
-- [includes/class-mastodon-api.php:2707](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2707)
+- [includes/class-mastodon-api.php:2751](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2751)
 ```php
 \apply_filters( 'mastodon_api_account', null, $user_id, $request, null )
 ```
