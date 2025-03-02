@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2273](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2273)
+- [includes/class-mastodon-api.php:2292](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2292)
 ```php
 do_action( 'mastodon_api_unreact', $post_id, '2b50' )
 ```

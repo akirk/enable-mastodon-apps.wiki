@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2896](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2896)
+- [includes/class-mastodon-api.php:2913](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2913)
 ```php
 apply_filters( 'mastodon_api_nodeinfo_software', $software )
 ```

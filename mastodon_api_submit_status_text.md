@@ -29,12 +29,12 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:1970](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1970)
+- [includes/class-mastodon-api.php:1997](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1997)
 ```php
 apply_filters( 'mastodon_api_submit_status_text', $status_text, $request )
 ```
 
-- [includes/class-mastodon-api.php:2359](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2359)
+- [includes/class-mastodon-api.php:2378](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2378)
 ```php
 apply_filters( 'mastodon_api_submit_status_text', $status_text, $request )
 ```

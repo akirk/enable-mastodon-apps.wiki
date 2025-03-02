@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2679](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2679)
+- [includes/class-mastodon-api.php:2737](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2737)
 ```php
 apply_filters( 'mastodon_api_account_visibility', 'public', wp_get_current_user() )
 ```

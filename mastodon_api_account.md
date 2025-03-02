@@ -48,17 +48,12 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-notification.php:161](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L161)
+- [includes/handler/class-notification.php:175](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L175)
 ```php
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```
 
-- [includes/handler/class-status.php:135](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L135)
-```php
-apply_filters( 'mastodon_api_account', null, $comment->user_id, null, $comment )
-```
-
-- [includes/handler/class-status.php:153](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L153)
+- [includes/handler/class-status.php:152](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L152)
 ```php
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```
@@ -73,17 +68,22 @@ apply_filters( 'mastodon_api_account', null, $q, null, null )
 apply_filters( 'mastodon_api_account', null, $user->ID, null, null )
 ```
 
-- [includes/class-comment-cpt.php:239](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-comment-cpt.php#L239)
+- [includes/class-comment-cpt.php:243](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-comment-cpt.php#L243)
+```php
+apply_filters( 'mastodon_api_account', null, $comment->user_id, null, $comment )
+```
+
+- [includes/class-comment-cpt.php:285](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-comment-cpt.php#L285)
 ```php
 apply_filters( 'mastodon_api_account', null, $comment->comment_author_url, $request, null )
 ```
 
-- [includes/class-mastodon-api.php:2196](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2196)
+- [includes/class-mastodon-api.php:2215](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2215)
 ```php
 \apply_filters( 'mastodon_api_account', null, $acct, $request, null )
 ```
 
-- [includes/class-mastodon-api.php:2751](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2751)
+- [includes/class-mastodon-api.php:2809](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2809)
 ```php
 \apply_filters( 'mastodon_api_account', null, $user_id, $request, null )
 ```

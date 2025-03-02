@@ -8,12 +8,15 @@
 
 - [`mastodon_api_account_follow`](mastodon_api_account_follow) Follow the given account.
 - [`mastodon_api_account_followers`](mastodon_api_account_followers) Modify the account followers.
+- [`mastodon_api_account_following`](mastodon_api_account_following) Modify the account following.
 - [`mastodon_api_account_relationships`](mastodon_api_account_relationships) Modify the account relationships.
 - [`mastodon_api_account_statuses_args`](mastodon_api_account_statuses_args)
 - [`mastodon_api_account_unfollow`](mastodon_api_account_unfollow) Unfollow the given account.
 - [`mastodon_api_account_visibility`](mastodon_api_account_visibility)
+- [`mastodon_api_bookmarks_args`](mastodon_api_bookmarks_args) Modify the arguments for the bookmarks API request.
 - [`mastodon_api_canonical_user_id`](mastodon_api_canonical_user_id) Map a user id to a canonical user id.
 - [`mastodon_api_edit_status`](mastodon_api_edit_status)
+- [`mastodon_api_favourites_args`](mastodon_api_favourites_args) Modify the arguments for the favourites API request.
 - [`mastodon_api_generic_routes`](mastodon_api_generic_routes)
 - [`mastodon_api_in_reply_to_id`](mastodon_api_in_reply_to_id) Allow modifying the in_reply_to_id before it gets used
 - [`mastodon_api_instance_domain_blocks`](mastodon_api_instance_domain_blocks) Modify the instance domain_blocks returned for `/api/instance/domain_blocks` requests.
@@ -24,7 +27,6 @@
 - [`mastodon_api_instance_v1`](mastodon_api_instance_v1) Modify the instance data returned for `/api/instance` requests.
 - [`mastodon_api_instance_v2`](mastodon_api_instance_v2) Modify the instance data returned for `/api/instance` requests.
 - [`mastodon_api_mapback_user_id`](mastodon_api_mapback_user_id) Map back a public id to the previous user id.
-- [`mastodon_api_new_post_format`](mastodon_api_new_post_format)
 - [`mastodon_api_nodeinfo`](mastodon_api_nodeinfo)
 - [`mastodon_api_nodeinfo_software`](mastodon_api_nodeinfo_software)
 - [`mastodon_api_notification_clear`](mastodon_api_notification_clear)
