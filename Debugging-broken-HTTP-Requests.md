@@ -8,7 +8,7 @@ These might be PHP fatal errors. In that case, the Server Error log that your ho
 
 This is either an API that hasn't yet been implemented, or an unexpected parameter is received for an implemented endpoint.
 
-### Other Errors
+### Please help identify the problem and report it!
 
 Please turn on debugging like this (start at the Mastodon Apps settings page) and try to reproduce the error in the app.
 
@@ -20,7 +20,7 @@ Then you will see the requests like this (reload the page in your browser while 
 
 ![Image](https://github.com/user-attachments/assets/cf8e74c9-135a-4b00-8f0e-36d22055825c)
 
-Highlighted in orange are the HTTP status codes. Numbers in the 400 or 500 ranges indicate errors. Could you then post the expanded version by clicking on the arrow? It should show the parameters the app sent.
+Highlighted in orange are the HTTP status codes. Numbers in the 400 or 500 ranges indicate errors. Could you then [create a new issue](https://github.com/akirk/enable-mastodon-apps/issues/new) the expanded version by clicking on the arrow? It should show the parameters the app sent.
 
 ![Image](https://github.com/user-attachments/assets/97c559c4-085f-4c6b-ac52-4a944b75c3f8)
 
