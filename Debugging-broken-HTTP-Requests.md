@@ -4,6 +4,10 @@ If a feature of Enable Mastodon Apps doesn't work, it could be that on your spec
 
 These might be PHP fatal errors. In that case, the Server Error log that your hosting service might provide would be useful. This is because an error occurred that stopped PHP which prevents the in-plugin error logging from working.
 
+### 400 Errors
+
+This is either an API that hasn't yet been implemented, or an unexpected parameter is received for an implemented endpoint.
+
 ### Other Errors
 
 Please turn on debugging like this (start at the Mastodon Apps settings page) and try to reproduce the error in the app.
