@@ -30,7 +30,6 @@ add_filter( 'mastodon_api_get_notifications_query_args', function( $args, $type 
 apply_filters(
 				'mastodon_api_get_notifications_query_args',
 				array(
-					'post_type'      => Comment_CPT::CPT,
 					'author__not_in' => array( get_current_user_id() ),
 				),
 				'mention',

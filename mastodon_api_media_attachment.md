@@ -29,14 +29,14 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-status.php:169](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L169)
-```php
-apply_filters( 'mastodon_api_media_attachment', null, $media_id )
-```
-
-- [includes/class-mastodon-api.php:2044](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2044)
+- [includes/class-mastodon-api.php:2216](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2216)
 ```php
 apply_filters( 'mastodon_api_media_attachment', null, $attachment_id )
+```
+
+- [includes/handler/class-status.php:171](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L171)
+```php
+apply_filters( 'mastodon_api_media_attachment', null, $media_id )
 ```
 
 

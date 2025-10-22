@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2344](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2344)
+- [includes/class-mastodon-api.php:2516](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2516)
 ```php
 do_action( 'mastodon_api_unreblog', $post )
 ```

@@ -44,7 +44,7 @@ apply_filters( 'mastodon_api_timelines_args', $args, $request )
 apply_filters( 'mastodon_api_timelines_args', $args, $request )
 ```
 
-- [includes/handler/class-search.php:83](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-search.php#L83)
+- [includes/handler/class-search.php:85](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-search.php#L85)
 ```php
 apply_filters( 'mastodon_api_timelines_args', $args, $request )
 ```

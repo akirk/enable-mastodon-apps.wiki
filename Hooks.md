@@ -1,8 +1,20 @@
 
+## admin-header.php
+
+- [`enable_mastodon_apps_debug_request_log`](enable_mastodon_apps_debug_request_log)
+
+## class-comment-cpt.php
+
+- [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` requests.
+- [`mastodon_api_account_id`](mastodon_api_account_id)
+
 ## class-handler.php
 
 - [`mastodon_api_get_posts_query_args`](mastodon_api_get_posts_query_args)
-- [`mastodon_api_status`](mastodon_api_status) Modify the status data.
+
+## class-mastodon-admin.php
+
+- [`enable_mastodon_apps_debug_time`](enable_mastodon_apps_debug_time)
 
 ## class-mastodon-api.php
 
@@ -15,10 +27,14 @@
 - [`mastodon_api_account_visibility`](mastodon_api_account_visibility)
 - [`mastodon_api_bookmarks_args`](mastodon_api_bookmarks_args) Modify the arguments for the bookmarks API request.
 - [`mastodon_api_canonical_user_id`](mastodon_api_canonical_user_id) Map a user id to a canonical user id.
+- [`mastodon_api_conversation`](mastodon_api_conversation)
+- [`mastodon_api_conversation_delete`](mastodon_api_conversation_delete) Modify the account conversations delete.
+- [`mastodon_api_conversation_mark_read`](mastodon_api_conversation_mark_read) Modify the account conversations mark read.
+- [`mastodon_api_conversations`](mastodon_api_conversations) Filter the account conversations.
 - [`mastodon_api_edit_status`](mastodon_api_edit_status)
 - [`mastodon_api_favourites_args`](mastodon_api_favourites_args) Modify the arguments for the favourites API request.
 - [`mastodon_api_generic_routes`](mastodon_api_generic_routes)
-- [`mastodon_api_in_reply_to_id`](mastodon_api_in_reply_to_id) Allow modifying the in_reply_to_id before it gets used
+- [`mastodon_api_in_reply_to_id`](mastodon_api_in_reply_to_id) Now test that this numeric ID can be used as in_reply_to_id
 - [`mastodon_api_instance_domain_blocks`](mastodon_api_instance_domain_blocks) Modify the instance domain_blocks returned for `/api/instance/domain_blocks` requests.
 - [`mastodon_api_instance_extended_description`](mastodon_api_instance_extended_description) Modify the instance extended_description returned for `/api/instance/extended_description` requests.
 - [`mastodon_api_instance_peers`](mastodon_api_instance_peers) Modify the instance peers returned for `/api/instance/peers` requests.
@@ -27,6 +43,7 @@
 - [`mastodon_api_instance_v1`](mastodon_api_instance_v1) Modify the instance data returned for `/api/instance` requests.
 - [`mastodon_api_instance_v2`](mastodon_api_instance_v2) Modify the instance data returned for `/api/instance` requests.
 - [`mastodon_api_mapback_user_id`](mastodon_api_mapback_user_id) Map back a public id to the previous user id.
+- [`mastodon_api_media_attachment`](mastodon_api_media_attachment) Filters the media attachment returned by the API.
 - [`mastodon_api_nodeinfo`](mastodon_api_nodeinfo)
 - [`mastodon_api_nodeinfo_software`](mastodon_api_nodeinfo_software)
 - [`mastodon_api_notification_clear`](mastodon_api_notification_clear)
@@ -40,16 +57,17 @@
 - [`mastodon_api_register_rest_routes`](mastodon_api_register_rest_routes)
 - [`mastodon_api_relationship`](mastodon_api_relationship) Modify the account relationship.
 - [`mastodon_api_search`](mastodon_api_search)
+- [`mastodon_api_status`](mastodon_api_status) Modify the status data.
 - [`mastodon_api_status_context`](mastodon_api_status_context)
 - [`mastodon_api_status_source`](mastodon_api_status_source)
 - [`mastodon_api_statuses`](mastodon_api_statuses) Filter the account statuses.
 - [`mastodon_api_submit_status`](mastodon_api_submit_status)
-- [`mastodon_api_submit_status_text`](mastodon_api_submit_status_text) Allow modifying the status text before it gets posted.
 - [`mastodon_api_tag_timeline`](mastodon_api_tag_timeline) Modify the timelines data returned for `/api/timelines/(tag)/` requests.
 - [`mastodon_api_timelines`](mastodon_api_timelines) Modify the timelines data returned for `/api/timelines/(home)` requests.
 - [`mastodon_api_unreact`](mastodon_api_unreact) 2764 = heart
 - [`mastodon_api_unreblog`](mastodon_api_unreblog)
 - [`mastodon_api_update_credentials`](mastodon_api_update_credentials) An action for clients to hook into for setting user profile data.
+- [`mastodon_api_valid_user`](mastodon_api_valid_user)
 
 ## class-mastodon-app.php
 
@@ -59,17 +77,19 @@
 
 ## class-notification.php
 
-- [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` requests.
 - [`mastodon_api_get_notifications_query_args`](mastodon_api_get_notifications_query_args) Get the WP_Query arguments for fetching notifications.
 - [`mastodon_api_notification_dismissed_tag`](mastodon_api_notification_dismissed_tag)
+- [`mastodon_api_notification_type`](mastodon_api_notification_type)
 
 ## class-relationship.php
 
-- [`mastodon_entity_relationship`](mastodon_entity_relationship) Modify account relationship.
+- [`mastodon_entity_relationship`](mastodon_entity_relationship)
 
 ## class-status.php
 
-- [`mastodon_api_media_attachment`](mastodon_api_media_attachment) Filters the media attachment returned by the API.
+- [`mastodon_api_status_context_post_statuses`](mastodon_api_status_context_post_statuses)
+- [`mastodon_api_status_context_post_types`](mastodon_api_status_context_post_types)
+- [`mastodon_api_submit_status_text`](mastodon_api_submit_status_text) Allow modifying the status text before it gets posted.
 
 ## class-timeline.php
 
