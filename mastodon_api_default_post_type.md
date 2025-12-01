@@ -33,7 +33,7 @@ apply_filters( 'mastodon_api_default_post_type', \Enable_Mastodon_Apps\Mastodon_
 apply_filters( 'mastodon_api_default_post_type', \Enable_Mastodon_Apps\Mastodon_API::POST_CPT )
 ```
 
-- [includes/class-mastodon-admin.php:814](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-admin.php#L814)
+- [includes/class-mastodon-admin.php:815](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-admin.php#L815)
 ```php
 apply_filters( 'mastodon_api_default_post_type', \Enable_Mastodon_Apps\Mastodon_API::POST_CPT )
 ```
