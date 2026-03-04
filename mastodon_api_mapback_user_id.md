@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2096](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2096)
+- [includes/class-mastodon-api.php:2102](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2102)
 ```php
 apply_filters( 'mastodon_api_mapback_user_id', $request->get_param( 'user_id' ) )
 ```

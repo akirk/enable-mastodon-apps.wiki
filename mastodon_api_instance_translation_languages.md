@@ -22,7 +22,7 @@ add_filter( 'mastodon_api_instance_translation_languages', function( $translatio
 
 ## Files
 
-- [includes/class-mastodon-api.php:3408](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3408)
+- [includes/class-mastodon-api.php:3414](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3414)
 ```php
 apply_filters( 'mastodon_api_instance_translation_languages', array() )
 ```
