@@ -88,17 +88,17 @@ apply_filters( 'mastodon_api_account', null, $comment->comment_author_url, null,
 apply_filters( 'mastodon_api_account', null, $comment->comment_author_url, $request, null )
 ```
 
-- [includes/class-mastodon-api.php:2393](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2393)
+- [includes/class-mastodon-api.php:2425](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2425)
 ```php
 \apply_filters( 'mastodon_api_account', null, $acct, $request, null )
 ```
 
-- [includes/class-mastodon-api.php:2590](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2590)
+- [includes/class-mastodon-api.php:2622](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2622)
 ```php
 apply_filters( 'mastodon_api_account', null, get_current_user_id(), $request, null )
 ```
 
-- [includes/class-mastodon-api.php:3046](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3046)
+- [includes/class-mastodon-api.php:3078](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3078)
 ```php
 \apply_filters( 'mastodon_api_account', null, $user_id, $request, null )
 ```
