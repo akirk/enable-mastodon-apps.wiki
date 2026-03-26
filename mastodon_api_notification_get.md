@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2989](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2989)
+- [includes/class-mastodon-api.php:2993](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2993)
 ```php
 apply_filters( 'mastodon_api_notification_get', null, $request )
 ```

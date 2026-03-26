@@ -10,6 +10,7 @@
 ## class-handler.php
 
 - [`mastodon_api_get_posts_query_args`](mastodon_api_get_posts_query_args)
+- [`mastodon_api_status`](mastodon_api_status) Modify the status data.
 
 ## class-mastodon-admin.php
 
@@ -18,7 +19,6 @@
 
 ## class-mastodon-api.php
 
-- [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` requests.
 - [`mastodon_api_account_follow`](mastodon_api_account_follow) Follow the given account.
 - [`mastodon_api_account_followers`](mastodon_api_account_followers) Modify the account followers.
 - [`mastodon_api_account_following`](mastodon_api_account_following) Modify the account following.
@@ -35,6 +35,7 @@
 - [`mastodon_api_edit_status`](mastodon_api_edit_status)
 - [`mastodon_api_favourites_args`](mastodon_api_favourites_args) Modify the arguments for the favourites API request.
 - [`mastodon_api_generic_routes`](mastodon_api_generic_routes)
+- [`mastodon_api_in_reply_to_id`](mastodon_api_in_reply_to_id) Now test that this numeric ID can be used as in_reply_to_id
 - [`mastodon_api_instance_domain_blocks`](mastodon_api_instance_domain_blocks) Modify the instance domain_blocks returned for `/api/instance/domain_blocks` requests.
 - [`mastodon_api_instance_extended_description`](mastodon_api_instance_extended_description) Modify the instance extended_description returned for `/api/instance/extended_description` requests.
 - [`mastodon_api_instance_peers`](mastodon_api_instance_peers) Modify the instance peers returned for `/api/instance/peers` requests.
@@ -43,7 +44,6 @@
 - [`mastodon_api_instance_v1`](mastodon_api_instance_v1) Modify the instance data returned for `/api/instance` requests.
 - [`mastodon_api_instance_v2`](mastodon_api_instance_v2) Modify the instance data returned for `/api/instance` requests.
 - [`mastodon_api_mapback_user_id`](mastodon_api_mapback_user_id) Map back a public id to the previous user id.
-- [`mastodon_api_media_attachment`](mastodon_api_media_attachment) Filters the media attachment returned by the API.
 - [`mastodon_api_nodeinfo`](mastodon_api_nodeinfo)
 - [`mastodon_api_nodeinfo_software`](mastodon_api_nodeinfo_software)
 - [`mastodon_api_notification_clear`](mastodon_api_notification_clear)
@@ -57,7 +57,6 @@
 - [`mastodon_api_register_rest_routes`](mastodon_api_register_rest_routes)
 - [`mastodon_api_relationship`](mastodon_api_relationship) Modify the account relationship.
 - [`mastodon_api_search`](mastodon_api_search)
-- [`mastodon_api_status`](mastodon_api_status) Modify the status data.
 - [`mastodon_api_status_context`](mastodon_api_status_context)
 - [`mastodon_api_status_source`](mastodon_api_status_source)
 - [`mastodon_api_statuses`](mastodon_api_statuses) Filter the account statuses.
@@ -88,16 +87,14 @@
 
 - [`mastodon_entity_relationship`](mastodon_entity_relationship)
 
+## class-search.php
+
+- [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` requests.
+- [`mastodon_api_timelines_args`](mastodon_api_timelines_args) Filter the query arguments for the timeline.
+
 ## class-status.php
 
+- [`mastodon_api_media_attachment`](mastodon_api_media_attachment) Filters the media attachment returned by the API.
 - [`mastodon_api_status_context_post_statuses`](mastodon_api_status_context_post_statuses)
 - [`mastodon_api_status_context_post_types`](mastodon_api_status_context_post_types)
 - [`mastodon_api_submit_status_text`](mastodon_api_submit_status_text) Allow modifying the status text before it gets posted.
-
-## class-timeline.php
-
-- [`mastodon_api_timelines_args`](mastodon_api_timelines_args) Filter the query arguments for the timeline.
-
-## test-search-endpoint.php
-
-- [`mastodon_api_in_reply_to_id`](mastodon_api_in_reply_to_id) Allow modifying the in_reply_to_id before it gets used

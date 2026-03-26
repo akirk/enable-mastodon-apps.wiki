@@ -1,7 +1,5 @@
 
-Allow modifying the in_reply_to_id before it gets used
-
-For example, this could be a remapped blog id, or a remapped URL.
+Now test that this numeric ID can be used as in_reply_to_id
 
 ## Auto-generated Example
 
@@ -31,6 +29,16 @@ add_filter(
 
 ## Files
 
+- [includes/class-mastodon-api.php:2227](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2227)
+```php
+apply_filters( 'mastodon_api_in_reply_to_id', $request->get_param( 'in_reply_to_id' ), $request )
+```
+
+- [includes/class-mastodon-api.php:2599](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2599)
+```php
+apply_filters( 'mastodon_api_in_reply_to_id', $request->get_param( 'in_reply_to_id' ), $request )
+```
+
 - [tests/test-search-endpoint.php:207](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-search-endpoint.php#L207)
 ```php
 apply_filters( 'mastodon_api_in_reply_to_id', $numeric_id )
@@ -44,16 +52,6 @@ apply_filters( 'mastodon_api_in_reply_to_id', $regular_id )
 - [tests/test-search-endpoint.php:240](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-search-endpoint.php#L240)
 ```php
 apply_filters( 'mastodon_api_in_reply_to_id', $processed_status->id )
-```
-
-- [includes/class-mastodon-api.php:2223](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2223)
-```php
-apply_filters( 'mastodon_api_in_reply_to_id', $request->get_param( 'in_reply_to_id' ), $request )
-```
-
-- [includes/class-mastodon-api.php:2595](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2595)
-```php
-apply_filters( 'mastodon_api_in_reply_to_id', $request->get_param( 'in_reply_to_id' ), $request )
 ```
 
 
