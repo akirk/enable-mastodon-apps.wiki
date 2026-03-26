@@ -28,7 +28,7 @@ apply_filters( 'mastodon_api_default_post_type', \Enable_Mastodon_Apps\Mastodon_
 apply_filters( 'mastodon_api_default_post_type', \Enable_Mastodon_Apps\Mastodon_API::POST_CPT )
 ```
 
-- [includes/class-mastodon-admin.php:821](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-admin.php#L821)
+- [includes/class-mastodon-admin.php:836](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-admin.php#L836)
 ```php
 apply_filters( 'mastodon_api_default_post_type', \Enable_Mastodon_Apps\Mastodon_API::POST_CPT )
 ```

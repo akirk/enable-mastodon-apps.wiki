@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2532](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2532)
+- [includes/class-mastodon-api.php:2534](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2534)
 ```php
 do_action( 'mastodon_api_reblog', $post )
 ```

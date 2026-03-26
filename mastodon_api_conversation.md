@@ -22,12 +22,12 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:3541](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3541)
+- [includes/class-mastodon-api.php:3590](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3590)
 ```php
 apply_filters( 'mastodon_api_conversation', null, $id )
 ```
 
-- [includes/class-mastodon-api.php:3555](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3555)
+- [includes/class-mastodon-api.php:3604](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3604)
 ```php
 apply_filters( 'mastodon_api_conversation', null, $id )
 ```

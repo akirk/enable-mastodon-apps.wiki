@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2847](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2847)
+- [includes/class-mastodon-api.php:2849](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2849)
 ```php
 apply_filters( 'mastodon_api_account_follow', $user_id, $request )
 ```

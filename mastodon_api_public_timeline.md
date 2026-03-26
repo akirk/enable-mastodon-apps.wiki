@@ -22,7 +22,7 @@ add_filter( 'mastodon_api_public_timeline', function( $statuses, $request ) {
 
 ## Files
 
-- [includes/class-mastodon-api.php:2392](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2392)
+- [includes/class-mastodon-api.php:2394](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2394)
 ```php
 \apply_filters( 'mastodon_api_public_timeline', null, $request )
 ```
