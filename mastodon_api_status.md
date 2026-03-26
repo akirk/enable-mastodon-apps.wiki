@@ -7,12 +7,12 @@ Modify the status data.
 add_filter(
     'mastodon_api_status',
     function (
-        array $account = null,
+        array $status = null,
         int $post_id,
         array $data
     ) {
         // Your code here
-        return $account;
+        return $status;
     },
     10,
     3
@@ -21,7 +21,7 @@ add_filter(
 
 ## Parameters
 
-- *`array|null`* `$account` The status data.
+- *`array|null`* `$status` The status data.
 - *`int`* `$post_id` The object ID to get the status from.
 - *`array`* `$data` Additional status data.
 
@@ -31,9 +31,39 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-handler.php:106](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-handler.php#L106)
+- [includes/class-mastodon-api.php:2487](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2487)
 ```php
-apply_filters( 'mastodon_api_status', null, $post->ID, array() )
+apply_filters( 'mastodon_api_status', null, $post_id, array() )
+```
+
+- [includes/class-mastodon-api.php:2512](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2512)
+```php
+apply_filters( 'mastodon_api_status', null, $post_id, array() )
+```
+
+- [includes/class-mastodon-api.php:2539](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2539)
+```php
+apply_filters( 'mastodon_api_status', null, $post_id, array() )
+```
+
+- [includes/class-mastodon-api.php:2565](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2565)
+```php
+apply_filters( 'mastodon_api_status', null, $post_id, array() )
+```
+
+- [includes/class-mastodon-api.php:2631](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2631)
+```php
+apply_filters( 'mastodon_api_status', null, $post_id, array() )
+```
+
+- [includes/class-mastodon-api.php:2669](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2669)
+```php
+apply_filters( 'mastodon_api_status', null, $post_id, array() )
+```
+
+- [includes/class-mastodon-api.php:2722](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2722)
+```php
+apply_filters( 'mastodon_api_status', null, $post_id, array() )
 ```
 
 - [includes/handler/class-status.php:432](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L432)
@@ -80,6 +110,11 @@ apply_filters(
 			)
 ```
 
+- [includes/handler/class-handler.php:106](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-handler.php#L106)
+```php
+apply_filters( 'mastodon_api_status', null, $post->ID, array() )
+```
+
 - [includes/handler/class-notification.php:167](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L167)
 ```php
 apply_filters( 'mastodon_api_status', null, $post->post_parent, array() )
@@ -98,41 +133,6 @@ apply_filters( 'mastodon_api_status', null, $post->ID, array() )
 - [includes/handler/class-conversation.php:81](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-conversation.php#L81)
 ```php
 apply_filters( 'mastodon_api_status', null, $last_status->ID )
-```
-
-- [includes/class-mastodon-api.php:2487](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2487)
-```php
-apply_filters( 'mastodon_api_status', null, $post_id, array() )
-```
-
-- [includes/class-mastodon-api.php:2512](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2512)
-```php
-apply_filters( 'mastodon_api_status', null, $post_id, array() )
-```
-
-- [includes/class-mastodon-api.php:2539](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2539)
-```php
-apply_filters( 'mastodon_api_status', null, $post_id, array() )
-```
-
-- [includes/class-mastodon-api.php:2565](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2565)
-```php
-apply_filters( 'mastodon_api_status', null, $post_id, array() )
-```
-
-- [includes/class-mastodon-api.php:2631](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2631)
-```php
-apply_filters( 'mastodon_api_status', null, $post_id, array() )
-```
-
-- [includes/class-mastodon-api.php:2669](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2669)
-```php
-apply_filters( 'mastodon_api_status', null, $post_id, array() )
-```
-
-- [includes/class-mastodon-api.php:2722](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2722)
-```php
-apply_filters( 'mastodon_api_status', null, $post_id, array() )
 ```
 
 
