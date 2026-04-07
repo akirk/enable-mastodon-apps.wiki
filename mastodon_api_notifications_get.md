@@ -5,13 +5,16 @@ add_filter(
     'mastodon_api_notifications_get',
     function (
         array $array,
-        $request
+        $request,
+        $limit,
+        $before_date,
+        $after_date
     ) {
         // Your code here
         return $array;
     },
     10,
-    2
+    5
 );
 ```
 
@@ -19,12 +22,15 @@ add_filter(
 
 - *`array`* `$array`
 - `$request`
+- `$limit`
+- `$before_date`
+- `$after_date`
 
 ## Files
 
-- [includes/class-mastodon-api.php:3022](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3022)
+- [includes/class-mastodon-api.php:3053](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3053)
 ```php
-apply_filters( 'mastodon_api_notifications_get', array(), $request )
+apply_filters( 'mastodon_api_notifications_get', array(), $request, $limit, $before_date, $after_date )
 ```
 
 

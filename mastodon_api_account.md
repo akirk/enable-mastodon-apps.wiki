@@ -58,7 +58,7 @@ add_filter(
 apply_filters( 'mastodon_api_account', null, get_current_user_id(), $request, null )
 ```
 
-- [includes/class-mastodon-api.php:3100](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3100)
+- [includes/class-mastodon-api.php:3131](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3131)
 ```php
 \apply_filters( 'mastodon_api_account', null, $user_id, $request, null )
 ```
