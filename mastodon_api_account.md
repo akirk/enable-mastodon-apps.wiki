@@ -48,17 +48,17 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2431](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2431)
+- [includes/class-mastodon-api.php:2447](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2447)
 ```php
 \apply_filters( 'mastodon_api_account', null, $acct, $request, null )
 ```
 
-- [includes/class-mastodon-api.php:2628](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2628)
+- [includes/class-mastodon-api.php:2644](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2644)
 ```php
 apply_filters( 'mastodon_api_account', null, get_current_user_id(), $request, null )
 ```
 
-- [includes/class-mastodon-api.php:3084](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3084)
+- [includes/class-mastodon-api.php:3100](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3100)
 ```php
 \apply_filters( 'mastodon_api_account', null, $user_id, $request, null )
 ```

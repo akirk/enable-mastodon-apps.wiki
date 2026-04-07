@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:346](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L346)
+- [includes/class-mastodon-api.php:362](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L362)
 ```php
 apply_filters(
 			'mastodon_api_parametrized_routes',

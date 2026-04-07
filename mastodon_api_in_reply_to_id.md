@@ -46,12 +46,12 @@ apply_filters( 'mastodon_api_in_reply_to_id', $regular_id )
 apply_filters( 'mastodon_api_in_reply_to_id', $processed_status->id )
 ```
 
-- [includes/class-mastodon-api.php:2229](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2229)
+- [includes/class-mastodon-api.php:2245](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2245)
 ```php
 apply_filters( 'mastodon_api_in_reply_to_id', $request->get_param( 'in_reply_to_id' ), $request )
 ```
 
-- [includes/class-mastodon-api.php:2601](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2601)
+- [includes/class-mastodon-api.php:2617](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2617)
 ```php
 apply_filters( 'mastodon_api_in_reply_to_id', $request->get_param( 'in_reply_to_id' ), $request )
 ```
