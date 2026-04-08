@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:3322](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3322)
+- [includes/class-mastodon-api.php:3347](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3347)
 ```php
 apply_filters( 'mastodon_api_nodeinfo', $ret, $nodeinfo_version )
 ```
