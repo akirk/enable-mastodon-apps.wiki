@@ -26,7 +26,7 @@ add_action(
 
 ## Files
 
-- [includes/class-mastodon-api.php:3674](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3674)
+- [includes/class-mastodon-api.php:3692](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3692)
 ```php
 do_action( 'mastodon_api_conversation_delete', $id, $request )
 ```

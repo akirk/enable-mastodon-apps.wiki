@@ -26,7 +26,7 @@ add_action(
 
 ## Files
 
-- [includes/class-mastodon-api.php:3660](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3660)
+- [includes/class-mastodon-api.php:3678](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3678)
 ```php
 do_action( 'mastodon_api_conversation_mark_read', $id, $request )
 ```
