@@ -1,5 +1,5 @@
 
-Modify the account conversations delete.
+Delete a conversation.
 
 ## Auto-generated Example
 
@@ -7,26 +7,24 @@ Modify the account conversations delete.
 add_action(
     'mastodon_api_conversation_delete',
     function (
-        array $conversations,
-        int $user_id,
+        int $id,
         WP_REST_Request $request
     ) {
         // Your code here
     },
     10,
-    3
+    2
 );
 ```
 
 ## Parameters
 
-- *`array`* `$conversations` The account conversations.
-- *`int`* `$user_id` The user ID.
+- *`int`* `$id` The conversation ID.
 - *`WP_REST_Request`* `$request` The request object.
 
 ## Files
 
-- [includes/class-mastodon-api.php:3716](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3716)
+- [includes/class-mastodon-api.php:3767](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3767)
 ```php
 do_action( 'mastodon_api_conversation_delete', $id, $request )
 ```

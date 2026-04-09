@@ -27,11 +27,11 @@
 - [`mastodon_api_account_visibility`](mastodon_api_account_visibility)
 - [`mastodon_api_bookmarks_args`](mastodon_api_bookmarks_args) Modify the arguments for the bookmarks API request.
 - [`mastodon_api_canonical_user_id`](mastodon_api_canonical_user_id) Map a user id to a canonical user id.
-- [`mastodon_api_conversation`](mastodon_api_conversation)
-- [`mastodon_api_conversation_delete`](mastodon_api_conversation_delete) Modify the account conversations delete.
-- [`mastodon_api_conversation_mark_read`](mastodon_api_conversation_mark_read) Modify the account conversations mark read.
+- [`mastodon_api_conversation`](mastodon_api_conversation) Get a single conversation by ID.
+- [`mastodon_api_conversation_delete`](mastodon_api_conversation_delete) Delete a conversation.
+- [`mastodon_api_conversation_mark_read`](mastodon_api_conversation_mark_read) Mark a conversation as read.
 - [`mastodon_api_conversations`](mastodon_api_conversations) Filter the account conversations.
-- [`mastodon_api_edit_status`](mastodon_api_edit_status)
+- [`mastodon_api_edit_status`](mastodon_api_edit_status) Filter the edited status.
 - [`mastodon_api_favourites_args`](mastodon_api_favourites_args) Modify the arguments for the favourites API request.
 - [`mastodon_api_generic_routes`](mastodon_api_generic_routes)
 - [`mastodon_api_instance_domain_blocks`](mastodon_api_instance_domain_blocks) Modify the instance domain_blocks returned for `/api/instance/domain_blocks` requests.
@@ -58,10 +58,10 @@
 - [`mastodon_api_search`](mastodon_api_search)
 - [`mastodon_api_status`](mastodon_api_status) Modify the status data.
 - [`mastodon_api_status_by_url`](mastodon_api_status_by_url) Fetch a status by its remote URL.
-- [`mastodon_api_status_context`](mastodon_api_status_context)
-- [`mastodon_api_status_source`](mastodon_api_status_source)
+- [`mastodon_api_status_context`](mastodon_api_status_context) Get the status context (ancestors and descendants).
+- [`mastodon_api_status_source`](mastodon_api_status_source) Get the status source data.
 - [`mastodon_api_statuses`](mastodon_api_statuses) Filter the account statuses.
-- [`mastodon_api_submit_status`](mastodon_api_submit_status)
+- [`mastodon_api_submit_status`](mastodon_api_submit_status) Filter the submitted status.
 - [`mastodon_api_tag`](mastodon_api_tag) Modify the tag data returned for `/api/v1/tags/:name` requests.
 - [`mastodon_api_tag_timeline`](mastodon_api_tag_timeline) Modify the timelines data returned for `/api/timelines/(tag)/` requests.
 - [`mastodon_api_timelines`](mastodon_api_timelines) Modify the timelines data returned for `/api/timelines/(home)` requests.

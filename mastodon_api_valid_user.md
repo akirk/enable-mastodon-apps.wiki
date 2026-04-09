@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:3169](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3169)
+- [includes/class-mastodon-api.php:3215](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3215)
 ```php
 apply_filters( 'mastodon_api_valid_user', false, $user_id )
 ```

@@ -25,9 +25,13 @@ add_filter(
 - *`string`* `$user_id` The user ID.
 - *`WP_REST_Request`* `$request` The request object.
 
+## Returns
+
+`string` The user ID.
+
 ## Files
 
-- [includes/class-mastodon-api.php:2929](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2929)
+- [includes/class-mastodon-api.php:2974](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2974)
 ```php
 apply_filters( 'mastodon_api_account_follow', $user_id, $request )
 ```

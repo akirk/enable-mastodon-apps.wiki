@@ -2,26 +2,25 @@
 Modify the instance data returned for `/api/instance` requests.
 
 
-
 ## Example
 
 ```php
-add_filter( 'mastodon_api_instance_v2', function( $instance_data ) {
-     return new Entity\Instance();
- } );
+add_filter( 'mastodon_api_instance_v1', function( $instance_data ) {
+    return new Entity\Instance();
+} );
 ```
 
 ## Parameters
 
-- *`array`* `$ret` The instance data.
+- *`Enable_Mastodon_Apps\Entity\Instance|null`* `$instance` The instance data.
 
 ## Returns
 
-`array` The modified instance data.
+`Enable_Mastodon_Apps\Entity\Instance` The modified instance data.
 
 ## Files
 
-- [includes/class-mastodon-api.php:3451](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3451)
+- [includes/class-mastodon-api.php:3496](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3496)
 ```php
 apply_filters( 'mastodon_api_instance_v1', null )
 ```

@@ -5,25 +5,26 @@ Modify the account relationships.
 ## Example
 
 ```php
-apply_filters( 'mastodon_api_account_relationships', function ( $relationships, $user_ids, $request ) {
+add_filter( 'mastodon_api_account_relationships', function ( $relationships, $user_ids, $request ) {
    $relationships[0]->following = true;
 
    return $relationships;
-} );
+}, 10, 3 );
+```
 
 ## Parameters
 
-- *`array`* `$relationships` The account relationships.
+- *`Enable_Mastodon_Apps\Entity\Relationship[]`* `$relationships` The account relationships.
 - *`array`* `$user_ids` The user IDs.
 - *`WP_REST_Request`* `$request` The request object.
 
 ## Returns
 
-`array` The modified account relationships.
+`Enable_Mastodon_Apps\Entity\Relationship[]` The modified account relationships.
 
 ## Files
 
-- [includes/class-mastodon-api.php:2992](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2992)
+- [includes/class-mastodon-api.php:3038](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3038)
 ```php
 apply_filters( 'mastodon_api_account_relationships', $relationships, $user_ids, $request )
 ```

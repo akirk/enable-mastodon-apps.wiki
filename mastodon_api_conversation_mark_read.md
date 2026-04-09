@@ -1,5 +1,5 @@
 
-Modify the account conversations mark read.
+Mark a conversation as read.
 
 ## Auto-generated Example
 
@@ -7,26 +7,24 @@ Modify the account conversations mark read.
 add_action(
     'mastodon_api_conversation_mark_read',
     function (
-        array $conversations,
-        int $user_id,
+        int $id,
         WP_REST_Request $request
     ) {
         // Your code here
     },
     10,
-    3
+    2
 );
 ```
 
 ## Parameters
 
-- *`array`* `$conversations` The account conversations.
-- *`int`* `$user_id` The user ID.
+- *`int`* `$id` The conversation ID.
 - *`WP_REST_Request`* `$request` The request object.
 
 ## Files
 
-- [includes/class-mastodon-api.php:3702](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3702)
+- [includes/class-mastodon-api.php:3747](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3747)
 ```php
 do_action( 'mastodon_api_conversation_mark_read', $id, $request )
 ```
