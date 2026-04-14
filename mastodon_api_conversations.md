@@ -35,7 +35,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:3734](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3734)
+- [includes/class-mastodon-api.php:3808](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3808)
 ```php
 apply_filters( 'mastodon_api_conversations', null, get_current_user_id(), $request->get_param( 'limit' ), $request->get_param( 'min_id' ), $request->get_param( 'max_id' ) )
 ```

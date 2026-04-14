@@ -18,7 +18,7 @@ add_filter( 'mastodon_api_default_post_type', function( $post_type ) {
 
 ## Files
 
-- [includes/class-mastodon-app.php:889](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L889)
+- [includes/class-mastodon-app.php:894](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L894)
 ```php
 apply_filters( 'mastodon_api_default_post_type', \Enable_Mastodon_Apps\Mastodon_API::POST_CPT )
 ```
