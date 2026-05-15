@@ -68,7 +68,7 @@ apply_filters( 'mastodon_api_account', null, get_current_user_id(), $request, nu
 apply_filters( 'mastodon_api_account', null, $message->post_author )
 ```
 
-- [includes/handler/class-status.php:152](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L152)
+- [includes/handler/class-status.php:156](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L156)
 ```php
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```

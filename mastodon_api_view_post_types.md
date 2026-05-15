@@ -22,7 +22,7 @@ add_filter( 'mastodon_api_view_post_types', function( $view_post_types ) {
 
 ## Files
 
-- [includes/class-mastodon-app.php:919](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L919)
+- [includes/class-mastodon-app.php:940](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L940)
 ```php
 apply_filters( 'mastodon_api_view_post_types', $view_post_types )
 ```

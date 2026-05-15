@@ -18,7 +18,7 @@ add_filter( 'mastodon_api_default_post_type', function( $post_type ) {
 
 ## Files
 
-- [includes/class-mastodon-app.php:894](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L894)
+- [includes/class-mastodon-app.php:915](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L915)
 ```php
 apply_filters( 'mastodon_api_default_post_type', \Enable_Mastodon_Apps\Mastodon_API::POST_CPT )
 ```
@@ -33,7 +33,7 @@ apply_filters( 'mastodon_api_default_post_type', \Enable_Mastodon_Apps\Mastodon_
 apply_filters( 'mastodon_api_default_post_type', \Enable_Mastodon_Apps\Mastodon_API::POST_CPT )
 ```
 
-- [includes/class-mastodon-admin.php:836](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-admin.php#L836)
+- [includes/class-mastodon-admin.php:842](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-admin.php#L842)
 ```php
 apply_filters( 'mastodon_api_default_post_type', \Enable_Mastodon_Apps\Mastodon_API::POST_CPT )
 ```
