@@ -76,17 +76,17 @@ apply_filters( 'mastodon_api_status', null, $post_id, array() )
 apply_filters( 'mastodon_api_status', null, $last_status->ID )
 ```
 
-- [includes/handler/class-status.php:437](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L437)
+- [includes/handler/class-status.php:440](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L440)
 ```php
 apply_filters( 'mastodon_api_status', null, $post_id, array() )
 ```
 
-- [includes/handler/class-status.php:494](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L494)
+- [includes/handler/class-status.php:497](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L497)
 ```php
 apply_filters( 'mastodon_api_status', null, $post_id, array() )
 ```
 
-- [includes/handler/class-status.php:555](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L555)
+- [includes/handler/class-status.php:558](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L558)
 ```php
 apply_filters(
 			'mastodon_api_status',
@@ -98,7 +98,7 @@ apply_filters(
 		)
 ```
 
-- [includes/handler/class-status.php:618](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L618)
+- [includes/handler/class-status.php:621](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L621)
 ```php
 apply_filters(
 			'mastodon_api_status',
@@ -110,7 +110,7 @@ apply_filters(
 		)
 ```
 
-- [includes/handler/class-status.php:692](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L692)
+- [includes/handler/class-status.php:695](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L695)
 ```php
 apply_filters(
 				'mastodon_api_status',
