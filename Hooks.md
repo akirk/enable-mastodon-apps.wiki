@@ -5,7 +5,12 @@
 
 ## class-comment-cpt.php
 
+- [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` requests.
 - [`mastodon_api_account_id`](mastodon_api_account_id)
+
+## class-conversation.php
+
+- [`mastodon_api_status`](mastodon_api_status) Modify the status data.
 
 ## class-handler.php
 
@@ -17,7 +22,6 @@
 
 ## class-mastodon-api.php
 
-- [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` requests.
 - [`mastodon_api_account_follow`](mastodon_api_account_follow) Follow the given account.
 - [`mastodon_api_account_followers`](mastodon_api_account_followers) Modify the account followers.
 - [`mastodon_api_account_following`](mastodon_api_account_following) Modify the account following.
@@ -34,6 +38,7 @@
 - [`mastodon_api_edit_status`](mastodon_api_edit_status) Filter the edited status.
 - [`mastodon_api_favourites_args`](mastodon_api_favourites_args) Modify the arguments for the favourites API request.
 - [`mastodon_api_generic_routes`](mastodon_api_generic_routes)
+- [`mastodon_api_in_reply_to_id`](mastodon_api_in_reply_to_id) Now test that this numeric ID can be used as in_reply_to_id
 - [`mastodon_api_instance_domain_blocks`](mastodon_api_instance_domain_blocks) Modify the instance domain_blocks returned for `/api/instance/domain_blocks` requests.
 - [`mastodon_api_instance_extended_description`](mastodon_api_instance_extended_description) Modify the instance extended_description returned for `/api/instance/extended_description` requests.
 - [`mastodon_api_instance_peers`](mastodon_api_instance_peers) Modify the instance peers returned for `/api/instance/peers` requests.
@@ -42,7 +47,6 @@
 - [`mastodon_api_instance_v1`](mastodon_api_instance_v1) Modify the instance data returned for `/api/instance` requests.
 - [`mastodon_api_instance_v2`](mastodon_api_instance_v2) Modify the instance data returned for `/api/instance` requests.
 - [`mastodon_api_mapback_user_id`](mastodon_api_mapback_user_id) Map back a public id to the previous user id.
-- [`mastodon_api_media_attachment`](mastodon_api_media_attachment) Filters the media attachment returned by the API.
 - [`mastodon_api_nodeinfo`](mastodon_api_nodeinfo)
 - [`mastodon_api_nodeinfo_software`](mastodon_api_nodeinfo_software)
 - [`mastodon_api_notification_clear`](mastodon_api_notification_clear)
@@ -56,7 +60,6 @@
 - [`mastodon_api_register_rest_routes`](mastodon_api_register_rest_routes)
 - [`mastodon_api_relationship`](mastodon_api_relationship) Modify the account relationship.
 - [`mastodon_api_search`](mastodon_api_search)
-- [`mastodon_api_status`](mastodon_api_status) Modify the status data.
 - [`mastodon_api_status_by_url`](mastodon_api_status_by_url) Fetch a status by its remote URL.
 - [`mastodon_api_status_context`](mastodon_api_status_context) Get the status context (ancestors and descendants).
 - [`mastodon_api_status_source`](mastodon_api_status_source) Get the status source data.
@@ -70,12 +73,15 @@
 - [`mastodon_api_update_credentials`](mastodon_api_update_credentials) An action for clients to hook into for setting user profile data.
 - [`mastodon_api_valid_user`](mastodon_api_valid_user)
 
-## class-mastodon-app.php
+## class-mastodon-app-storage.php
 
 - [`mastodon_api_default_post_type`](mastodon_api_default_post_type) The default post type for posting from Mastodon apps when the configured to do so.
-- [`mastodon_api_new_app`](mastodon_api_new_app) Fires after a new app is created.
 - [`mastodon_api_new_app_post_formats`](mastodon_api_new_app_post_formats) Post formats to be enabled for new apps.
 - [`mastodon_api_view_post_types`](mastodon_api_view_post_types) Standard post types that the app can view.
+
+## class-mastodon-app.php
+
+- [`mastodon_api_new_app`](mastodon_api_new_app) Fires after a new app is created.
 
 ## class-notification.php
 
@@ -93,11 +99,8 @@
 
 ## class-status.php
 
+- [`mastodon_api_media_attachment`](mastodon_api_media_attachment) Filters the media attachment returned by the API.
 - [`mastodon_api_status_context_post_statuses`](mastodon_api_status_context_post_statuses)
 - [`mastodon_api_status_context_post_types`](mastodon_api_status_context_post_types)
 - [`mastodon_api_submit_post_data`](mastodon_api_submit_post_data) Allow modifying the post data before it gets inserted or updated.
 - [`mastodon_api_submit_status_text`](mastodon_api_submit_status_text) Allow modifying the status text before it gets posted.
-
-## test-search-endpoint.php
-
-- [`mastodon_api_in_reply_to_id`](mastodon_api_in_reply_to_id) Allow modifying the in_reply_to_id before it gets used
