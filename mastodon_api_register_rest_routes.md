@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [includes/class-mastodon-api.php:1723](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1723)
+- [includes/class-mastodon-api.php:1747](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L1747)
 ```php
 do_action( 'mastodon_api_register_rest_routes', $this )
 ```

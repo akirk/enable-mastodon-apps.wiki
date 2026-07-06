@@ -22,7 +22,7 @@ add_filter( 'mastodon_api_instance_peers', function( $peers ) {
 
 ## Files
 
-- [includes/class-mastodon-api.php:3624](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3624)
+- [includes/class-mastodon-api.php:3736](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3736)
 ```php
 apply_filters( 'mastodon_api_instance_peers', $peers )
 ```

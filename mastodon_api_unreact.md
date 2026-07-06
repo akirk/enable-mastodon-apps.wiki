@@ -1,6 +1,3 @@
-
-2764 = heart
-
 ## Auto-generated Example
 
 ```php
@@ -8,7 +5,7 @@ add_action(
     'mastodon_api_unreact',
     function (
         $post_id,
-        string $2b50
+        $this-_get_reaction_for_status_action
     ) {
         // Your code here
     },
@@ -20,13 +17,18 @@ add_action(
 ## Parameters
 
 - `$post_id`
-- *`string`* `$2b50`
+- `$this-_get_reaction_for_status_action`
 
 ## Files
 
-- [includes/class-mastodon-api.php:2672](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2672)
+- [includes/class-mastodon-api.php:2736](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2736)
 ```php
-do_action( 'mastodon_api_unreact', $post_id, '2b50' )
+do_action( 'mastodon_api_unreact', $post_id, $this->get_reaction_for_status_action( 'favourite' ) )
+```
+
+- [includes/class-mastodon-api.php:2784](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2784)
+```php
+do_action( 'mastodon_api_unreact', $post_id, $this->get_reaction_for_status_action( 'bookmark' ) )
 ```
 
 

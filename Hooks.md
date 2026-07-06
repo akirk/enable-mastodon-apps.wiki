@@ -24,6 +24,7 @@
 - [`mastodon_api_account_statuses_args`](mastodon_api_account_statuses_args)
 - [`mastodon_api_account_unfollow`](mastodon_api_account_unfollow) Unfollow the given account.
 - [`mastodon_api_account_visibility`](mastodon_api_account_visibility)
+- [`mastodon_api_bookmark_reaction`](mastodon_api_bookmark_reaction)
 - [`mastodon_api_bookmarks_args`](mastodon_api_bookmarks_args) Modify the arguments for the bookmarks API request.
 - [`mastodon_api_canonical_user_id`](mastodon_api_canonical_user_id) Map a user id to a canonical user id.
 - [`mastodon_api_conversation`](mastodon_api_conversation) Get a single conversation by ID.
@@ -31,6 +32,7 @@
 - [`mastodon_api_conversation_mark_read`](mastodon_api_conversation_mark_read) Mark a conversation as read.
 - [`mastodon_api_conversations`](mastodon_api_conversations) Filter the account conversations.
 - [`mastodon_api_edit_status`](mastodon_api_edit_status) Filter the edited status.
+- [`mastodon_api_favourite_reaction`](mastodon_api_favourite_reaction)
 - [`mastodon_api_favourites_args`](mastodon_api_favourites_args) Modify the arguments for the favourites API request.
 - [`mastodon_api_generic_routes`](mastodon_api_generic_routes)
 - [`mastodon_api_in_reply_to_id`](mastodon_api_in_reply_to_id) Now test that this numeric ID can be used as in_reply_to_id
@@ -50,7 +52,7 @@
 - [`mastodon_api_notifications_get`](mastodon_api_notifications_get)
 - [`mastodon_api_parametrized_routes`](mastodon_api_parametrized_routes)
 - [`mastodon_api_public_timeline`](mastodon_api_public_timeline) Modify the public timelines data returned for `/api/timelines/(public)` requests.
-- [`mastodon_api_react`](mastodon_api_react) 2764 = heart
+- [`mastodon_api_react`](mastodon_api_react)
 - [`mastodon_api_reblog`](mastodon_api_reblog)
 - [`mastodon_api_register_rest_routes`](mastodon_api_register_rest_routes)
 - [`mastodon_api_relationship`](mastodon_api_relationship) Modify the account relationship.
@@ -63,13 +65,17 @@
 - [`mastodon_api_tag`](mastodon_api_tag) Modify the tag data returned for `/api/v1/tags/:name` requests.
 - [`mastodon_api_tag_timeline`](mastodon_api_tag_timeline) Modify the timelines data returned for `/api/timelines/(tag)/` requests.
 - [`mastodon_api_timelines`](mastodon_api_timelines) Modify the timelines data returned for `/api/timelines/(home)` requests.
-- [`mastodon_api_unreact`](mastodon_api_unreact) 2764 = heart
+- [`mastodon_api_unreact`](mastodon_api_unreact)
 - [`mastodon_api_unreblog`](mastodon_api_unreblog)
 - [`mastodon_api_update_credentials`](mastodon_api_update_credentials) An action for clients to hook into for setting user profile data.
 - [`mastodon_api_valid_user`](mastodon_api_valid_user)
 
 ## class-mastodon-app.php
 
+- [`friends_bookmarks_emoji`](friends_bookmarks_emoji)
+- [`friends_favourites_emoji`](friends_favourites_emoji)
+- [`mastodon_api_default_bookmark_reaction`](mastodon_api_default_bookmark_reaction)
+- [`mastodon_api_default_favourite_reaction`](mastodon_api_default_favourite_reaction)
 - [`mastodon_api_default_post_type`](mastodon_api_default_post_type) The default post type for posting from Mastodon apps when the configured to do so.
 - [`mastodon_api_new_app`](mastodon_api_new_app) Fires after a new app is created.
 - [`mastodon_api_new_app_post_formats`](mastodon_api_new_app_post_formats) Post formats to be enabled for new apps.

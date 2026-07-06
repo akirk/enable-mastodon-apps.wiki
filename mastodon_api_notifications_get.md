@@ -28,7 +28,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:3237](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3237)
+- [includes/class-mastodon-api.php:3349](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3349)
 ```php
 apply_filters( 'mastodon_api_notifications_get', array(), $request, $limit, $before_date, $after_date )
 ```

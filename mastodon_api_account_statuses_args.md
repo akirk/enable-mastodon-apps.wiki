@@ -22,17 +22,17 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:3270](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3270)
+- [includes/class-mastodon-api.php:3382](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3382)
 ```php
 apply_filters( 'mastodon_api_account_statuses_args', $args, $request )
 ```
 
-- [includes/class-mastodon-api.php:3750](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3750)
+- [includes/class-mastodon-api.php:3862](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3862)
 ```php
 apply_filters( 'mastodon_api_account_statuses_args', $args, $request )
 ```
 
-- [includes/class-mastodon-api.php:3781](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3781)
+- [includes/class-mastodon-api.php:3893](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3893)
 ```php
 apply_filters( 'mastodon_api_account_statuses_args', $args, $request )
 ```
