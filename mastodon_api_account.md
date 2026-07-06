@@ -48,19 +48,9 @@ add_filter(
 
 ## Files
 
-- [includes/class-comment-cpt.php:253](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-comment-cpt.php#L253)
+- [includes/handler/class-notification.php:185](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L185)
 ```php
-apply_filters( 'mastodon_api_account', null, $comment->user_id, null, $comment )
-```
-
-- [includes/class-comment-cpt.php:255](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-comment-cpt.php#L255)
-```php
-apply_filters( 'mastodon_api_account', null, $comment->comment_author_url, null, $comment )
-```
-
-- [includes/class-comment-cpt.php:328](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-comment-cpt.php#L328)
-```php
-apply_filters( 'mastodon_api_account', null, $comment->comment_author_url, $request, null )
+apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```
 
 - [includes/handler/class-conversation.php:132](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-conversation.php#L132)
@@ -83,9 +73,19 @@ apply_filters( 'mastodon_api_account', null, $user->ID, null, null )
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```
 
-- [includes/handler/class-notification.php:185](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L185)
+- [includes/class-comment-cpt.php:253](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-comment-cpt.php#L253)
 ```php
-apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
+apply_filters( 'mastodon_api_account', null, $comment->user_id, null, $comment )
+```
+
+- [includes/class-comment-cpt.php:255](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-comment-cpt.php#L255)
+```php
+apply_filters( 'mastodon_api_account', null, $comment->comment_author_url, null, $comment )
+```
+
+- [includes/class-comment-cpt.php:328](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-comment-cpt.php#L328)
+```php
+apply_filters( 'mastodon_api_account', null, $comment->comment_author_url, $request, null )
 ```
 
 - [includes/class-mastodon-api.php:2580](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2580)

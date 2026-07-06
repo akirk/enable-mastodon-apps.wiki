@@ -23,14 +23,14 @@ add_filter( 'mastodon_api_new_app_post_formats', function( $post_formats ) {
 
 ## Files
 
-- [includes/oauth2/class-mastodon-app-storage.php:107](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/oauth2/class-mastodon-app-storage.php#L107)
-```php
-apply_filters( 'mastodon_api_new_app_post_formats', array(), $app_metadata )
-```
-
 - [includes/class-mastodon-app.php:911](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L911)
 ```php
 apply_filters( 'mastodon_api_new_app_post_formats', $post_formats, $app_metadata )
+```
+
+- [includes/oauth2/class-mastodon-app-storage.php:107](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/oauth2/class-mastodon-app-storage.php#L107)
+```php
+apply_filters( 'mastodon_api_new_app_post_formats', array(), $app_metadata )
 ```
 
 

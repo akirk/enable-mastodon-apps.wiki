@@ -18,12 +18,12 @@ add_filter( 'mastodon_api_default_post_type', function( $post_type ) {
 
 ## Files
 
-- [includes/oauth2/class-mastodon-app-storage.php:110](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/oauth2/class-mastodon-app-storage.php#L110)
+- [includes/class-mastodon-app.php:915](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L915)
 ```php
 apply_filters( 'mastodon_api_default_post_type', \Enable_Mastodon_Apps\Mastodon_API::POST_CPT )
 ```
 
-- [includes/class-mastodon-app.php:915](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L915)
+- [includes/oauth2/class-mastodon-app-storage.php:110](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/oauth2/class-mastodon-app-storage.php#L110)
 ```php
 apply_filters( 'mastodon_api_default_post_type', \Enable_Mastodon_Apps\Mastodon_API::POST_CPT )
 ```

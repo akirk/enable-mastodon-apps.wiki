@@ -31,6 +31,26 @@ add_filter(
 
 ## Files
 
+- [includes/handler/class-notification.php:167](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L167)
+```php
+apply_filters( 'mastodon_api_status', null, $post->post_parent, array() )
+```
+
+- [includes/handler/class-notification.php:171](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L171)
+```php
+apply_filters( 'mastodon_api_status', null, $post->post_parent, array() )
+```
+
+- [includes/handler/class-notification.php:175](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L175)
+```php
+apply_filters( 'mastodon_api_status', null, $post->ID, array() )
+```
+
+- [includes/handler/class-handler.php:114](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-handler.php#L114)
+```php
+apply_filters( 'mastodon_api_status', null, $post->ID, array() )
+```
+
 - [includes/handler/class-conversation.php:84](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-conversation.php#L84)
 ```php
 apply_filters( 'mastodon_api_status', null, $last_status->ID )
@@ -78,26 +98,6 @@ apply_filters(
 				$post_id,
 				$args
 			)
-```
-
-- [includes/handler/class-handler.php:114](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-handler.php#L114)
-```php
-apply_filters( 'mastodon_api_status', null, $post->ID, array() )
-```
-
-- [includes/handler/class-notification.php:167](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L167)
-```php
-apply_filters( 'mastodon_api_status', null, $post->post_parent, array() )
-```
-
-- [includes/handler/class-notification.php:171](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L171)
-```php
-apply_filters( 'mastodon_api_status', null, $post->post_parent, array() )
-```
-
-- [includes/handler/class-notification.php:175](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L175)
-```php
-apply_filters( 'mastodon_api_status', null, $post->ID, array() )
 ```
 
 - [includes/class-mastodon-api.php:2657](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2657)

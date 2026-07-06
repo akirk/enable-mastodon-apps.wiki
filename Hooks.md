@@ -5,12 +5,7 @@
 
 ## class-comment-cpt.php
 
-- [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` requests.
 - [`mastodon_api_account_id`](mastodon_api_account_id)
-
-## class-conversation.php
-
-- [`mastodon_api_status`](mastodon_api_status) Modify the status data.
 
 ## class-handler.php
 
@@ -73,29 +68,24 @@
 - [`mastodon_api_update_credentials`](mastodon_api_update_credentials) An action for clients to hook into for setting user profile data.
 - [`mastodon_api_valid_user`](mastodon_api_valid_user)
 
-## class-mastodon-app-storage.php
+## class-mastodon-app.php
 
 - [`mastodon_api_default_post_type`](mastodon_api_default_post_type) The default post type for posting from Mastodon apps when the configured to do so.
+- [`mastodon_api_new_app`](mastodon_api_new_app) Fires after a new app is created.
 - [`mastodon_api_new_app_post_formats`](mastodon_api_new_app_post_formats) Post formats to be enabled for new apps.
 - [`mastodon_api_view_post_types`](mastodon_api_view_post_types) Standard post types that the app can view.
 
-## class-mastodon-app.php
-
-- [`mastodon_api_new_app`](mastodon_api_new_app) Fires after a new app is created.
-
 ## class-notification.php
 
+- [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` requests.
 - [`mastodon_api_get_notifications_query_args`](mastodon_api_get_notifications_query_args) Get the WP_Query arguments for fetching notifications.
 - [`mastodon_api_notification_dismissed_tag`](mastodon_api_notification_dismissed_tag)
 - [`mastodon_api_notification_type`](mastodon_api_notification_type)
+- [`mastodon_api_status`](mastodon_api_status) Modify the status data.
 
 ## class-relationship.php
 
 - [`mastodon_entity_relationship`](mastodon_entity_relationship)
-
-## class-search.php
-
-- [`mastodon_api_timelines_args`](mastodon_api_timelines_args) Filter the query arguments for the timeline.
 
 ## class-status.php
 
@@ -104,3 +94,7 @@
 - [`mastodon_api_status_context_post_types`](mastodon_api_status_context_post_types)
 - [`mastodon_api_submit_post_data`](mastodon_api_submit_post_data) Allow modifying the post data before it gets inserted or updated.
 - [`mastodon_api_submit_status_text`](mastodon_api_submit_status_text) Allow modifying the status text before it gets posted.
+
+## class-timeline.php
+
+- [`mastodon_api_timelines_args`](mastodon_api_timelines_args) Filter the query arguments for the timeline.
