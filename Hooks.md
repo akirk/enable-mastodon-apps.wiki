@@ -21,7 +21,9 @@
 - [`mastodon_api_account_followers`](mastodon_api_account_followers) Modify the account followers.
 - [`mastodon_api_account_following`](mastodon_api_account_following) Modify the account following.
 - [`mastodon_api_account_relationships`](mastodon_api_account_relationships) Modify the account relationships.
+- [`mastodon_api_account_statuses`](mastodon_api_account_statuses)
 - [`mastodon_api_account_statuses_args`](mastodon_api_account_statuses_args)
+- [`mastodon_api_account_statuses_excluded_post_types`](mastodon_api_account_statuses_excluded_post_types) Filter post types that should not be treated as account-owned statuses.
 - [`mastodon_api_account_unfollow`](mastodon_api_account_unfollow) Unfollow the given account.
 - [`mastodon_api_account_visibility`](mastodon_api_account_visibility)
 - [`mastodon_api_bookmark_reaction`](mastodon_api_bookmark_reaction)
@@ -80,6 +82,10 @@
 - [`mastodon_api_new_app`](mastodon_api_new_app) Fires after a new app is created.
 - [`mastodon_api_new_app_post_formats`](mastodon_api_new_app_post_formats) Post formats to be enabled for new apps.
 - [`mastodon_api_view_post_types`](mastodon_api_view_post_types) Standard post types that the app can view.
+
+## class-mastodon-oauth.php
+
+- [`mastodon_api_authorize_capability`](mastodon_api_authorize_capability) Filter the WordPress capability required to authorize Mastodon apps.
 
 ## class-notification.php
 

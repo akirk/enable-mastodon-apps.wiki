@@ -5,12 +5,13 @@ add_action(
     'mastodon_api_react',
     function (
         $post_id,
-        $this-_get_reaction_for_status_action
+        $this-_get_reaction_for_status_action,
+        string $favourite
     ) {
         // Your code here
     },
     10,
-    2
+    3
 );
 ```
 
@@ -18,17 +19,18 @@ add_action(
 
 - `$post_id`
 - `$this-_get_reaction_for_status_action`
+- *`string`* `$favourite` Other variable names: `$bookmark`
 
 ## Files
 
-- [includes/class-mastodon-api.php:2712](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2712)
+- [includes/class-mastodon-api.php:2750](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2750)
 ```php
-do_action( 'mastodon_api_react', $post_id, $this->get_reaction_for_status_action( 'favourite' ) )
+do_action( 'mastodon_api_react', $post_id, $this->get_reaction_for_status_action( 'favourite' ), 'favourite' )
 ```
 
-- [includes/class-mastodon-api.php:2760](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2760)
+- [includes/class-mastodon-api.php:2798](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2798)
 ```php
-do_action( 'mastodon_api_react', $post_id, $this->get_reaction_for_status_action( 'bookmark' ) )
+do_action( 'mastodon_api_react', $post_id, $this->get_reaction_for_status_action( 'bookmark' ), 'bookmark' )
 ```
 
 

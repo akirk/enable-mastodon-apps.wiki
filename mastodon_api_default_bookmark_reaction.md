@@ -27,7 +27,7 @@ add_filter(
 apply_filters( 'mastodon_api_default_bookmark_reaction', apply_filters( 'friends_bookmarks_emoji', '2b50' ), $this )
 ```
 
-- [includes/class-mastodon-api.php:2663](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2663)
+- [includes/class-mastodon-api.php:2701](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2701)
 ```php
 apply_filters( 'mastodon_api_default_bookmark_reaction', apply_filters( 'friends_bookmarks_emoji', '2b50' ), null )
 ```
