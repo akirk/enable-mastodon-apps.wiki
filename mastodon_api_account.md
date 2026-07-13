@@ -103,6 +103,11 @@ apply_filters( 'mastodon_api_account', null, get_current_user_id(), $request, nu
 \apply_filters( 'mastodon_api_account', null, $user_id, $request, null )
 ```
 
+- [tests/test-accounts-endpoint.php:69](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L69)
+```php
+apply_filters( 'mastodon_api_account', null, $this->administrator, null, null )
+```
+
 
 
 [Hooks](Hooks)
