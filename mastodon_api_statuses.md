@@ -33,17 +33,17 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:3440](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3440)
+- [includes/class-mastodon-api.php:3479](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3479)
 ```php
 apply_filters( 'mastodon_api_statuses', null, $args, $request->get_param( 'min_id' ), $request->get_param( 'max_id' ) )
 ```
 
-- [includes/class-mastodon-api.php:4019](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4019)
+- [includes/class-mastodon-api.php:4058](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4058)
 ```php
 apply_filters( 'mastodon_api_statuses', null, $args, $request->get_param( 'min_id' ), $request->get_param( 'max_id' ) )
 ```
 
-- [includes/class-mastodon-api.php:4050](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4050)
+- [includes/class-mastodon-api.php:4089](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4089)
 ```php
 apply_filters( 'mastodon_api_statuses', null, $args, $request->get_param( 'min_id' ), $request->get_param( 'max_id' ) )
 ```
