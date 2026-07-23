@@ -58,7 +58,7 @@ apply_filters( 'mastodon_api_account', null, $q, null, null )
 apply_filters( 'mastodon_api_account', null, $user->ID, null, null )
 ```
 
-- [includes/handler/class-status.php:161](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L161)
+- [includes/handler/class-status.php:258](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L258)
 ```php
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```

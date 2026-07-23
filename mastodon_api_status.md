@@ -31,17 +31,17 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-status.php:594](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L594)
+- [includes/handler/class-status.php:691](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L691)
 ```php
 apply_filters( 'mastodon_api_status', null, $post_id, array() )
 ```
 
-- [includes/handler/class-status.php:651](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L651)
+- [includes/handler/class-status.php:748](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L748)
 ```php
 apply_filters( 'mastodon_api_status', null, $post_id, array() )
 ```
 
-- [includes/handler/class-status.php:712](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L712)
+- [includes/handler/class-status.php:809](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L809)
 ```php
 apply_filters(
 			'mastodon_api_status',
@@ -53,7 +53,7 @@ apply_filters(
 		)
 ```
 
-- [includes/handler/class-status.php:775](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L775)
+- [includes/handler/class-status.php:872](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L872)
 ```php
 apply_filters(
 			'mastodon_api_status',
@@ -65,7 +65,7 @@ apply_filters(
 		)
 ```
 
-- [includes/handler/class-status.php:849](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L849)
+- [includes/handler/class-status.php:946](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L946)
 ```php
 apply_filters(
 				'mastodon_api_status',
@@ -150,7 +150,7 @@ apply_filters( 'mastodon_api_status', null, $post_id, array() )
 apply_filters( 'mastodon_api_status', null, $post_id, array() )
 ```
 
-- [tests/test-statuses-endpoint.php:81](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L81)
+- [tests/test-statuses-endpoint.php:107](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L107)
 ```php
 apply_filters( 'mastodon_api_status', null, $this->friend_post, array() )
 ```
