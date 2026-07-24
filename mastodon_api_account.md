@@ -93,6 +93,11 @@ apply_filters( 'mastodon_api_account', null, get_current_user_id(), $request, nu
 \apply_filters( 'mastodon_api_account', null, $user_id, $request, null )
 ```
 
+- [includes/handler/class-relationship.php:100](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-relationship.php#L100)
+```php
+apply_filters( 'mastodon_api_account', null, $blog_user_id, $request, null )
+```
+
 - [includes/handler/class-status.php:258](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L258)
 ```php
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )

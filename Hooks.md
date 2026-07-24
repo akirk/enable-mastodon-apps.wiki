@@ -103,6 +103,7 @@
 
 ## class-relationship.php
 
+- [`mastodon_api_has_following_integration`](mastodon_api_has_following_integration) Filters whether another plugin owns following behavior.
 - [`mastodon_entity_relationship`](mastodon_entity_relationship)
 
 ## class-status.php
