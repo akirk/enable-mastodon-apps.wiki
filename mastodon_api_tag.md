@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2595](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2595)
+- [includes/class-mastodon-api.php:2621](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2621)
 ```php
 \apply_filters( 'mastodon_api_tag', null, $request )
 ```

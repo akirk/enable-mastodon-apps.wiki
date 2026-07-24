@@ -5,7 +5,7 @@ add_filter(
     'mastodon_api_default_favourite_reaction',
     function (
         $apply_filters,
-        $this
+        $ret
     ) {
         // Your code here
         return $apply_filters;
@@ -18,18 +18,18 @@ add_filter(
 ## Parameters
 
 - `$apply_filters`
-- `$this` Other variable names: `$ret`
+- `$ret` Other variable names: `$this`
 
 ## Files
+
+- [includes/class-mastodon-api.php:2770](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2770)
+```php
+apply_filters( 'mastodon_api_default_favourite_reaction', apply_filters( 'friends_favourites_emoji', '2764' ), null )
+```
 
 - [includes/class-mastodon-app.php:159](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L159)
 ```php
 apply_filters( 'mastodon_api_default_favourite_reaction', apply_filters( 'friends_favourites_emoji', '2764' ), $this )
-```
-
-- [includes/class-mastodon-api.php:2744](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2744)
-```php
-apply_filters( 'mastodon_api_default_favourite_reaction', apply_filters( 'friends_favourites_emoji', '2764' ), null )
 ```
 
 

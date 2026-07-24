@@ -29,11 +29,6 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-search.php:85](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-search.php#L85)
-```php
-apply_filters( 'mastodon_api_timelines_args', $args, $request )
-```
-
 - [includes/handler/class-timeline.php:52](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-timeline.php#L52)
 ```php
 apply_filters( 'mastodon_api_timelines_args', $args, $request )
@@ -45,6 +40,11 @@ apply_filters( 'mastodon_api_timelines_args', $args, $request )
 ```
 
 - [includes/handler/class-timeline.php:116](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-timeline.php#L116)
+```php
+apply_filters( 'mastodon_api_timelines_args', $args, $request )
+```
+
+- [includes/handler/class-search.php:85](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-search.php#L85)
 ```php
 apply_filters( 'mastodon_api_timelines_args', $args, $request )
 ```

@@ -27,7 +27,7 @@ apply_filters( 'mastodon_api_relationship', function ( $relationship, $user_id, 
 
 ## Files
 
-- [includes/class-mastodon-api.php:3351](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3351)
+- [includes/class-mastodon-api.php:3389](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3389)
 ```php
 apply_filters( 'mastodon_api_relationship', null, $user_id, $request )
 ```
