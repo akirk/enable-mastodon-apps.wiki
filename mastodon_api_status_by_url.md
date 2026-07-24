@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:3079](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3079)
+- [includes/class-mastodon-api.php:3091](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3091)
 ```php
 apply_filters( 'mastodon_api_status_by_url', null, $remapped_url )
 ```

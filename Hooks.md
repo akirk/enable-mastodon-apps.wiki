@@ -50,6 +50,7 @@
 - [`mastodon_api_instance_v2`](mastodon_api_instance_v2) Modify the instance data returned for `/api/instance` requests.
 - [`mastodon_api_mapback_user_id`](mastodon_api_mapback_user_id) Map back a public id to the previous user id.
 - [`mastodon_api_media_attachment`](mastodon_api_media_attachment) Filters the media attachment returned by the API.
+- [`mastodon_api_media_uploaded`](mastodon_api_media_uploaded) Fires after a media attachment was uploaded through the Mastodon API.
 - [`mastodon_api_nodeinfo`](mastodon_api_nodeinfo)
 - [`mastodon_api_nodeinfo_software`](mastodon_api_nodeinfo_software)
 - [`mastodon_api_notification_clear`](mastodon_api_notification_clear)
@@ -89,6 +90,10 @@
 ## class-mastodon-oauth.php
 
 - [`mastodon_api_authorize_capability`](mastodon_api_authorize_capability) Filter the WordPress capability required to authorize Mastodon apps.
+
+## class-media-attachment.php
+
+- [`mastodon_api_video_thumbnail_scheduler`](mastodon_api_video_thumbnail_scheduler) Filters the callable used to schedule thumbnail generation for video uploads.
 
 ## class-notification.php
 

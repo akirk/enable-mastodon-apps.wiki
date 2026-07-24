@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2770](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2770)
+- [includes/class-mastodon-api.php:2782](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2782)
 ```php
 apply_filters( 'friends_favourites_emoji', '2764' )
 ```
