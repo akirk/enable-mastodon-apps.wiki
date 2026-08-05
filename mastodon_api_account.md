@@ -73,7 +73,7 @@ apply_filters( 'mastodon_api_account', null, $comment->user_id, null, $comment )
 apply_filters( 'mastodon_api_account', null, $comment->comment_author_url, null, $comment )
 ```
 
-- [includes/class-comment-cpt.php:328](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-comment-cpt.php#L328)
+- [includes/class-comment-cpt.php:329](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-comment-cpt.php#L329)
 ```php
 apply_filters( 'mastodon_api_account', null, $comment->comment_author_url, $request, null )
 ```
