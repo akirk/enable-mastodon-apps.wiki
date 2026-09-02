@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [includes/class-mastodon-api.php:3315](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3315)
+- [includes/class-mastodon-api.php:3403](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3403)
 ```php
 do_action( 'mastodon_api_account_unfollow', $user_id, $request )
 ```

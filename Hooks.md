@@ -49,6 +49,7 @@
 - [`mastodon_api_instance_translation_languages`](mastodon_api_instance_translation_languages) Modify the translation languages returned for `/api/instance/translation_languages` requests.
 - [`mastodon_api_instance_v1`](mastodon_api_instance_v1) Modify the instance data returned for `/api/instance` requests.
 - [`mastodon_api_instance_v2`](mastodon_api_instance_v2) Modify the instance data returned for `/api/instance` requests.
+- [`mastodon_api_is_api_request`](mastodon_api_is_api_request) Filter whether the current request is a Mastodon API request.
 - [`mastodon_api_mapback_user_id`](mastodon_api_mapback_user_id) Map back a public id to the previous user id.
 - [`mastodon_api_media_attachment`](mastodon_api_media_attachment) Filters the media attachment returned by the API.
 - [`mastodon_api_media_uploaded`](mastodon_api_media_uploaded) Fires after a media attachment was uploaded through the Mastodon API.

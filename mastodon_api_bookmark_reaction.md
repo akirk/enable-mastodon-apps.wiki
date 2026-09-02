@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2779](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2779)
+- [includes/class-mastodon-api.php:2867](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2867)
 ```php
 apply_filters( 'mastodon_api_bookmark_reaction', $reaction, Mastodon_App::get_current_app() )
 ```

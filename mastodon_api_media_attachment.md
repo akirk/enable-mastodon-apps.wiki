@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2504](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2504)
+- [includes/class-mastodon-api.php:2592](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2592)
 ```php
 apply_filters( 'mastodon_api_media_attachment', null, $attachment_id )
 ```
