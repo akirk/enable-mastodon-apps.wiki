@@ -28,7 +28,7 @@ add_filter( 'mastodon_api_new_app_post_formats', function( $post_formats ) {
 apply_filters( 'mastodon_api_new_app_post_formats', array(), $app_metadata )
 ```
 
-- [includes/class-mastodon-app.php:954](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L954)
+- [includes/class-mastodon-app.php:969](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L969)
 ```php
 apply_filters( 'mastodon_api_new_app_post_formats', $post_formats, $app_metadata )
 ```

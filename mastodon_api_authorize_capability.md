@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-oauth.php:230](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-oauth.php#L230)
+- [includes/class-mastodon-oauth.php:235](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-oauth.php#L235)
 ```php
 apply_filters( 'mastodon_api_authorize_capability', 'read' )
 ```

@@ -27,7 +27,7 @@ add_filter( 'mastodon_api_view_post_types', function( $view_post_types ) {
 apply_filters( 'mastodon_api_view_post_types', $view_post_types )
 ```
 
-- [includes/class-mastodon-app.php:983](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L983)
+- [includes/class-mastodon-app.php:998](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L998)
 ```php
 apply_filters( 'mastodon_api_view_post_types', $view_post_types )
 ```
