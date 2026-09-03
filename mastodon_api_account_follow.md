@@ -27,7 +27,7 @@ add_filter(
 
 ## Returns
 
-`string` The user ID.
+`string|\WP_Error` The user ID, or a WP_Error if the follow could not be performed.
 
 ## Files
 
