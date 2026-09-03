@@ -86,6 +86,11 @@ apply_filters( 'mastodon_api_status', null, $post_id, array() )
 apply_filters( 'mastodon_api_status', null, $post_id, array() )
 ```
 
+- [includes/handler/class-conversation.php:84](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-conversation.php#L84)
+```php
+apply_filters( 'mastodon_api_status', null, $last_status->ID )
+```
+
 - [includes/handler/class-notification.php:167](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L167)
 ```php
 apply_filters( 'mastodon_api_status', null, $post->post_parent, array() )
@@ -99,11 +104,6 @@ apply_filters( 'mastodon_api_status', null, $post->post_parent, array() )
 - [includes/handler/class-notification.php:175](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L175)
 ```php
 apply_filters( 'mastodon_api_status', null, $post->ID, array() )
-```
-
-- [includes/handler/class-conversation.php:84](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-conversation.php#L84)
-```php
-apply_filters( 'mastodon_api_status', null, $last_status->ID )
 ```
 
 - [includes/handler/class-handler.php:114](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-handler.php#L114)

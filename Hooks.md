@@ -14,7 +14,6 @@
 ## class-mastodon-admin.php
 
 - [`enable_mastodon_apps_debug_time`](enable_mastodon_apps_debug_time)
-- [`mastodon_api_default_post_type`](mastodon_api_default_post_type) The default post type for posting from Mastodon apps when the configured to do so.
 
 ## class-mastodon-api.php
 
@@ -81,6 +80,7 @@
 
 ## class-mastodon-app-storage.php
 
+- [`mastodon_api_default_post_type`](mastodon_api_default_post_type) The default post type for posting from Mastodon apps when the configured to do so.
 - [`mastodon_api_new_app_post_formats`](mastodon_api_new_app_post_formats) Post formats to be enabled for new apps.
 - [`mastodon_api_view_post_types`](mastodon_api_view_post_types) Standard post types that the app can view.
 
