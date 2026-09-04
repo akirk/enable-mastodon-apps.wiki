@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-status.php:515](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L515)
+- [includes/handler/class-status.php:522](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L522)
 ```php
 apply_filters( 'mastodon_api_submit_status_text', $status_text, $in_reply_to_id, $visibility )
 ```

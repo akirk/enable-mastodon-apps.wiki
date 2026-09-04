@@ -118,7 +118,7 @@ apply_filters( 'mastodon_api_account', null, $user->ID, null, null )
 apply_filters( 'mastodon_api_account', null, $blog_user_id, $request, null )
 ```
 
-- [includes/handler/class-status.php:258](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L258)
+- [includes/handler/class-status.php:263](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L263)
 ```php
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```
