@@ -91,17 +91,17 @@ apply_filters( 'mastodon_api_status', null, $post_id, array() )
 apply_filters( 'mastodon_api_status', null, $last_status->ID )
 ```
 
-- [includes/handler/class-notification.php:167](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L167)
+- [includes/handler/class-notification.php:215](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L215)
 ```php
 apply_filters( 'mastodon_api_status', null, $post->post_parent, array() )
 ```
 
-- [includes/handler/class-notification.php:171](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L171)
+- [includes/handler/class-notification.php:219](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L219)
 ```php
 apply_filters( 'mastodon_api_status', null, $post->post_parent, array() )
 ```
 
-- [includes/handler/class-notification.php:175](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L175)
+- [includes/handler/class-notification.php:223](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L223)
 ```php
 apply_filters( 'mastodon_api_status', null, $post->ID, array() )
 ```

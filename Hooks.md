@@ -122,6 +122,10 @@
 
 - [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` requests.
 
+## test-notifications-endpoint.php
+
+- [`mastodon_api_get_notifications_queries`](mastodon_api_get_notifications_queries) Get the queries for fetching notifications.
+
 ## test-search-endpoint.php
 
 - [`mastodon_api_in_reply_to_id`](mastodon_api_in_reply_to_id) Allow modifying the in_reply_to_id before it gets used

@@ -1,6 +1,12 @@
 
 Get the WP_Query arguments for fetching notifications.
 
+This filter provides a single query that all its callers need to share. Since
+WP_Query applies post statuses and taxonomy queries to every post type in it,
+one caller can filter out another caller's posts. Prefer the
+mastodon_api_get_notifications_queries filter, which queries each source
+separately.
+
 
 ## Example
 
@@ -25,13 +31,11 @@ add_filter( 'mastodon_api_get_notifications_query_args', function( $args, $type 
 
 ## Files
 
-- [includes/handler/class-notification.php:145](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L145)
+- [includes/handler/class-notification.php:154](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L154)
 ```php
 apply_filters(
 				'mastodon_api_get_notifications_query_args',
-				array(
-					'author__not_in' => array( get_current_user_id() ),
-				),
+				$base_args,
 				'mention',
 				$request
 			)

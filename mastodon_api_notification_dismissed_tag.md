@@ -26,7 +26,7 @@ apply_filters( 'mastodon_api_notification_dismissed_tag', 'notification-dismisse
 apply_filters( 'mastodon_api_notification_dismissed_tag', 'notification-dismissed' )
 ```
 
-- [includes/handler/class-notification.php:158](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L158)
+- [includes/handler/class-notification.php:192](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L192)
 ```php
 apply_filters( 'mastodon_api_notification_dismissed_tag', 'notification-dismissed' )
 ```

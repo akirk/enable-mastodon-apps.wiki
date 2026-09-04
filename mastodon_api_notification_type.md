@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-notification.php:163](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L163)
+- [includes/handler/class-notification.php:211](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L211)
 ```php
 apply_filters( 'mastodon_api_notification_type', 'mention', $post )
 ```

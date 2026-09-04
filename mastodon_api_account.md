@@ -98,7 +98,7 @@ apply_filters( 'mastodon_api_account', null, $comment->comment_author_url, $requ
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```
 
-- [includes/handler/class-notification.php:185](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L185)
+- [includes/handler/class-notification.php:233](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L233)
 ```php
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```
