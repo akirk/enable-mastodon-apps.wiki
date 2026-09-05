@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-media-attachment.php:50](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-media-attachment.php#L50)
+- [includes/handler/class-media-attachment.php:51](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-media-attachment.php#L51)
 ```php
 \apply_filters( 'mastodon_api_video_thumbnail_scheduler', null, $attachment_id )
 ```
