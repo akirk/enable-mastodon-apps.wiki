@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-status.php:1007](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L1007)
+- [includes/handler/class-status.php:1103](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L1103)
 ```php
 apply_filters( 'mastodon_api_status_context_post_types', $post_types, $context_post_id )
 ```

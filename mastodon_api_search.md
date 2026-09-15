@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2797](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2797)
+- [includes/class-mastodon-api.php:2799](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2799)
 ```php
 apply_filters( 'mastodon_api_search', array(), $request )
 ```

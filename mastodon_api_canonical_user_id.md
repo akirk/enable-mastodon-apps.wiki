@@ -36,7 +36,7 @@ apply_filters( 'mastodon_api_canonical_user_id', $user_id )
 apply_filters( 'mastodon_api_canonical_user_id', $remote_user_id->name )
 ```
 
-- [includes/class-mastodon-api.php:3860](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3860)
+- [includes/class-mastodon-api.php:3864](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3864)
 ```php
 apply_filters( 'mastodon_api_canonical_user_id', $user_id )
 ```

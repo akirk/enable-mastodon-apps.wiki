@@ -109,8 +109,10 @@
 
 ## class-status.php
 
+- [`mastodon_api_pre_save_status_language`](mastodon_api_pre_save_status_language) Short-circuit storing the language of a status.
 - [`mastodon_api_status_context_post_statuses`](mastodon_api_status_context_post_statuses)
 - [`mastodon_api_status_context_post_types`](mastodon_api_status_context_post_types)
+- [`mastodon_api_status_language`](mastodon_api_status_language) Filter the language of a status.
 - [`mastodon_api_submit_post_data`](mastodon_api_submit_post_data) Allow modifying the post data before it gets inserted or updated.
 - [`mastodon_api_submit_status_text`](mastodon_api_submit_status_text) Allow modifying the status text before it gets posted.
 
