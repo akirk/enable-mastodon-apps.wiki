@@ -21,7 +21,7 @@ add_filter(
 apply_filters( 'friends_bookmarks_emoji', '2b50' )
 ```
 
-- [includes/class-mastodon-app.php:168](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L168)
+- [includes/class-mastodon-app.php:176](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L176)
 ```php
 apply_filters( 'friends_bookmarks_emoji', '2b50' )
 ```

@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-status.php:1105](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L1105)
+- [includes/handler/class-status.php:1121](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L1121)
 ```php
 apply_filters( 'mastodon_api_status_context_post_statuses', array( 'publish', 'private' ), $context_post_id )
 ```

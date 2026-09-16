@@ -18,7 +18,7 @@ add_action(
 
 ## Files
 
-- [includes/class-mastodon-app.php:1019](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L1019)
+- [includes/class-mastodon-app.php:1040](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L1040)
 ```php
 do_action( 'mastodon_api_new_app', $app )
 ```
