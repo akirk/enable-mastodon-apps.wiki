@@ -4,11 +4,11 @@
 add_filter(
     'mastodon_api_status_context_post_statuses',
     function (
-        string $any,
+        array $string_list,
         $context_post_id
     ) {
         // Your code here
-        return $any;
+        return $string_list;
     },
     10,
     2
@@ -17,14 +17,14 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$any`
+- *`array`* `$string_list`
 - `$context_post_id`
 
 ## Files
 
-- [includes/handler/class-status.php:1104](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L1104)
+- [includes/handler/class-status.php:1105](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L1105)
 ```php
-apply_filters( 'mastodon_api_status_context_post_statuses', 'any', $context_post_id )
+apply_filters( 'mastodon_api_status_context_post_statuses', array( 'publish', 'private' ), $context_post_id )
 ```
 
 

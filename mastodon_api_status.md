@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [tests/test-statuses-endpoint.php:157](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L157)
+- [tests/test-statuses-endpoint.php:219](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L219)
 ```php
 apply_filters( 'mastodon_api_status', null, $this->friend_post, array() )
 ```
@@ -145,7 +145,7 @@ apply_filters(
 		)
 ```
 
-- [includes/handler/class-status.php:1148](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L1148)
+- [includes/handler/class-status.php:1149](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L1149)
 ```php
 apply_filters(
 				'mastodon_api_status',

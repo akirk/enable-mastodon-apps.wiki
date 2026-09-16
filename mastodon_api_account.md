@@ -68,7 +68,12 @@ apply_filters( 'mastodon_api_account', null, $this->administrator, null, null )
 apply_filters( 'mastodon_api_account', null, $this->friend )
 ```
 
-- [tests/test-statuses-endpoint.php:959](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L959)
+- [tests/test-statuses-endpoint.php:145](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L145)
+```php
+apply_filters( 'mastodon_api_account', null, $this->friend, null, get_post( $this->friend_post ) )
+```
+
+- [tests/test-statuses-endpoint.php:1021](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L1021)
 ```php
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```
