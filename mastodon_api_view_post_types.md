@@ -22,12 +22,12 @@ add_filter( 'mastodon_api_view_post_types', function( $view_post_types ) {
 
 ## Files
 
-- [includes/oauth2/class-mastodon-app-storage.php:116](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/oauth2/class-mastodon-app-storage.php#L116)
+- [includes/class-mastodon-app.php:1019](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L1019)
 ```php
 apply_filters( 'mastodon_api_view_post_types', $view_post_types )
 ```
 
-- [includes/class-mastodon-app.php:1019](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-app.php#L1019)
+- [includes/oauth2/class-mastodon-app-storage.php:116](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/oauth2/class-mastodon-app-storage.php#L116)
 ```php
 apply_filters( 'mastodon_api_view_post_types', $view_post_types )
 ```
