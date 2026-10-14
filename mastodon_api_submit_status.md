@@ -33,7 +33,7 @@ add_filter(
 - *`string`* `$post_format` The post format.
 - *`string`* `$visibility` The visibility.
 - *`string|null`* `$scheduled_at` The scheduled date.
-- *`array`* `$status_data` Additional normalized status fields: spoiler_text, language, and poll.
+- *`array`* `$status_data` Additional normalized status fields: sensitive, spoiler_text, language, and poll.
 
 ## Returns
 
@@ -41,7 +41,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2588](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2588)
+- [includes/class-mastodon-api.php:2589](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2589)
 ```php
 apply_filters( 'mastodon_api_submit_status', null, $status_text, $in_reply_to_id, $media_ids, $post_format, $visibility, $scheduled_at, $status_data )
 ```

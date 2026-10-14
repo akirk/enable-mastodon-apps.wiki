@@ -22,7 +22,7 @@ add_filter( 'mastodon_api_instance_domain_blocks', function( $domain_blocks ) {
 
 ## Files
 
-- [includes/class-mastodon-api.php:4144](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4144)
+- [includes/class-mastodon-api.php:4146](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4146)
 ```php
 apply_filters( 'mastodon_api_instance_domain_blocks', array() )
 ```

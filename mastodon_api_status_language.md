@@ -32,7 +32,7 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-status.php:342](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L342)
+- [includes/handler/class-status.php:343](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L343)
 ```php
 apply_filters( 'mastodon_api_status_language', $language ? $language : null, $post )
 ```
