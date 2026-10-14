@@ -39,7 +39,7 @@ apply_filters( 'mastodon_api_media_attachment', null, $attachment_id )
 apply_filters( 'mastodon_api_media_attachment', null, $media_id )
 ```
 
-- [includes/handler/class-status.php:933](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L933)
+- [includes/handler/class-status.php:937](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L937)
 ```php
 apply_filters( 'mastodon_api_media_attachment', null, $media_id )
 ```

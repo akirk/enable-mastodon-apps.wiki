@@ -24,7 +24,7 @@ add_filter( 'mastodon_api_timelines', function( $statuses, $request ) {
 
 ## Files
 
-- [includes/class-mastodon-api.php:2732](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2732)
+- [includes/class-mastodon-api.php:2734](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2734)
 ```php
 \apply_filters( 'mastodon_api_timelines', null, $request )
 ```

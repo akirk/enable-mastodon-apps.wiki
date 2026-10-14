@@ -20,7 +20,7 @@ add_filter( 'mastodon_api_instance_extended_description', function( $description
 
 ## Files
 
-- [includes/class-mastodon-api.php:4171](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4171)
+- [includes/class-mastodon-api.php:4173](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4173)
 ```php
 apply_filters( 'mastodon_api_instance_extended_description', null )
 ```
