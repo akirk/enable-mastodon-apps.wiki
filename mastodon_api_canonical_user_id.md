@@ -26,17 +26,17 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2421](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2421)
+- [includes/class-mastodon-api.php:2425](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2425)
 ```php
 apply_filters( 'mastodon_api_canonical_user_id', $user_id )
 ```
 
-- [includes/class-mastodon-api.php:2426](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2426)
+- [includes/class-mastodon-api.php:2430](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2430)
 ```php
 apply_filters( 'mastodon_api_canonical_user_id', $remote_user_id->name )
 ```
 
-- [includes/class-mastodon-api.php:3868](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3868)
+- [includes/class-mastodon-api.php:3872](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3872)
 ```php
 apply_filters( 'mastodon_api_canonical_user_id', $user_id )
 ```
