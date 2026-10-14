@@ -14,14 +14,13 @@ add_filter(
         string $post_format,
         string $visibility,
         string $scheduled_at = null,
-        WP_REST_Request $request,
-        string $language = null
+        array $status_data
     ) {
         // Your code here
         return $status;
     },
     10,
-    9
+    8
 );
 ```
 
@@ -34,8 +33,7 @@ add_filter(
 - *`string`* `$post_format` The post format.
 - *`string`* `$visibility` The visibility.
 - *`string|null`* `$scheduled_at` The scheduled date.
-- *`WP_REST_Request`* `$request` The request object.
-- *`string|null`* `$language` The ISO 639 language code of the status.
+- *`array`* `$status_data` Additional normalized status fields: spoiler_text, language, and poll.
 
 ## Returns
 
@@ -43,9 +41,9 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2580](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2580)
+- [includes/class-mastodon-api.php:2584](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2584)
 ```php
-apply_filters( 'mastodon_api_submit_status', null, $status_text, $in_reply_to_id, $media_ids, $post_format, $visibility, $scheduled_at, $request, $language )
+apply_filters( 'mastodon_api_submit_status', null, $status_text, $in_reply_to_id, $media_ids, $post_format, $visibility, $scheduled_at, $status_data )
 ```
 
 

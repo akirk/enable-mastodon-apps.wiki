@@ -15,7 +15,7 @@ add_action(
 
 ## Files
 
-- [includes/class-mastodon-api.php:3540](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3540)
+- [includes/class-mastodon-api.php:3544](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3544)
 ```php
 do_action( 'mastodon_api_notification_dismiss', $request )
 ```

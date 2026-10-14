@@ -34,7 +34,7 @@ add_filter(
 apply_filters( 'mastodon_api_in_reply_to_id', $request->get_param( 'in_reply_to_id' ), $request )
 ```
 
-- [includes/class-mastodon-api.php:3100](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3100)
+- [includes/class-mastodon-api.php:3104](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3104)
 ```php
 apply_filters( 'mastodon_api_in_reply_to_id', $request->get_param( 'in_reply_to_id' ), $request )
 ```

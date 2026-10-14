@@ -48,17 +48,17 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2819](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2819)
+- [includes/class-mastodon-api.php:2823](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2823)
 ```php
 \apply_filters( 'mastodon_api_account', null, $acct, $request, null )
 ```
 
-- [includes/class-mastodon-api.php:3155](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3155)
+- [includes/class-mastodon-api.php:3159](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3159)
 ```php
 apply_filters( 'mastodon_api_account', null, get_current_user_id(), $request, null )
 ```
 
-- [includes/class-mastodon-api.php:3774](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3774)
+- [includes/class-mastodon-api.php:3778](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3778)
 ```php
 \apply_filters( 'mastodon_api_account', null, $user_id, $request, null )
 ```
@@ -153,7 +153,7 @@ apply_filters( 'mastodon_api_account', null, $this->friend )
 apply_filters( 'mastodon_api_account', null, $this->friend, null, get_post( $this->friend_post ) )
 ```
 
-- [tests/test-statuses-endpoint.php:1052](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L1052)
+- [tests/test-statuses-endpoint.php:1087](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L1087)
 ```php
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```
