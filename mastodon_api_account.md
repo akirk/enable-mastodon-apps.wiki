@@ -153,7 +153,7 @@ apply_filters( 'mastodon_api_account', null, $this->friend )
 apply_filters( 'mastodon_api_account', null, $this->friend, null, get_post( $this->friend_post ) )
 ```
 
-- [tests/test-statuses-endpoint.php:1087](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L1087)
+- [tests/test-statuses-endpoint.php:1141](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L1141)
 ```php
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```
