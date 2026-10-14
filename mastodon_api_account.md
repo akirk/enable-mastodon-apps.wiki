@@ -123,7 +123,22 @@ apply_filters( 'mastodon_api_account', null, $this->administrator, null, null )
 apply_filters( 'mastodon_api_account', null, $this->administrator, null, null )
 ```
 
-- [tests/test-accounts-endpoint.php:143](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L143)
+- [tests/test-accounts-endpoint.php:89](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L89)
+```php
+apply_filters( 'mastodon_api_account', null, $this->administrator, null, null )
+```
+
+- [tests/test-accounts-endpoint.php:105](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L105)
+```php
+apply_filters( 'mastodon_api_account', null, $this->administrator, null, null )
+```
+
+- [tests/test-accounts-endpoint.php:134](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L134)
+```php
+apply_filters( 'mastodon_api_account', null, $this->administrator, null, null )
+```
+
+- [tests/test-accounts-endpoint.php:202](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L202)
 ```php
 apply_filters( 'mastodon_api_account', null, $this->administrator, null, null )
 ```
