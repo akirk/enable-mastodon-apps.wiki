@@ -26,7 +26,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:126](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L126)
+- [includes/class-mastodon-api.php:136](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L136)
 ```php
 apply_filters( 'mastodon_api_is_api_request', $is_api_request )
 ```

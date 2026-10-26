@@ -22,7 +22,7 @@ add_filter( 'mastodon_api_instance_rules', function( $rules ) {
 
 ## Files
 
-- [includes/class-mastodon-api.php:4121](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4121)
+- [includes/class-mastodon-api.php:4131](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4131)
 ```php
 apply_filters( 'mastodon_api_instance_rules', array() )
 ```

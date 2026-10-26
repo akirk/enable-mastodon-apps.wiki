@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-admin.php:323](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-admin.php#L323)
+- [includes/class-mastodon-admin.php:332](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-admin.php#L332)
 ```php
 apply_filters( 'enable_mastodon_apps_debug_time', 5 * MINUTE_IN_SECONDS )
 ```
