@@ -7,6 +7,10 @@
 
 - [`mastodon_api_account_id`](mastodon_api_account_id)
 
+## class-conversation.php
+
+- [`mastodon_api_status`](mastodon_api_status) Modify the status data.
+
 ## class-handler.php
 
 - [`mastodon_api_get_posts_query_args`](mastodon_api_get_posts_query_args)
@@ -14,11 +18,10 @@
 ## class-mastodon-admin.php
 
 - [`enable_mastodon_apps_debug_time`](enable_mastodon_apps_debug_time)
+- [`mastodon_api_default_post_type`](mastodon_api_default_post_type) The default post type for posting from Mastodon apps when the configured to do so.
 
 ## class-mastodon-api.php
 
-- [`friends_bookmarks_emoji`](friends_bookmarks_emoji)
-- [`friends_favourites_emoji`](friends_favourites_emoji)
 - [`mastodon_api_account_follow`](mastodon_api_account_follow) Follow the given account.
 - [`mastodon_api_account_followers`](mastodon_api_account_followers) Modify the account followers.
 - [`mastodon_api_account_following`](mastodon_api_account_following) Modify the account following.
@@ -35,8 +38,6 @@
 - [`mastodon_api_conversation_delete`](mastodon_api_conversation_delete) Delete a conversation.
 - [`mastodon_api_conversation_mark_read`](mastodon_api_conversation_mark_read) Mark a conversation as read.
 - [`mastodon_api_conversations`](mastodon_api_conversations) Filter the account conversations.
-- [`mastodon_api_default_bookmark_reaction`](mastodon_api_default_bookmark_reaction)
-- [`mastodon_api_default_favourite_reaction`](mastodon_api_default_favourite_reaction)
 - [`mastodon_api_edit_status`](mastodon_api_edit_status) Filter the edited status.
 - [`mastodon_api_favourite_reaction`](mastodon_api_favourite_reaction)
 - [`mastodon_api_favourites_args`](mastodon_api_favourites_args) Modify the arguments for the favourites API request.
@@ -80,12 +81,15 @@
 
 ## class-mastodon-app-storage.php
 
-- [`mastodon_api_default_post_type`](mastodon_api_default_post_type) The default post type for posting from Mastodon apps when the configured to do so.
 - [`mastodon_api_new_app_post_formats`](mastodon_api_new_app_post_formats) Post formats to be enabled for new apps.
 - [`mastodon_api_view_post_types`](mastodon_api_view_post_types) Standard post types that the app can view.
 
 ## class-mastodon-app.php
 
+- [`friends_bookmarks_emoji`](friends_bookmarks_emoji)
+- [`friends_favourites_emoji`](friends_favourites_emoji)
+- [`mastodon_api_default_bookmark_reaction`](mastodon_api_default_bookmark_reaction)
+- [`mastodon_api_default_favourite_reaction`](mastodon_api_default_favourite_reaction)
 - [`mastodon_api_new_app`](mastodon_api_new_app) Fires after a new app is created.
 
 ## class-mastodon-oauth.php
@@ -98,15 +102,14 @@
 
 ## class-notification.php
 
-- [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` requests.
 - [`mastodon_api_get_notifications_queries`](mastodon_api_get_notifications_queries) Get the queries for fetching notifications.
 - [`mastodon_api_get_notifications_query_args`](mastodon_api_get_notifications_query_args) Get the WP_Query arguments for fetching notifications.
 - [`mastodon_api_notification_dismissed_tag`](mastodon_api_notification_dismissed_tag)
 - [`mastodon_api_notification_type`](mastodon_api_notification_type)
-- [`mastodon_api_status`](mastodon_api_status) Modify the status data.
 
 ## class-relationship.php
 
+- [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` requests.
 - [`mastodon_api_has_following_integration`](mastodon_api_has_following_integration) Filters whether another plugin owns following behavior.
 - [`mastodon_entity_relationship`](mastodon_entity_relationship)
 

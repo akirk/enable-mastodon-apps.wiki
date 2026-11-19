@@ -31,6 +31,11 @@ add_filter(
 
 ## Files
 
+- [includes/handler/class-conversation.php:84](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-conversation.php#L84)
+```php
+apply_filters( 'mastodon_api_status', null, $last_status->ID )
+```
+
 - [includes/handler/class-notification.php:215](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L215)
 ```php
 apply_filters( 'mastodon_api_status', null, $post->post_parent, array() )
@@ -44,11 +49,6 @@ apply_filters( 'mastodon_api_status', null, $post->post_parent, array() )
 - [includes/handler/class-notification.php:223](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L223)
 ```php
 apply_filters( 'mastodon_api_status', null, $post->ID, array() )
-```
-
-- [includes/handler/class-conversation.php:84](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-conversation.php#L84)
-```php
-apply_filters( 'mastodon_api_status', null, $last_status->ID )
 ```
 
 - [includes/handler/class-handler.php:114](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-handler.php#L114)
@@ -153,6 +153,11 @@ apply_filters( 'mastodon_api_status', null, $post_id, array() )
 - [tests/test-statuses-endpoint.php:251](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L251)
 ```php
 apply_filters( 'mastodon_api_status', null, $this->friend_post, array() )
+```
+
+- [tests/test-accounts-endpoint.php:276](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L276)
+```php
+apply_filters( 'mastodon_api_status', null, $this->post, array() )
 ```
 
 

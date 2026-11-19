@@ -38,12 +38,12 @@ add_filter(
 apply_filters( 'mastodon_api_statuses', null, $args, $request->get_param( 'min_id' ), $request->get_param( 'max_id' ) )
 ```
 
-- [includes/class-mastodon-api.php:4285](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4285)
+- [includes/class-mastodon-api.php:4286](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4286)
 ```php
 apply_filters( 'mastodon_api_statuses', null, $args, $request->get_param( 'min_id' ), $request->get_param( 'max_id' ) )
 ```
 
-- [includes/class-mastodon-api.php:4316](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4316)
+- [includes/class-mastodon-api.php:4317](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4317)
 ```php
 apply_filters( 'mastodon_api_statuses', null, $args, $request->get_param( 'min_id' ), $request->get_param( 'max_id' ) )
 ```

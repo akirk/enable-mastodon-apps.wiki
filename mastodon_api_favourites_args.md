@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:4269](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4269)
+- [includes/class-mastodon-api.php:4270](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L4270)
 ```php
 apply_filters( 'mastodon_api_favourites_args', array(), get_current_user_id(), $request->get_param( 'limit' ) )
 ```
