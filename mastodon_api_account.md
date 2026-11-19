@@ -48,22 +48,7 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-relationship.php:100](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-relationship.php#L100)
-```php
-apply_filters( 'mastodon_api_account', null, $blog_user_id, $request, null )
-```
-
-- [includes/handler/class-conversation.php:132](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-conversation.php#L132)
-```php
-apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
-```
-
 - [includes/handler/class-notification.php:233](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L233)
-```php
-apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
-```
-
-- [includes/handler/class-status.php:276](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L276)
 ```php
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```
@@ -76,6 +61,21 @@ apply_filters( 'mastodon_api_account', null, $q, null, null )
 - [includes/handler/class-search.php:76](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-search.php#L76)
 ```php
 apply_filters( 'mastodon_api_account', null, $user->ID, null, null )
+```
+
+- [includes/handler/class-conversation.php:132](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-conversation.php#L132)
+```php
+apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
+```
+
+- [includes/handler/class-relationship.php:100](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-relationship.php#L100)
+```php
+apply_filters( 'mastodon_api_account', null, $blog_user_id, $request, null )
+```
+
+- [includes/handler/class-status.php:276](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L276)
+```php
+apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```
 
 - [includes/class-comment-cpt.php:253](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-comment-cpt.php#L253)
@@ -93,62 +93,52 @@ apply_filters( 'mastodon_api_account', null, $comment->comment_author_url, null,
 apply_filters( 'mastodon_api_account', null, $comment->comment_author_url, $request, null )
 ```
 
+- [includes/class-mastodon-api.php:2871](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2871)
+```php
+\apply_filters( 'mastodon_api_account', null, $acct, $request, null )
+```
+
+- [includes/class-mastodon-api.php:3218](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3218)
+```php
+apply_filters( 'mastodon_api_account', null, get_current_user_id(), $request, null )
+```
+
+- [includes/class-mastodon-api.php:3840](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3840)
+```php
+\apply_filters( 'mastodon_api_account', null, $user_id, $request, null )
+```
+
 - [includes/integration/class-activitypub.php:427](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/integration/class-activitypub.php#L427)
 ```php
 apply_filters( 'mastodon_api_account', null, $actor_post->ID, $request, null )
 ```
 
-- [includes/class-mastodon-api.php:2841](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2841)
-```php
-\apply_filters( 'mastodon_api_account', null, $acct, $request, null )
-```
-
-- [includes/class-mastodon-api.php:3177](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3177)
-```php
-apply_filters( 'mastodon_api_account', null, get_current_user_id(), $request, null )
-```
-
-- [includes/class-mastodon-api.php:3796](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3796)
-```php
-\apply_filters( 'mastodon_api_account', null, $user_id, $request, null )
-```
-
-- [tests/test-statuses-endpoint.php:145](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L145)
-```php
-apply_filters( 'mastodon_api_account', null, $this->friend, null, get_post( $this->friend_post ) )
-```
-
-- [tests/test-statuses-endpoint.php:1214](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L1214)
-```php
-apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
-```
-
-- [tests/test-accounts-endpoint.php:69](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L69)
+- [tests/test-accounts-endpoint.php:76](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L76)
 ```php
 apply_filters( 'mastodon_api_account', null, $this->administrator, null, null )
 ```
 
-- [tests/test-accounts-endpoint.php:81](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L81)
+- [tests/test-accounts-endpoint.php:88](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L88)
 ```php
 apply_filters( 'mastodon_api_account', null, $this->administrator, null, null )
 ```
 
-- [tests/test-accounts-endpoint.php:89](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L89)
+- [tests/test-accounts-endpoint.php:96](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L96)
 ```php
 apply_filters( 'mastodon_api_account', null, $this->administrator, null, null )
 ```
 
-- [tests/test-accounts-endpoint.php:105](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L105)
+- [tests/test-accounts-endpoint.php:112](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L112)
 ```php
 apply_filters( 'mastodon_api_account', null, $this->administrator, null, null )
 ```
 
-- [tests/test-accounts-endpoint.php:134](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L134)
+- [tests/test-accounts-endpoint.php:141](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L141)
 ```php
 apply_filters( 'mastodon_api_account', null, $this->administrator, null, null )
 ```
 
-- [tests/test-accounts-endpoint.php:202](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L202)
+- [tests/test-accounts-endpoint.php:209](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-accounts-endpoint.php#L209)
 ```php
 apply_filters( 'mastodon_api_account', null, $this->administrator, null, null )
 ```
@@ -156,6 +146,16 @@ apply_filters( 'mastodon_api_account', null, $this->administrator, null, null )
 - [tests/test-media-attachment-meta.php:40](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-media-attachment-meta.php#L40)
 ```php
 apply_filters( 'mastodon_api_account', null, $this->friend )
+```
+
+- [tests/test-statuses-endpoint.php:177](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L177)
+```php
+apply_filters( 'mastodon_api_account', null, $this->friend, null, get_post( $this->friend_post ) )
+```
+
+- [tests/test-statuses-endpoint.php:1246](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L1246)
+```php
+apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```
 
 

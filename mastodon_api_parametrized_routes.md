@@ -21,12 +21,12 @@ add_filter(
 apply_filters(
 			'mastodon_api_parametrized_routes',
 			array(
+				'api/v1/statuses/(https?://.+)/context$' => 'api/v1/statuses/$matches[1]/context',
+				'api/v1/statuses/(https?://.+)$'         => 'api/v1/statuses/$matches[1]',
+				'api/v1/accounts/([^/]+)/endorsements'   => 'api/v1/accounts/$matches[1]/endorsements',
 				'api/v1/accounts/([^/]+)/featured_tags'  => 'api/v1/accounts/$matches[1]/featured_tags',
 				'api/v1/accounts/([^/]+)/following'      => 'api/v1/accounts/$matches[1]/following',
 				'api/v1/accounts/([^/]+)/followers'      => 'api/v1/accounts/$matches[1]/followers',
-				'api/v1/accounts/([^/]+)/follow'         => 'api/v1/accounts/$matches[1]/follow',
-				'api/v1/accounts/([^/]+)/unfollow'       => 'api/v1/accounts/$matches[1]/unfollow',
-				'api/v1/accounts/([^/]+)/statuses'       => 'api/v1/accounts/$matches[1]/statuses',
 // ...
 ```
 

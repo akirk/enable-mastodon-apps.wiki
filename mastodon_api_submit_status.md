@@ -41,7 +41,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2599](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2599)
+- [includes/class-mastodon-api.php:2629](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2629)
 ```php
 apply_filters( 'mastodon_api_submit_status', null, $status_text, $in_reply_to_id, $media_ids, $post_format, $visibility, $scheduled_at, $status_data )
 ```

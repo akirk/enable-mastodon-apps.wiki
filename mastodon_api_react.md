@@ -23,12 +23,12 @@ add_action(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2949](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2949)
+- [includes/class-mastodon-api.php:2990](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2990)
 ```php
 do_action( 'mastodon_api_react', $post_id, $this->get_reaction_for_status_action( 'favourite' ), 'favourite' )
 ```
 
-- [includes/class-mastodon-api.php:2997](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2997)
+- [includes/class-mastodon-api.php:3038](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3038)
 ```php
 do_action( 'mastodon_api_react', $post_id, $this->get_reaction_for_status_action( 'bookmark' ), 'bookmark' )
 ```

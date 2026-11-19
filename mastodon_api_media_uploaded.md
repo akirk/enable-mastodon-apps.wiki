@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [includes/class-mastodon-api.php:2663](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2663)
+- [includes/class-mastodon-api.php:2693](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L2693)
 ```php
 do_action( 'mastodon_api_media_uploaded', $attachment_id, $request )
 ```
