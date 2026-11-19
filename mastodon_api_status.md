@@ -31,14 +31,9 @@ add_filter(
 
 ## Files
 
-- [tests/test-statuses-endpoint.php:219](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L219)
+- [includes/handler/class-conversation.php:84](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-conversation.php#L84)
 ```php
-apply_filters( 'mastodon_api_status', null, $this->friend_post, array() )
-```
-
-- [includes/handler/class-handler.php:114](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-handler.php#L114)
-```php
-apply_filters( 'mastodon_api_status', null, $post->ID, array() )
+apply_filters( 'mastodon_api_status', null, $last_status->ID )
 ```
 
 - [includes/handler/class-notification.php:215](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L215)
@@ -56,9 +51,9 @@ apply_filters( 'mastodon_api_status', null, $post->post_parent, array() )
 apply_filters( 'mastodon_api_status', null, $post->ID, array() )
 ```
 
-- [includes/handler/class-conversation.php:84](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-conversation.php#L84)
+- [includes/handler/class-handler.php:114](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-handler.php#L114)
 ```php
-apply_filters( 'mastodon_api_status', null, $last_status->ID )
+apply_filters( 'mastodon_api_status', null, $post->ID, array() )
 ```
 
 - [includes/handler/class-status.php:954](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-status.php#L954)
@@ -153,6 +148,11 @@ apply_filters( 'mastodon_api_status', null, $post_id, array() )
 - [includes/class-mastodon-api.php:3295](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/class-mastodon-api.php#L3295)
 ```php
 apply_filters( 'mastodon_api_status', null, $post_id, array() )
+```
+
+- [tests/test-statuses-endpoint.php:219](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L219)
+```php
+apply_filters( 'mastodon_api_status', null, $this->friend_post, array() )
 ```
 
 

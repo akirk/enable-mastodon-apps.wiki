@@ -7,6 +7,10 @@
 
 - [`mastodon_api_account_id`](mastodon_api_account_id)
 
+## class-conversation.php
+
+- [`mastodon_api_status`](mastodon_api_status) Modify the status data.
+
 ## class-handler.php
 
 - [`mastodon_api_get_posts_query_args`](mastodon_api_get_posts_query_args)
@@ -14,6 +18,7 @@
 ## class-mastodon-admin.php
 
 - [`enable_mastodon_apps_debug_time`](enable_mastodon_apps_debug_time)
+- [`mastodon_api_default_post_type`](mastodon_api_default_post_type) The default post type for posting from Mastodon apps when the configured to do so.
 
 ## class-mastodon-api.php
 
@@ -37,6 +42,7 @@
 - [`mastodon_api_favourite_reaction`](mastodon_api_favourite_reaction)
 - [`mastodon_api_favourites_args`](mastodon_api_favourites_args) Modify the arguments for the favourites API request.
 - [`mastodon_api_generic_routes`](mastodon_api_generic_routes)
+- [`mastodon_api_in_reply_to_id`](mastodon_api_in_reply_to_id) Now test that this numeric ID can be used as in_reply_to_id
 - [`mastodon_api_instance_domain_blocks`](mastodon_api_instance_domain_blocks) Modify the instance domain_blocks returned for `/api/instance/domain_blocks` requests.
 - [`mastodon_api_instance_extended_description`](mastodon_api_instance_extended_description) Modify the instance extended_description returned for `/api/instance/extended_description` requests.
 - [`mastodon_api_instance_peers`](mastodon_api_instance_peers) Modify the instance peers returned for `/api/instance/peers` requests.
@@ -73,16 +79,18 @@
 - [`mastodon_api_update_credentials`](mastodon_api_update_credentials) An action for clients to hook into for setting user profile data.
 - [`mastodon_api_valid_user`](mastodon_api_valid_user)
 
+## class-mastodon-app-storage.php
+
+- [`mastodon_api_new_app_post_formats`](mastodon_api_new_app_post_formats) Post formats to be enabled for new apps.
+- [`mastodon_api_view_post_types`](mastodon_api_view_post_types) Standard post types that the app can view.
+
 ## class-mastodon-app.php
 
 - [`friends_bookmarks_emoji`](friends_bookmarks_emoji)
 - [`friends_favourites_emoji`](friends_favourites_emoji)
 - [`mastodon_api_default_bookmark_reaction`](mastodon_api_default_bookmark_reaction)
 - [`mastodon_api_default_favourite_reaction`](mastodon_api_default_favourite_reaction)
-- [`mastodon_api_default_post_type`](mastodon_api_default_post_type) The default post type for posting from Mastodon apps when the configured to do so.
 - [`mastodon_api_new_app`](mastodon_api_new_app) Fires after a new app is created.
-- [`mastodon_api_new_app_post_formats`](mastodon_api_new_app_post_formats) Post formats to be enabled for new apps.
-- [`mastodon_api_view_post_types`](mastodon_api_view_post_types) Standard post types that the app can view.
 
 ## class-mastodon-oauth.php
 
@@ -94,12 +102,14 @@
 
 ## class-notification.php
 
+- [`mastodon_api_get_notifications_queries`](mastodon_api_get_notifications_queries) Get the queries for fetching notifications.
 - [`mastodon_api_get_notifications_query_args`](mastodon_api_get_notifications_query_args) Get the WP_Query arguments for fetching notifications.
 - [`mastodon_api_notification_dismissed_tag`](mastodon_api_notification_dismissed_tag)
 - [`mastodon_api_notification_type`](mastodon_api_notification_type)
 
 ## class-relationship.php
 
+- [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` requests.
 - [`mastodon_api_has_following_integration`](mastodon_api_has_following_integration) Filters whether another plugin owns following behavior.
 - [`mastodon_entity_relationship`](mastodon_entity_relationship)
 
@@ -116,16 +126,3 @@
 ## class-timeline.php
 
 - [`mastodon_api_timelines_args`](mastodon_api_timelines_args) Filter the query arguments for the timeline.
-
-## test-notifications-endpoint.php
-
-- [`mastodon_api_get_notifications_queries`](mastodon_api_get_notifications_queries) Get the queries for fetching notifications.
-
-## test-search-endpoint.php
-
-- [`mastodon_api_in_reply_to_id`](mastodon_api_in_reply_to_id) Allow modifying the in_reply_to_id before it gets used
-
-## test-statuses-endpoint.php
-
-- [`mastodon_api_account`](mastodon_api_account) Modify the account data returned for `/api/account/{user_id}` requests.
-- [`mastodon_api_status`](mastodon_api_status) Modify the status data.
