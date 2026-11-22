@@ -51,7 +51,7 @@ apply_filters( 'mastodon_api_status', null, $post->ID, array() )
 apply_filters( 'mastodon_api_status', null, $last_status->ID )
 ```
 
-- [includes/handler/class-handler.php:114](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-handler.php#L114)
+- [includes/handler/class-handler.php:116](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-handler.php#L116)
 ```php
 apply_filters( 'mastodon_api_status', null, $post->ID, array() )
 ```
@@ -158,6 +158,16 @@ apply_filters( 'mastodon_api_status', null, $this->post, array() )
 - [tests/test-statuses-endpoint.php:251](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-statuses-endpoint.php#L251)
 ```php
 apply_filters( 'mastodon_api_status', null, $this->friend_post, array() )
+```
+
+- [tests/test-timeline-deduplication.php:25](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-timeline-deduplication.php#L25)
+```php
+apply_filters( 'mastodon_api_status', null, $this->post, array() )
+```
+
+- [tests/test-timeline-deduplication.php:129](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-timeline-deduplication.php#L129)
+```php
+apply_filters( 'mastodon_api_status', null, $first, array() )
 ```
 
 
