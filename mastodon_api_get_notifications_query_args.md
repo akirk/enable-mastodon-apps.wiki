@@ -31,7 +31,7 @@ add_filter( 'mastodon_api_get_notifications_query_args', function( $args, $type 
 
 ## Files
 
-- [includes/handler/class-notification.php:154](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L154)
+- [includes/handler/class-notification.php:155](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L155)
 ```php
 apply_filters(
 				'mastodon_api_get_notifications_query_args',
