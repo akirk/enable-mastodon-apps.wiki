@@ -5,6 +5,7 @@
 
 ## class-comment-cpt.php
 
+- [`comment_text`](comment_text)
 - [`mastodon_api_account_id`](mastodon_api_account_id)
 
 ## class-handler.php
