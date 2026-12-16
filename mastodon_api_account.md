@@ -48,7 +48,7 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-notification.php:266](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L266)
+- [includes/handler/class-notification.php:272](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L272)
 ```php
 apply_filters( 'mastodon_api_account', null, $post->post_author, null, $post )
 ```

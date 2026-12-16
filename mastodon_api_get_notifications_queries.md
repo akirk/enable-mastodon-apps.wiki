@@ -33,12 +33,12 @@ add_filter( 'mastodon_api_get_notifications_queries', function( $queries, $type 
 
 ## Files
 
-- [includes/handler/class-notification.php:191](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L191)
+- [includes/handler/class-notification.php:197](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L197)
 ```php
 apply_filters( 'mastodon_api_get_notifications_queries', $queries, 'mention', $request )
 ```
 
-- [tests/test-notifications-endpoint.php:342](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-notifications-endpoint.php#L342)
+- [tests/test-notifications-endpoint.php:382](https://github.com/akirk/enable-mastodon-apps/blob/main/tests/test-notifications-endpoint.php#L382)
 ```php
 apply_filters( 'mastodon_api_get_notifications_queries', array(), 'mention', $this->api_request( 'GET', '/api/v1/notifications' ) )
 ```

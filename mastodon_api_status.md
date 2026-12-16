@@ -31,17 +31,17 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-notification.php:244](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L244)
+- [includes/handler/class-notification.php:250](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L250)
 ```php
 apply_filters( 'mastodon_api_status', null, $post->post_parent, array() )
 ```
 
-- [includes/handler/class-notification.php:248](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L248)
+- [includes/handler/class-notification.php:254](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L254)
 ```php
 apply_filters( 'mastodon_api_status', null, $post->post_parent, array() )
 ```
 
-- [includes/handler/class-notification.php:252](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L252)
+- [includes/handler/class-notification.php:258](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L258)
 ```php
 apply_filters( 'mastodon_api_status', null, $post->ID, array() )
 ```

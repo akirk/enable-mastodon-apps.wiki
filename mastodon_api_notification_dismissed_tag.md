@@ -16,17 +16,17 @@ add_filter(
 
 ## Files
 
-- [includes/handler/class-notification.php:48](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L48)
+- [includes/handler/class-notification.php:49](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L49)
 ```php
 apply_filters( 'mastodon_api_notification_dismissed_tag', 'notification-dismissed' )
 ```
 
-- [includes/handler/class-notification.php:65](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L65)
+- [includes/handler/class-notification.php:71](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L71)
 ```php
 apply_filters( 'mastodon_api_notification_dismissed_tag', 'notification-dismissed' )
 ```
 
-- [includes/handler/class-notification.php:193](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L193)
+- [includes/handler/class-notification.php:199](https://github.com/akirk/enable-mastodon-apps/blob/main/includes/handler/class-notification.php#L199)
 ```php
 apply_filters( 'mastodon_api_notification_dismissed_tag', 'notification-dismissed' )
 ```
